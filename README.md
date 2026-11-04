@@ -38,6 +38,12 @@ translation has been reviewed by a person.
 - Printed pages 227–313 have not had a second complete comparison with the print. Expect occasional misread
   symbols there, most likely among the Fraktur letters.
 
+## Status
+
+The book is complete in all three languages. Errors may remain in the transcription and the translations;
+corrections are welcome through the
+[issues page](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/issues).
+
 ## Source
 
 The transcription follows the Google digitization of the University of Michigan copy, on the Internet Archive as
@@ -53,11 +59,6 @@ Chinese in `tex/zh-hans/`, which contains the Fandol fonts it uses.
 Kneser's text is in the public domain. The transcription, translations and typesetting are dedicated to the public
 domain under [CC0 1.0](LICENSE). The Fandol fonts in `tex/zh-hans/fonts/` are under the GPL with a font exception;
 see the `README` and `COPYING` files there.
-
-## Earlier versions
-
-Earlier versions were published on Zenodo, [doi:10.5281/zenodo.20836971](https://doi.org/10.5281/zenodo.20836971).
-Zenodo has blocked access to our account, so please use this repository from now on.
 
 ---
 
