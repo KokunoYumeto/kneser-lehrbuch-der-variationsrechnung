@@ -23,7 +23,7 @@ problems, all 69 sections in eight parts, the bibliography, Kneser's list of err
 ## How it was made
 
 The German text was transcribed from a scan of the 1900 print, and translated into English and Chinese, by AI
-(OpenAI models working in Codex). The Chinese was translated from the German, with the English as an aid. Neither
+(OpenAI models working in Codex, before 24 October 2026, at reasoning effort ultra). The Chinese was translated from the German, with the English as an aid. Neither
 translation has been reviewed by a person.
 
 ## Checks
@@ -31,7 +31,7 @@ translation has been reviewed by a person.
 - During production the transcription was checked against the scan by AI. When the Chinese translation was made,
   the German from the preface to printed page 226 was compared with the print again; this found and corrected two
   formula errors.
-- On 27 October 2026 Claude Opus 5.5 (Anthropic) compared the formulas of §30 and printed pages 151, 166, 246, 269
+- On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared the formulas of §30 and printed pages 151, 166, 246, 269
   and 278–280 with the scan. It found that the function Λ of §30 had been read as 𝒜 throughout the section
   (17 places) and that three integrals over the boundary curve 𝔏 on page 279 had ℭ instead. Both are corrected in
   all three languages.
