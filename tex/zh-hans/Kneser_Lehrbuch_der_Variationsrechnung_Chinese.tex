@@ -3,15 +3,10 @@
 % below.  This source-master PDF is not the canonical exact-page reader.
 \documentclass[11pt,a4paper,leqno]{article}
 \usepackage[margin=24mm]{geometry}
-\usepackage{fontspec}
-\usepackage{xeCJK}
+% Built with LuaLaTeX since 16 December 2026 (XeLaTeX with xeCJK before): the Fandol fonts through ctex, so that the PDF
+% carries a text map for every font and its Chinese text shows and can be copied in every reader.
+\usepackage[UTF8,scheme=plain,fontset=fandol,heading=false]{ctex}
 \usepackage{yfonts}
-\setmainfont{Latin Modern Roman}[SmallCapsFont={Latin Modern Roman Caps}]
-% Fandol OTFs are copied from the installed MiKTeX/TeX distribution and are
-% GPL + GPL font exception; see fonts/README, fonts/COPYING and font ledger.
-\setCJKmainfont[Path=fonts/]{FandolSong-Regular.otf}
-\setCJKsansfont[Path=fonts/]{FandolHei-Regular.otf}
-\setCJKmonofont[Path=fonts/]{FandolFang-Regular.otf}
 \usepackage{microtype}
 \usepackage{graphicx}
 \graphicspath{{figures/}}

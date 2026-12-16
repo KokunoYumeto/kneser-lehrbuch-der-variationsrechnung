@@ -7,7 +7,7 @@ translation and a Simplified Chinese translation.
 | --- | --- | --- |
 | German | [PDF](pdf/Kneser_Lehrbuch_der_Variationsrechnung_German.pdf) (241 pages) | [LaTeX](tex/Kneser_Lehrbuch_der_Variationsrechnung_German.tex) |
 | English | [PDF](pdf/Kneser_Lehrbuch_der_Variationsrechnung_English.pdf) (234 pages) | [LaTeX](tex/Kneser_Lehrbuch_der_Variationsrechnung_English.tex) |
-| Simplified Chinese | [PDF](pdf/Kneser_Lehrbuch_der_Variationsrechnung_Chinese.pdf) (209 pages) | [LaTeX](tex/zh-hans/Kneser_Lehrbuch_der_Variationsrechnung_Chinese.tex) |
+| Simplified Chinese | [PDF](pdf/Kneser_Lehrbuch_der_Variationsrechnung_Chinese.pdf) (210 pages) | [LaTeX](tex/zh-hans/Kneser_Lehrbuch_der_Variationsrechnung_Chinese.tex) |
 
 ## Completeness
 
@@ -51,8 +51,10 @@ The transcription follows the Google digitization of the University of Michigan 
 
 ## Building
 
-Run `xelatex` twice on each source: the German and English in `tex/` (with the Noto Serif font installed), the
-Chinese in `tex/zh-hans/`, which contains the Fandol fonts it uses.
+Run `xelatex` twice on the German and the English in `tex/` (with the Noto Serif font installed). Run `lualatex` twice
+on the Chinese in `tex/zh-hans/`; it uses the Fandol fonts of the TeX distribution, of which `tex/zh-hans/fonts/` holds
+copies. (Until 16 December 2026 the Chinese was built with XeLaTeX; in that PDF some readers showed no Chinese text and
+none could be copied from it, so it is now built with LuaLaTeX. The words are the same.)
 
 ## Rights
 
