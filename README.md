@@ -23,8 +23,8 @@ problems, all 69 sections in eight parts, the bibliography, Kneser's list of err
 ## How it was made
 
 The German text was transcribed from a scan of the 1900 print, and translated into English and Chinese, by AI
-(OpenAI models working in Codex, before 24 October 2026, at reasoning effort ultra). The Chinese was translated from the German, with the English as an aid. Neither
-translation has been reviewed by a person.
+(OpenAI models working in Codex, before 24 October 2026, at reasoning effort ultra). The Chinese was translated from the German, with the English as an aid. Floris Alderliefste, who coordinated the edition, checked much of the German and the
+English by eye against the print during production.
 
 ## Checks
 
@@ -35,6 +35,8 @@ translation has been reviewed by a person.
   and 278–280 with the scan. It found that the function Λ of §30 had been read as 𝒜 throughout the section
   (17 places) and that three integrals over the boundary curve 𝔏 on page 279 had ℭ instead. Both are corrected in
   all three languages.
+- On 17 December 2026 Floris Alderliefste compared printed pages 146–147, 238–239 and 272–273 with the German and
+  the English of this edition, chiefly the formulas, the matrix tables and the Fraktur letters, and saw no errors.
 - Printed pages 227–313 have not had a second complete comparison with the print. Expect occasional misread
   symbols there, most likely among the Fraktur letters.
 
