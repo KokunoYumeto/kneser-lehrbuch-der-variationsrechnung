@@ -24,7 +24,8 @@ problems, all 69 sections in eight parts, the bibliography, Kneser's list of err
 
 The German text was transcribed from a scan of the 1900 print, and translated into English and Chinese, by AI
 (OpenAI models working in Codex, before 24 October 2026, at reasoning effort ultra). The Chinese was translated from the German, with the English as an aid. Floris Alderliefste, who coordinated the edition, checked much of the German and the
-English by eye against the print during production.
+English by eye against the print during production. The Chinese was translated from the same LaTeX
+transcription, with its formulas carried over from it; its Chinese wording has not been checked by a reader of Chinese.
 
 ## Checks
 
