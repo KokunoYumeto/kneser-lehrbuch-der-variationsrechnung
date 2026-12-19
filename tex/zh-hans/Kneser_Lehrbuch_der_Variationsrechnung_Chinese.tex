@@ -10836,44 +10836,44 @@ v'-G(x,y,x',y')&=0,
 {\large \S~59.}
 \end{center}
 
-为了能够建立极值的充分条件，我们限于情形 $r=s$，即假定所有量 $y_b$ 的初值和终值均已给定，但 $y_0$ 的终值除外，并且后一终值应取得极值。现对指标作如下约定：
+为了能够建立极值的充分条件，我们限于情形 $r=s$，即假定所有量 $y_{\mathfrak{b}}$ 的初值和终值均已给定，但 $y_0$ 的终值除外，并且后一终值应取得极值。现对指标作如下约定：
 \[
 \begin{gathered}
-a=0,1,\ldots r,\\
-p,b=0,1,\ldots n,\\
-d=r+1,r+2,\ldots n,\\
-c=1,2,\ldots n,
+\mathfrak{a}=0,1,\ldots r,\\
+\mathfrak{p},\mathfrak{b}=0,1,\ldots n,\\
+\mathfrak{d}=r+1,r+2,\ldots n,\\
+\mathfrak{c}=1,2,\ldots n,
 \end{gathered}
 \]
-从而 $a,b,d$ 保持原有含义；$e,f,\ldots$ 留作备用。
+从而 $\mathfrak{a},\mathfrak{b},\mathfrak{d}$ 保持原有含义；$\mathfrak{e},\mathfrak{f},\ldots$ 留作备用。
 
-现设在诸量 $y_b$ 的区域内有一个 $(n-1)$ 重极值曲线族，它由方程
+现设在诸量 $y_{\mathfrak{b}}$ 的区域内有一个 $(n-1)$ 重极值曲线族，它由方程
 \begin{equation}\tag{47}
-y_b=\theta_b(t,a,b,\ldots h),
+y_{\mathfrak{b}}=\theta_{\mathfrak{b}}(t,a,b,\ldots h),
 \qquad
-\lambda_a=\xi_a(t,a,\ldots h)
+\lambda_{\mathfrak{a}}=\xi_{\mathfrak{a}}(t,a,\ldots h)
 \end{equation}
-定义，其右端含有 $n-1$ 个任意常数 $a,b,\ldots h$；当 $t$ 属于从 $t_{00}$ 到 $t_2$ 的区间时，函数 $\theta_b$ 和 $\xi_a$ 在点 $(t,a_0,b_0,\ldots h_0)$ 正则，函数 $\varphi_a$ 在点
+定义，其右端含有 $n-1$ 个任意常数 $a,b,\ldots h$；当 $t$ 属于从 $t_{00}$ 到 $t_2$ 的区间时，函数 $\theta_{\mathfrak{b}}$ 和 $\xi_{\mathfrak{a}}$ 在点 $(t,a_0,b_0,\ldots h_0)$ 正则，函数 $\varphi_{\mathfrak{a}}$ 在点
 \[
-y_b=\theta_b(t,a_0,\ldots h_0),
+y_{\mathfrak{b}}=\theta_{\mathfrak{b}}(t,a_0,\ldots h_0),
 \qquad
-y'_b=\theta'_b(t,a_0,\ldots h_0)
+y'_{\mathfrak{b}}=\theta'_{\mathfrak{b}}(t,a_0,\ldots h_0)
 \]
-正则。于是由方程 $\varphi_a=0$ 对 $a$ 微分得到
+正则。于是由方程 $\varphi_{\mathfrak{a}}=0$ 对 $a$ 微分得到
 \[
-\sum_a\lambda_a\sum_b
+\sum_{\mathfrak{a}}\lambda_{\mathfrak{a}}\sum_{\mathfrak{b}}
 \left(
-\varphi_{ab}\frac{\partial y_b}{\partial a}
-+\overline{\varphi}_{ab}\frac{\partial y'_b}{\partial a}
+\varphi_{\mathfrak{ab}}\frac{\partial y_{\mathfrak{b}}}{\partial a}
++\overline{\varphi}_{\mathfrak{ab}}\frac{\partial y'_{\mathfrak{b}}}{\partial a}
 \right)=0,
 \]
 \[
-\frac{d}{dt}\sum_b\frac{\partial y_b}{\partial a}
-\sum_a\lambda_a\overline{\varphi}_{ab}
-+\sum_b\frac{\partial y_b}{\partial a}
-\sum_a\left[
-\lambda_a\varphi_{ab}-
-\frac{d\bigl(\lambda_a\overline{\varphi}_{ab}\bigr)}{dt}
+\frac{d}{dt}\sum_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}
+\sum_{\mathfrak{a}}\lambda_{\mathfrak{a}}\overline{\varphi}_{\mathfrak{ab}}
++\sum_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}
+\sum_{\mathfrak{a}}\left[
+\lambda_{\mathfrak{a}}\varphi_{\mathfrak{ab}}-
+\frac{d\bigl(\lambda_{\mathfrak{a}}\overline{\varphi}_{\mathfrak{ab}}\bigr)}{dt}
 \right]=0,
 \]
 %% SOURCE_PDF_PAGE: 0273
@@ -10881,88 +10881,88 @@ y'_b=\theta'_b(t,a_0,\ldots h_0)
 % src-pdfpage=0273
 或者依据形如 (36) 的极值曲线方程，写成
 \begin{equation}\tag{48}
-\frac{d}{dt}\sum_b\frac{\partial y_b}{\partial a}
-\sum_a\lambda_a\overline{\varphi}_{ab}
-=\frac{d}{dt}\sum_b\Omega_b\frac{\partial y_b}{\partial a}=0,
+\frac{d}{dt}\sum_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}
+\sum_{\mathfrak{a}}\lambda_{\mathfrak{a}}\overline{\varphi}_{\mathfrak{ab}}
+=\frac{d}{dt}\sum_{\mathfrak{b}}\Omega_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}=0,
 \end{equation}
 并且把 $a$ 替换为 $b,c,\ldots h$ 时，这一方程仍然成立。若流形 (47) 共有值组
 \[
-y_b^0=\theta_b(t_{00},a_0,\ldots h_0)
+y_{\mathfrak{b}}^0=\theta_{\mathfrak{b}}(t_{00},a_0,\ldots h_0)
 \]
 ，而该值组在常数取不同值时可以对应于 $t_0$ 的不同值，则有
 \begin{equation}\tag{49}
-y_b^0=\theta_b(t_0,a,b,\ldots h),
+y_{\mathfrak{b}}^0=\theta_{\mathfrak{b}}(t_0,a,b,\ldots h),
 \end{equation}
 因而
 \[
-0=\theta'_b\frac{\partial t_0}{\partial a}
-+\left.\frac{\partial\theta_b}{\partial a}\right|^{t=t_0},
+0=\theta'_{\mathfrak{b}}\frac{\partial t_0}{\partial a}
++\left.\frac{\partial\theta_{\mathfrak{b}}}{\partial a}\right|^{t=t_0},
 \]
 并有关于 $b,c,\ldots h$ 的类似方程。因此恒等式 (37) 给出
 \[
-\left.\sum_b\Omega_b\frac{\partial y_b}{\partial a}\right|^{t=t_0}=0,
+\left.\sum_{\mathfrak{b}}\Omega_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}\right|^{t=t_0}=0,
 \]
 于是按照方程 (48)，对 $t$ 积分可得
 \begin{equation}\tag{50}
-\sum_b\Omega_b\frac{\partial y_b}{\partial a}
-=\sum_b\Omega_b\frac{\partial y_b}{\partial b}=\cdots=0.
+\sum_{\mathfrak{b}}\Omega_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial a}
+=\sum_{\mathfrak{b}}\Omega_{\mathfrak{b}}\frac{\partial y_{\mathfrak{b}}}{\partial b}=\cdots=0.
 \end{equation}
-这里仅隐含地使用了如下事实：至少可由方程 (49) 中的一个，把量 $t_0$ 表示成一个在点 $(a_0,b_0,\ldots h_0)$ 正则的、关于 $a,b,\ldots h$ 的函数，因而诸量 $\theta'_b(t_{00},a_0,b_0,\ldots h_0)$ 并非全都消失；以下保留这一假设。
+这里仅隐含地使用了如下事实：至少可由方程 (49) 中的一个，把量 $t_0$ 表示成一个在点 $(a_0,b_0,\ldots h_0)$ 正则的、关于 $a,b,\ldots h$ 的函数，因而诸量 $\theta'_{\mathfrak{b}}(t_{00},a_0,b_0,\ldots h_0)$ 并非全都消失；以下保留这一假设。
 
-现令 $t_1$ 位于 $t_{00}$ 与 $t_2$ 之间；在诸量 $y_b$ 的区域内，把值组
+现令 $t_1$ 位于 $t_{00}$ 与 $t_2$ 之间；在诸量 $y_{\mathfrak{b}}$ 的区域内，把值组
 \[
-\theta_b(t_{00},a_0,\ldots),
+\theta_{\mathfrak{b}}(t_{00},a_0,\ldots),
 \qquad
-\theta_b(t_1,a_0,\ldots),
+\theta_{\mathfrak{b}}(t_1,a_0,\ldots),
 \qquad
-\theta_b(t_2,a_0,\ldots)
+\theta_{\mathfrak{b}}(t_2,a_0,\ldots)
 \]
 分别称为点 0、1、2；它们属于确定的流形
 \[
-y_b=\theta_b(t,a_0,b_0,\ldots h_0)
+y_{\mathfrak{b}}=\theta_{\mathfrak{b}}(t,a_0,b_0,\ldots h_0)
 \]
-，以 $\mathfrak{C}$ 表示。另一条连接点 1 与点 2 的流形 $\Omega$，由方程
+，以 $\mathfrak{C}$ 表示。另一条连接点 1 与点 2 的流形 $\mathfrak{L}$，由方程
 \[
-Y_b=f_b(\tau)
+Y_{\mathfrak{b}}=f_{\mathfrak{b}}(\tau)
 \]
-定义，其右端具有 \S~17 中以 $\varphi(\tau)$ 表示的函数所具的性质；$\tau$ 在点 1 和点 2 分别取值 $\tau_1$ 和 $\tau_2$，而诸量 $f'_b(\tau)$
+定义，其右端具有 \S~17 中以 $\varphi(\tau)$ 表示的函数所具的性质；$\tau$ 在点 1 和点 2 分别取值 $\tau_1$ 和 $\tau_2$，而诸量 $f'_{\mathfrak{b}}(\tau)$
 %% SOURCE_PDF_PAGE: 0274
 %% OWNED_REGION: full
 % src-pdfpage=0274
-在任何地方都不同时消失。诸量 $Y_a$ 沿流形 $\Omega$ 被定义为函数 $\varphi(\tau)$，所用方程为
+在任何地方都不同时消失。诸量 $Y_{\mathfrak{a}}$ 沿流形 $\mathfrak{L}$ 被定义为函数 $\varphi(\tau)$，所用方程为
 \begin{equation}\tag{51}
-\varphi_a(Y_b,P_b)=0,
+\varphi_{\mathfrak{a}}(Y_{\mathfrak{b}},P_{\mathfrak{b}})=0,
 \qquad
-\left.Y_b\right|^{\tau_1}=\theta_b(t_1,a_0,b_0,\ldots h_0)
+\left.Y_{\mathfrak{b}}\right|^{\tau_1}=\theta_{\mathfrak{b}}(t_1,a_0,b_0,\ldots h_0)
 \end{equation}
 其中一般置
 \[
-P_b=\frac{dY_b}{d\tau}
+P_{\mathfrak{b}}=\frac{dY_{\mathfrak{b}}}{d\tau}
 \]
-；对 $b=r+1,r+2,\ldots n$，方程 (51) 中后面的那些方程已经包含在先前引入的假设内。若此外还有 $n$ 个方程
+；对 $\mathfrak{b}=r+1,r+2,\ldots n$，方程 (51) 中后面的那些方程已经包含在先前引入的假设内。若此外还有 $n$ 个方程
 \[
-\left.Y_c\right|^2=\theta_c(t_2,a_0,b_0,\ldots h_0),
+\left.Y_{\mathfrak{c}}\right|^2=\theta_{\mathfrak{c}}(t_2,a_0,b_0,\ldots h_0),
 \]
-则 $\Omega$ 是在极值问题中用来同满足方程
+则 $\mathfrak{L}$ 是在极值问题中用来同满足方程
 \[
-y_b=\theta_b(t,a_0,b_0,\ldots h_0)
+y_{\mathfrak{b}}=\theta_{\mathfrak{b}}(t,a_0,b_0,\ldots h_0)
 \]
 的弧段 12 比较的流形之一；若差
 \[
 \left.Y_0\right|^2-\theta_0(t_2,a_0,b_0,\ldots h_0)
 \]
-对所有流形 $\Omega$ 都具有固定符号，而这些流形仅稍微偏离 $\mathfrak{C}$，则弧段 12 给出一个极值。若将所有如下的流形 $\Omega$ 都纳入比较，则称该极值为强极值：对每个 $\tau$ 值，只要它位于 $\tau_1$ 与 $\tau_2$ 之间，都能够配以一个属于 $t_1$ 到 $t_2$ 区间的 $t$ 值，使诸量
+对所有流形 $\mathfrak{L}$ 都具有固定符号，而这些流形仅稍微偏离 $\mathfrak{C}$，则弧段 12 给出一个极值。若将所有如下的流形 $\mathfrak{L}$ 都纳入比较，则称该极值为强极值：对每个 $\tau$ 值，只要它位于 $\tau_1$ 与 $\tau_2$ 之间，都能够配以一个属于 $t_1$ 到 $t_2$ 区间的 $t$ 值，使诸量
 \[
-\left|Y_b-\theta_b(t,a_0,\ldots h_0)\right|
+\left|Y_{\mathfrak{b}}-\theta_{\mathfrak{b}}(t,a_0,\ldots h_0)\right|
 \]
-不超过某个给定的正常数 $\varepsilon$。反之，若再对 $\Omega$ 加上限制，要求对相互对应的 $t,\tau$ 值，不等式
+不超过某个给定的正常数 $\varepsilon$。反之，若再对 $\mathfrak{L}$ 加上限制，要求对相互对应的 $t,\tau$ 值，不等式
 \begin{equation}\tag{52}
 \left|
-\frac{P_b}{P_p}
--\frac{\theta'_b(t,a_0,\ldots h_0)}{\theta'_p(t,a_0,\ldots h_0)}
+\frac{P_{\mathfrak{b}}}{P_{\mathfrak{p}}}
+-\frac{\theta'_{\mathfrak{b}}(t,a_0,\ldots h_0)}{\theta'_{\mathfrak{p}}(t,a_0,\ldots h_0)}
 \right|<\varepsilon
 \end{equation}
-也成立，并且只要 $P_b,\theta'_b(t,a_0,\ldots h_0)$ 两者均非零，它们就有相同符号，则称该极值为弱极值。
+也成立，并且只要 $P_{\mathfrak{b}},\theta'_{\mathfrak{b}}(t,a_0,\ldots h_0)$ 两者均非零，它们就有相同符号，则称该极值为弱极值。
 
 现引入新的假设：函数行列式
 \[
@@ -10976,41 +10976,41 @@ y_b=\theta_b(t,a_0,b_0,\ldots h_0)
 % src-pdfpage=0275
 在 $a=a_0,b=b_0,\ldots h=h_0$ 时，于从 $t_1$ 到 $t_2$ 的区间内不为零；于是按我们的说法，极值曲线 (47) 构成一个场。设 $t^0$ 是 $t_1$ 与 $t_2$ 之间的任意一点，并置
 \[
-\eta_b=\theta_b(t^0,a_0,b_0,\ldots h_0),
+\eta_{\mathfrak{b}}=\theta_{\mathfrak{b}}(t^0,a_0,b_0,\ldots h_0),
 \qquad
-\eta'_b=\theta'_b(t^0,a_0,b_0,\ldots h_0),
+\eta'_{\mathfrak{b}}=\theta'_{\mathfrak{b}}(t^0,a_0,b_0,\ldots h_0),
 \]
 则有方程
 \[
-y_c-\eta_c=[t-t^0,a-a_0,\ldots h-h_0]_1,
+y_{\mathfrak{c}}-\eta_{\mathfrak{c}}=[t-t^0,a-a_0,\ldots h-h_0]_1,
 \]
 而右端线性项的行列式为 $\Delta(t^0,a_0,b_0,\ldots h_0)$；因此可将这些方程解成
 \begin{equation}\tag{53}
 \begin{aligned}
-t-t^0&=[y_c-\eta_c]_1,
-&a-a_0&=[y_c-\eta_c]_1,\\
-&&\ldots h-h_0&=[y_c-\eta_c]_1
+t-t^0&=[y_{\mathfrak{c}}-\eta_{\mathfrak{c}}]_1,
+&a-a_0&=[y_{\mathfrak{c}}-\eta_{\mathfrak{c}}]_1,\\
+&&\ldots h-h_0&=[y_{\mathfrak{c}}-\eta_{\mathfrak{c}}]_1
 \end{aligned}
 \end{equation}
 的形式。于是存在一个具有如下性质的正常数 $\varepsilon_0$：对于任意属于规定区间的 $t^0$ 值，只要一般地有
 \[
-|y_c-\eta_c|<\varepsilon_0.
+|y_{\mathfrak{c}}-\eta_{\mathfrak{c}}|<\varepsilon_0.
 \]
-，级数 (53) 就收敛。因此令上面引入的量 $\varepsilon$ 取值 $\varepsilon_0$，便可在方程 (53) 中普遍地把 $y_c$ 替换为 $Y_c$，从而把 $t,a,b,\ldots h$ 定义为 $\tau$ 的函数；这些函数具有与函数 $f_b(\tau)$ 相同的连续性性质。对于 $\tau=\tau_1$ 和 $\tau=\tau_2$，如此定义的值 $a,b,\ldots$ 显然分别过渡到 $a_0,b_0,\ldots$。至此，\textsc{Weierstrass} 构造的对应方法已经完成，因为每一个如此定义的值组 $t,a,b,\ldots$ 都满足方程
+，级数 (53) 就收敛。因此令上面引入的量 $\varepsilon$ 取值 $\varepsilon_0$，便可在方程 (53) 中普遍地把 $y_{\mathfrak{c}}$ 替换为 $Y_{\mathfrak{c}}$，从而把 $t,a,b,\ldots h$ 定义为 $\tau$ 的函数；这些函数具有与函数 $f_{\mathfrak{b}}(\tau)$ 相同的连续性性质。对于 $\tau=\tau_1$ 和 $\tau=\tau_2$，如此定义的值 $a,b,\ldots$ 显然分别过渡到 $a_0,b_0,\ldots$。至此，\textsc{Weierstrass} 构造的对应方法已经完成，因为每一个如此定义的值组 $t,a,b,\ldots$ 都满足方程
 \begin{equation}\tag{54}
-Y_c=\theta_c(t,a,b,\ldots h)
+Y_{\mathfrak{c}}=\theta_{\mathfrak{c}}(t,a,b,\ldots h)
 \end{equation}
-；因此诸量 $a,b,\ldots h$ 在诸量 $y_b$ 的区域内定义族 (47) 的一条极值曲线，它包含一个沿流形 $\Omega$ 运动的点 3，并且对此点给出方程
+；因此诸量 $a,b,\ldots h$ 在诸量 $y_{\mathfrak{b}}$ 的区域内定义族 (47) 的一条极值曲线，它包含一个沿流形 $\mathfrak{L}$ 运动的点 3，并且对此点给出方程
 \[
-y_c=Y_c
+y_{\mathfrak{c}}=Y_{\mathfrak{c}}
 \]
 ；自然，一般说来 $y_0$ 与 $Y_0$ 不同。
 
-若限于弱极值中所考虑的流形 $\Omega$，使不等式 (52) 在适当配对 $\tau$ 与 $t$ 时成立，则由函数 $\theta_b$ 的连续性立即得到，诸量
+若限于弱极值中所考虑的流形 $\mathfrak{L}$，使不等式 (52) 在适当配对 $\tau$ 与 $t$ 时成立，则由函数 $\theta_{\mathfrak{b}}$ 的连续性立即得到，诸量
 \begin{equation}\tag{55}
 \left|
-\frac{P_b}{P_p}
--\frac{\theta'_b(t,a,\ldots h)}{\theta'_p(t,a,\ldots h)}
+\frac{P_{\mathfrak{b}}}{P_{\mathfrak{p}}}
+-\frac{\theta'_{\mathfrak{b}}(t,a,\ldots h)}{\theta'_{\mathfrak{p}}(t,a,\ldots h)}
 \right|,
 \end{equation}
 %% SOURCE_PDF_PAGE: 0276
