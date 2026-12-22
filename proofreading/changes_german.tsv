@@ -1,0 +1,737 @@
+part of the book	place	print	text before	text after	case
+section III	p. 116	y=\mathfrak{y}(x,a,c)	y=\eta(x,a,c)	y=\mathfrak{y}(x,a,c)	letter
+section III	p. 115	f_1(t_0)+\sum_{\mathfrak{a}}^{2,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}-1}	f_1(t_0)+\sum_{a=2}^{\infty}f_a(t_0)(t-t_0)^{a-1}	f_1(t_0)+\sum_{\mathfrak{a}}^{2,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}-1}	sign
+section III	p. 115	\left|\sum_{\mathfrak{a}}^{2,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}-1}\right| <\frac{g}{\rho}\sum_{\mathfrak{a}}^{2,\infty}\left|\left(\frac{t-t_0}{\rho}\right)^{\mathfrak{a}-1}\right|	\left|\sum_{a=2}^{\infty}f_a(t_0)(t-t_0)^{a-1}\right| <\frac{g}{\rho}\sum_{a=2}^{\infty}\left|\left(\frac{t-t_0}{\rho}\right)^{a-1}\right|	\left|\sum_{\mathfrak{a}}^{2,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}-1}\right| <\frac{g}{\rho}\sum_{\mathfrak{a}}^{2,\infty}\left|\left(\frac{t-t_0}{\rho}\right)^{\mathfrak{a}-1}\right|	sign
+section III	p. 115	|f_{\mathfrak{a}}(t_0)|<g\rho^{-\mathfrak{a}}	|f_a(t_0)|<g\rho^{-a}	|f_{\mathfrak{a}}(t_0)|<g\rho^{-\mathfrak{a}}	letter
+section III	p. 115	in \(|f_{\mathfrak{a}}(t_0)|\) übergeht	in \(|f_a(t_0)|\) übergeht	in \(|f_{\mathfrak{a}}(t_0)|\) übergeht	letter
+section III	p. 115	\frac1{\mathfrak{a}!}\left|\frac{\partial^{\mathfrak{a}}D(t_0,t)}{\partial t^{\mathfrak{a}}}\right|<g\rho^{-\mathfrak{a}}	\frac1{a!}\left|\frac{\partial^aD(t_0,t)}{\partial t^a}\right|<g\rho^{-a}	\frac1{\mathfrak{a}!}\left|\frac{\partial^{\mathfrak{a}}D(t_0,t)}{\partial t^{\mathfrak{a}}}\right|<g\rho^{-\mathfrak{a}}	letter
+section III	p. 114	\sum_{\mathfrak{a}}^{1,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}}	\sum_a^{1,\infty}f_a(t_0)(t-t_0)^a	\sum_{\mathfrak{a}}^{1,\infty}f_{\mathfrak{a}}(t_0)(t-t_0)^{\mathfrak{a}}	letter
+section III	p. 114	\mathfrak{x}_t(t)&0&\mathfrak{x}_a(t)&\mathfrak{x}_c(t)\\ \mathfrak{y}_t(t)&0&\mathfrak{y}_a(t)&\mathfrak{y}_c(t)\\ 0&\mathfrak{x}_t(t_0)&\mathfrak{x}_a(t_0)&\mathfrak{x}_c(t_0)\\ 0&\mathfrak{y}_t(t_0)&\mathfrak{y}_a(t_0)&\mathfrak{y}_c(t_0)	\xi_t(t)&0&\xi_a(t)&\xi_c(t)\\ \eta_t(t)&0&\eta_a(t)&\eta_c(t)\\ 0&\xi_t(t_0)&\xi_a(t_0)&\xi_c(t_0)\\ 0&\eta_t(t_0)&\eta_a(t_0)&\eta_c(t_0)	\mathfrak{x}_t(t)&0&\mathfrak{x}_a(t)&\mathfrak{x}_c(t)\\ \mathfrak{y}_t(t)&0&\mathfrak{y}_a(t)&\mathfrak{y}_c(t)\\ 0&\mathfrak{x}_t(t_0)&\mathfrak{x}_a(t_0)&\mathfrak{x}_c(t_0)\\ 0&\mathfrak{y}_t(t_0)&\mathfrak{y}_a(t_0)&\mathfrak{y}_c(t_0)	letter
+section IV	p. 170	für \(\mathfrak{a}=1,2	für \(\alpha=1,2	für \(\mathfrak{a}=1,2	letter
+section IV	p. 170	d_{\mathfrak{a}}(t_0)=\frac{\partial^{\mathfrak{a}} D(t_0,t)}{\partial t^{\mathfrak{a}}}\bigg|^{t=t_0}	d_\alpha(t_0)=\frac{\partial^\alpha D(t_0,t)}{\partial t^\alpha}\bigg|_{t=t_0}	d_{\mathfrak{a}}(t_0)=\frac{\partial^{\mathfrak{a}} D(t_0,t)}{\partial t^{\mathfrak{a}}}\bigg|^{t=t_0}	letter
+section IV	p. 170	\frac{\partial D(t_0,t)}{\partial t}\bigg|^{t=t_0}\gtrless 0	\frac{\partial D(t_0,t)}{\partial t}\bigg|_{t=t_0}\gtrless 0	\frac{\partial D(t_0,t)}{\partial t}\bigg|^{t=t_0}\gtrless 0	sign
+section IV	p. 169	\theta_2(t)+\theta_3(t)\frac{\partial\lambda}{\partial a}=	\theta_2(t)+\theta_3(t)\frac{\partial\lambda}{\partial b}=	\theta_2(t)+\theta_3(t)\frac{\partial\lambda}{\partial a}=	sign
+section IV	p. 168	nicht identisch verchwindet, so	nicht identisch verschwindet, so	nicht identisch verchwindet, so	word
+section IV	p. 166	D\big|^{a=a_0,\,b=b_0,\,\lambda=\lambda_0}	D\big|_{a=a_0,\,b=b_0,\,\lambda=\lambda_0}	D\big|^{a=a_0,\,b=b_0,\,\lambda=\lambda_0}	sign
+section IV	p. 163	die Extremalen \(x=\varphi(x,a,\lambda)\)	die Extremalen \(y=\varphi(x,a,\lambda)\)	die Extremalen \(x=\varphi(x,a,\lambda)\)	sign
+section IV	p. 162	[\gamma'(x)-\Phi_x](f_{pp}+\lambda g_{pp})\big|^{x=x_0}	[\gamma'(x)-\Phi_x](f_{pp}+\lambda g_{pp})\big|_{x=x_0}	[\gamma'(x)-\Phi_x](f_{pp}+\lambda g_{pp})\big|^{x=x_0}	sign
+section IV	p. 162	\end{array}\right|^{x=x_0}	\end{array}\right|_{x=x_0}	\end{array}\right|^{x=x_0}	sign
+section IV	p. 161	\gamma'(x)\big|^{x=x_0}=0	\gamma'(x)\big|_{x=x_0}=0	\gamma'(x)\big|^{x=x_0}=0	sign
+section IV	p. 161	f_{pp}+\lambda g_{pp}\bigg|^0\gtrless 0	f_{pp}+\lambda g_{pp}\gtrless 0	f_{pp}+\lambda g_{pp}\bigg|^0\gtrless 0	sign
+section IV	p. 161	Der Bogen \(\mathfrak{E}_1\) ist	Der Bogen \(\mathfrak{C}_1\) ist	Der Bogen \(\mathfrak{E}_1\) ist	letter
+section IV	p. 160	die Curve \(\mathfrak{E}\) definirenden	die Curve \(\mathfrak{C}\) definirenden	die Curve \(\mathfrak{E}\) definirenden	letter
+section IV	p. 159	=\mathscr{E}(x,y,x',y',Dx,Dy)=0	=\mathfrak{E}(x,y,x',y',Dx,Dy)=0	=\mathscr{E}(x,y,x',y',Dx,Dy)=0	letter
+section IV	p. 159	der Curve \(\mathfrak{E}_1\) einen	der Curve \(\mathfrak{C}_1\) einen	der Curve \(\mathfrak{E}_1\) einen	letter
+section IV	p. 158	des Bogens \(\mathfrak{E}_1\); dann	des Bogens \(\mathfrak{C}_1\); dann	des Bogens \(\mathfrak{E}_1\); dann	letter
+section IV	p. 158	Ein solcher Bogen \(\mathfrak{E}_1\) ist	Ein solcher Bogen \(\mathfrak{C}_1\) ist	Ein solcher Bogen \(\mathfrak{E}_1\) ist	letter
+section IV	p. 158	bezeichnete Grösse \(\mathscr{E}\) verschwindet	bezeichnete Grösse \(\mathfrak{E}\) verschwindet	bezeichnete Grösse \(\mathscr{E}\) verschwindet	letter
+section IV	p. 158	auf der Hälfte \(\mathfrak{E}_1\) unterscheiden	auf der Hälfte \(\mathfrak{C}_1\) unterscheiden	auf der Hälfte \(\mathfrak{E}_1\) unterscheiden	letter
+section IV	p. 158	werde durch \(\mathfrak{E}_1\) bezeichnet	werde durch \(\mathfrak{C}_1\) bezeichnet	werde durch \(\mathfrak{E}_1\) bezeichnet	letter
+section IV	p. 158	die Richtung der Curve \(\mathfrak{E}\) nach	die Richtung der Curve \(\mathfrak{C}\) nach	die Richtung der Curve \(\mathfrak{E}\) nach	letter
+section IV	p. 158	in welche die Curve \(\mathfrak{E}\) in der	in welche die Curve \(\mathfrak{C}\) in der	in welche die Curve \(\mathfrak{E}\) in der	letter
+section IV	p. 158	wenn die Curve \(\mathfrak{E}\) im Punkte 1	wenn die Curve \(\mathfrak{C}\) im Punkte 1	wenn die Curve \(\mathfrak{E}\) im Punkte 1	letter
+section IV	p. 158	auf der Curve \(\mathfrak{E}\) in der Richtung	auf der Curve \(\mathfrak{C}\) in der Richtung	auf der Curve \(\mathfrak{E}\) in der Richtung	letter
+section IV	p. 158	\mathscr{E}(x,y,x',y',Dx,Dy)=\mathscr{E}(x,y,\xi_t,\eta_t,Dx,Dy)	\mathfrak{E}(x,y,x',y',Dx,Dy)=\mathfrak{E}(x,y,\xi_t,\eta_t,Dx,Dy)	\mathscr{E}(x,y,x',y',Dx,Dy)=\mathscr{E}(x,y,\xi_t,\eta_t,Dx,Dy)	letter
+section IV	p. 158	für die Curve \(\mathfrak{E}\) die	für die Curve \(\mathfrak{C}\) die	für die Curve \(\mathfrak{E}\) die	letter
+section IV	p. 158	auf die Curve \(\mathfrak{E}\) bezogen	auf die Curve \(\mathfrak{C}\) bezogen	auf die Curve \(\mathfrak{E}\) bezogen	letter
+section IV	p. 157	längs der Curve \(\mathfrak{E}\); bezeichnet	längs der Curve \(\mathfrak{C}\); bezeichnet	längs der Curve \(\mathfrak{E}\); bezeichnet	letter
+section IV	p. 157	die Curve \(\mathfrak{E}\) wird also	die Curve \(\mathfrak{C}\) wird also	die Curve \(\mathfrak{E}\) wird also	letter
+section IV	p. 157	so hat die Curve \(\mathfrak{E}\) im Punkte 1	so hat die Curve \(\mathfrak{C}\) im Punkte 1	so hat die Curve \(\mathfrak{E}\) im Punkte 1	letter
+section IV	p. 156	enthaltende Curve \(\mathfrak{E}\) dar	enthaltende Curve \(\mathfrak{C}\) dar	enthaltende Curve \(\mathfrak{E}\) dar	letter
+section IV	p. 156	x=x_1,\quad x=y_1.	x=x_1,\quad y=y_1.	x=x_1,\quad x=y_1.	sign
+section IV	p. 156	die Grösse \(\mathscr{E}\) aber	die Grösse \(\mathfrak{E}\) aber	die Grösse \(\mathscr{E}\) aber	letter
+section IV	p. 155	der \emph{extremale Brennpunkt} der	der extremale Brennpunkt der	der \emph{extremale Brennpunkt} der	emph
+section IV	p. 155	zum Punkte 0 \emph{conjugirt}, im	zum Punkte 0 conjugirt, im	zum Punkte 0 \emph{conjugirt}, im	emph
+section IV	p. 155	dass die Curve \(\mathfrak{L}\) mit	dass die Curve \(\Omega\) mit	dass die Curve \(\mathfrak{L}\) mit	letter
+section IV	p. 155	Rest der Curve \(\mathfrak{L}\) folgt	Rest der Curve \(\Omega\) folgt	Rest der Curve \(\mathfrak{L}\) folgt	letter
+section IV	p. 155	den Bogen \(\mathfrak{L}_1\) durchgeführt	den Bogen \(\Omega_1\) durchgeführt	den Bogen \(\mathfrak{L}_1\) durchgeführt	letter
+section IV	p. 155	K_{13}=\mathfrak{K}_{36}	K_{13}=\mathfrak{R}_{36}	K_{13}=\mathfrak{K}_{36}	letter
+section IV	p. 155	K_{13}\geq \mathfrak{K}_{35}	K_{13}\geq \mathfrak{R}_{35}	K_{13}\geq \mathfrak{K}_{35}	letter
+section IV	p. 155	\mathfrak{K}_{36}-\mathfrak{K}_{35}	\mathfrak{R}_{36}-\mathfrak{R}_{35}	\mathfrak{K}_{36}-\mathfrak{K}_{35}	letter
+section IV	p. 155	\mathfrak{K}_{36}>\mathfrak{K}_{35}	\mathfrak{R}_{36}>\mathfrak{R}_{35}	\mathfrak{K}_{36}>\mathfrak{K}_{35}	letter
+section IV	p. 155	deren Länge \(\mathfrak{K}_{36}\), wenn \(\mathfrak{K}_{35}\) der	deren Länge \(\mathfrak{R}_{36}\), wenn \(\mathfrak{R}_{35}\) der	deren Länge \(\mathfrak{K}_{36}\), wenn \(\mathfrak{K}_{35}\) der	letter
+section IV	p. 154	des Bogens \(\mathfrak{L}_1\) ist	des Bogens \(\Omega_1\) ist	des Bogens \(\mathfrak{L}_1\) ist	letter
+section IV	p. 154	K_{13}<\mathfrak{K}_{34}	K_{13}<\mathfrak{R}_{34}	K_{13}<\mathfrak{K}_{34}	letter
+section IV	p. 154	Theil \(\mathfrak{L}_1\) von der Curve \(\mathfrak{L}\) abschneiden	Theil \(\Omega_1\) von der Curve \(\Omega\) abschneiden	Theil \(\mathfrak{L}_1\) von der Curve \(\mathfrak{L}\) abschneiden	letter
+section IV	p. 154	welche wir \(\mathfrak{K}_{34}\) nennen	welche wir \(\mathfrak{R}_{34}\) nennen	welche wir \(\mathfrak{K}_{34}\) nennen	letter
+section IV	p. 154	längs der Curve \(\mathfrak{L}\) gemessene	längs der Curve \(\Omega\) gemessene	längs der Curve \(\mathfrak{L}\) gemessene	letter
+section IV	p. 154	auf der Curve \(\mathfrak{L}\) der Lage 1	auf der Curve \(\Omega\) der Lage 1	auf der Curve \(\mathfrak{L}\) der Lage 1	letter
+section IV	p. 148	woraus, da \(\mathscr{E}\) ein	woraus, da \(\mathfrak{E}\) ein	woraus, da \(\mathscr{E}\) ein	letter
+section IV	p. 148	\int_{\tau_4}^{\tau_2}\mathscr{E}\,dt	\int_{\tau_4}^{\tau_2}\mathfrak{E}\,d\tau	\int_{\tau_4}^{\tau_2}\mathscr{E}\,dt	sign
+section IV	p. 148	mit welchem \(\mathfrak{L}\) verglichen	mit welchem \(\Omega\) verglichen	mit welchem \(\mathfrak{L}\) verglichen	letter
+section IV	p. 148	des Bogens \(\mathfrak{L}\) durchzuführen	des Bogens \(\Omega\) durchzuführen	des Bogens \(\mathfrak{L}\) durchzuführen	letter
+section IV	p. 147	der Curve \(\mathfrak{L}\) gemessenen	der Curve \(\Omega\) gemessenen	der Curve \(\mathfrak{L}\) gemessenen	letter
+section IV	p. 147	eines Bogens \(\mathfrak{L}\) oder 12	eines Bogens \(\Omega\) oder 12	eines Bogens \(\mathfrak{L}\) oder 12	letter
+section IV	p. 147	verbindenden Linien \(\mathfrak{L}\).	verbindenden Linien \(\Omega\).	verbindenden Linien \(\mathfrak{L}\).	letter
+section IV	p. 147	Vorzeichen der Grösse \(\mathscr{E}\).	Vorzeichen der Grösse \(\mathfrak{E}\).	Vorzeichen der Grösse \(\mathscr{E}\).	letter
+section IV	p. 147	=\mathscr{E}\left(x,y,x',y'	=\mathfrak{E}\left(x,y,x',y'	=\mathscr{E}\left(x,y,x',y'	letter
+section IV	p. 147	=H_{x'}\frac{dx}{d\tau}+H_{y'}\frac{dy}{d\tau}-H	=H_x\frac{dx}{d\tau}+H_y\frac{dy}{d\tau}-H	=H_{x'}\frac{dx}{d\tau}+H_{y'}\frac{dy}{d\tau}-H	sign
+section IV	p. 146	nach welcher \(\mathscr{E}\) nur	nach welcher \(\mathfrak{E}\) nur	nach welcher \(\mathscr{E}\) nur	letter
+section IV	p. 146	auf die Curve \(\mathfrak{L}\) beziehen	auf die Curve \(\Omega\) beziehen	auf die Curve \(\mathfrak{L}\) beziehen	letter
+section IV	p. 146	eine Linie \(\mathfrak{L}\) verbunden	eine Linie \(\Omega\) verbunden	eine Linie \(\mathfrak{L}\) verbunden	letter
+section IV	p. 146	heisse das \emph{Feld} des Bogens	heisse das Feld des Bogens	heisse das \emph{Feld} des Bogens	emph
+section IV	p. 145	\left.\Lambda=H_{x'}\Gamma_y	\left.\Delta=H_{x'}\Gamma_y	\left.\Lambda=H_{x'}\Gamma_y	letter
+section IV	p. 145	\Gamma_x\xi_t+\Gamma_y\eta_t\gtrless0	\Gamma_x\xi_t+\Gamma_y\eta_t\neq0	\Gamma_x\xi_t+\Gamma_y\eta_t\gtrless0	sign
+section IV	p. 144	Die Curven \(\mathfrak{L}\) und	Die Curven \(\Omega\) und	Die Curven \(\mathfrak{L}\) und	letter
+section IV	p. 144	Beschränkung der Curve \(\mathfrak{L}\) erscheint	Beschränkung der Curve \(\Omega\) erscheint	Beschränkung der Curve \(\mathfrak{L}\) erscheint	letter
+section IV	p. 144	Beschränkung der Curven \(\mathfrak{L}\) erfüllt	Beschränkung der Curven \(\Omega\) erfüllt	Beschränkung der Curven \(\mathfrak{L}\) erfüllt	letter
+section IV	p. 143	\omega=\int_0\sqrt{1+y'^2}\,dt=\int_0\sqrt{1+\Sin^2\frac{t-b}{a}}\,dt =\int_0 \Cof	\omega=\int_0^t\sqrt{1+y'^2}\,dt=\int_0^t\sqrt{1+\Sin^2\frac{t-b}{a}}\,dt =\int_0^t \Cof	\omega=\int_0\sqrt{1+y'^2}\,dt=\int_0\sqrt{1+\Sin^2\frac{t-b}{a}}\,dt =\int_0 \Cof	sign
+section IV	p. 142	\mathscr{E}=(y+\lambda)	\mathfrak{E}=(y+\lambda)	\mathscr{E}=(y+\lambda)	letter
+section IV	p. 142	e^{\frac{-x+b}{a}}	e^{-\frac{x-b}{a}}	e^{\frac{-x+b}{a}}	sign
+section IV	p. 141	Beschränkung der Curven \(\mathfrak{L}\) ist	Beschränkung der Curven \(\Omega\) ist	Beschränkung der Curven \(\mathfrak{L}\) ist	letter
+section IV	p. 141	\overline{K}_{03}+K_{32}=\overline{K}_{01}+K_{12}=\overline{K}_{01}+\overline{K}_{12}=\overline{K}_{02}	\overline{K}_{03}+K_{32}=\overline{K}_{01}+K_{13}+K_{32}=\overline{K}_{01}+K_{12}=\overline{K}_{02}	\overline{K}_{03}+K_{32}=\overline{K}_{01}+K_{12}=\overline{K}_{01}+\overline{K}_{12}=\overline{K}_{02}	sign
+section IV	p. 141	die Curve \(\mathfrak{L}^0\) ganz	die Curve \(\Omega^0\) ganz	die Curve \(\mathfrak{L}^0\) ganz	letter
+section IV	p. 140	Raumcurven \(\mathfrak{L}^0\) einer	Raumcurven \(\Omega^0\) einer	Raumcurven \(\mathfrak{L}^0\) einer	letter
+section IV	p. 140	Curven \(\mathfrak{L}\) mit	Curven \(\Omega\) mit	Curven \(\mathfrak{L}\) mit	letter
+section IV	p. 140	der Curve \(\mathfrak{L}\) zusammengesetzten	der Curve \(\Omega\) zusammengesetzten	der Curve \(\mathfrak{L}\) zusammengesetzten	letter
+section IV	p. 140	der Curven \(\mathfrak{L}\) und	der Curven \(\Omega\) und	der Curven \(\mathfrak{L}\) und	letter
+section IV	p. 140	man der Curve \(\mathfrak{L}\) eine	man der Curve \(\Omega\) eine	man der Curve \(\mathfrak{L}\) eine	letter
+section IV	p. 140	die Curve \(\mathfrak{L}\) definirte	die Curve \(\Omega\) definirte	die Curve \(\mathfrak{L}\) definirte	letter
+section IV	p. 139	der Curve \(\mathfrak{L}\) gemessen	der Curve \(\Omega\) gemessen	der Curve \(\mathfrak{L}\) gemessen	letter
+section IV	p. 139	den Bogen \(\mathfrak{L}\), so	den Bogen \(\Omega\), so	den Bogen \(\mathfrak{L}\), so	letter
+section IV	p. 139	der Curve \(\mathfrak{L}\) angehörigen	der Curve \(\Omega\) angehörigen	der Curve \(\mathfrak{L}\) angehörigen	letter
+section IV	p. 139	Es sei ferner \(\mathfrak{L}\) eine	Es sei ferner \(\Omega\) eine	Es sei ferner \(\mathfrak{L}\) eine	letter
+section IV	p. 139	also \(\mathscr{E}\) positiv	also \(\mathfrak{E}\) positiv	also \(\mathscr{E}\) positiv	letter
+section IV	p. 138	und \(\mathscr{E}\) verschwindet	und \(\mathfrak{E}\) verschwindet	und \(\mathscr{E}\) verschwindet	letter
+section IV	p. 138	\mathscr{E}&=\left(y	\mathfrak{E}&=\left(y	\mathscr{E}&=\left(y	letter
+section IV	p. 137	die rechtwinkligen Coordinaten	die rechtwinkeligen Coordinaten	die rechtwinkligen Coordinaten	word
+section IV	p. 137	K_{03}=\omega=t\sqrt{a^2+b^2}	K_{04}=\omega=t\sqrt{a^2+b^2}	K_{03}=\omega=t\sqrt{a^2+b^2}	sign
+section IV	p. 136	das der Grösse \(\mathscr{E}\) zu	das der Grösse \(\mathfrak{E}\) zu	das der Grösse \(\mathscr{E}\) zu	letter
+section IV	p. 136	wenn dies von \(\mathscr{E}\) gilt	wenn dies von \(\mathfrak{E}\) gilt	wenn dies von \(\mathscr{E}\) gilt	letter
+section IV	p. 136	\quad \frac{1}{\lambda}\mathscr{E}	\quad \frac{1}{\lambda}\mathfrak{E}	\quad \frac{1}{\lambda}\mathscr{E}	letter
+section IV	p. 136	dass \(H\) und \(\mathscr{E}\) durch	dass \(H\) und \(\mathfrak{E}\) durch	dass \(H\) und \(\mathscr{E}\) durch	letter
+section IV	p. 136	betrachtete Grösse \(\mathscr{E}\) ein	betrachtete Grösse \(\mathfrak{E}\) ein	betrachtete Grösse \(\mathscr{E}\) ein	letter
+section IV	p. 135	Vorzeichen von \(\mathscr{E}\) überhaupt gesichert ist oder nur, wenn \(\mathfrak{L}\) in	Vorzeichen von \(\mathfrak{E}\) überhaupt gesichert ist oder nur, wenn \(\Omega\) in	Vorzeichen von \(\mathscr{E}\) überhaupt gesichert ist oder nur, wenn \(\mathfrak{L}\) in	letter
+section IV	p. 135	Curven 12 oder \(\mathfrak{L}\), welche	Curven 12 oder \(\Omega\), welche	Curven 12 oder \(\mathfrak{L}\), welche	letter
+section IV	p. 135	der Grösse \(\mathscr{E}\), 3)	der Grösse \(\mathfrak{E}\), 3)	der Grösse \(\mathscr{E}\), 3)	letter
+section IV	p. 135	Vorzeichen mit \(\mathscr{E}\) gemein	Vorzeichen mit \(\mathfrak{E}\) gemein	Vorzeichen mit \(\mathscr{E}\) gemein	letter
+section IV	p. 135	\int_{\tau_1}^{\tau_2}\mathscr{E}\,d\tau	\int_{\tau_1}^{\tau_2}\mathfrak{E}\,d\tau	\int_{\tau_1}^{\tau_2}\mathscr{E}\,d\tau	letter
+section IV	p. 135	verglichenen Curven \(\mathfrak{L}\) ausgeschlossen	verglichenen Curven \(\Omega\) ausgeschlossen	verglichenen Curven \(\mathfrak{L}\) ausgeschlossen	letter
+section IV	p. 135	Verschwinden von \(\mathscr{E}\), sowie	Verschwinden von \(\mathfrak{E}\), sowie	Verschwinden von \(\mathscr{E}\), sowie	letter
+section IV	p. 135	sind, \(\mathfrak{L}\) mit \(\mathfrak{C}\) zusammenfallen	sind, \(\Omega\) mit \(\mathfrak{C}\) zusammenfallen	sind, \(\mathfrak{L}\) mit \(\mathfrak{C}\) zusammenfallen	letter
+section IV	p. 135	Verschwände \(\mathscr{E}\) längs der ganzen Curve \(\mathfrak{L}\) in ordentlicher	Verschwände \(\mathfrak{E}\) längs der ganzen Curve \(\Omega\) in ordentlicher	Verschwände \(\mathscr{E}\) längs der ganzen Curve \(\mathfrak{L}\) in ordentlicher	letter
+section IV	p. 134	differenzirt	differenziirt	differenzirt	word
+section IV	p. 134	der Curve \(\mathfrak{L}\) überall ordentlich	der Curve \(\Omega\) überall ordentlich	der Curve \(\mathfrak{L}\) überall ordentlich	letter
+section IV	p. 134	Wenn \(\mathscr{E}\) längs	Wenn \(\mathfrak{E}\) längs	Wenn \(\mathscr{E}\) längs	letter
+section IV	p. 134	gezogenen Curven \(\mathfrak{L}\) überall	gezogenen Curven \(\Omega\) überall	gezogenen Curven \(\mathfrak{L}\) überall	letter
+section IV	p. 134	Hat \(\mathscr{E}\) stets	Hat \(\mathfrak{E}\) stets	Hat \(\mathscr{E}\) stets	letter
+section IV	p. 134	Eigenschaften von \(\mathscr{E}\) können	Eigenschaften von \(\mathfrak{E}\) können	Eigenschaften von \(\mathscr{E}\) können	letter
+section IV	p. 134	\frac{1}{d\tau}\mathscr{E}(x,y,x',y',Dx,Dy)= \mathscr{E}\left(x	\frac{1}{d\tau}\mathfrak{E}(x,y,x',y',Dx,Dy)= \mathfrak{E}\left(x	\frac{1}{d\tau}\mathscr{E}(x,y,x',y',Dx,Dy)= \mathscr{E}\left(x	letter
+section IV	p. 133	W\bigg|^{\tau_1}=\overline{J}_{01}+J_{12}, \quad W\bigg|^{\tau_2}=	W\bigg|_{\tau_1}=\overline{J}_{01}+J_{12}, \quad W\bigg|_{\tau_2}=	W\bigg|^{\tau_1}=\overline{J}_{01}+J_{12}, \quad W\bigg|^{\tau_2}=	sign
+section IV	p. 133	längs der Curve \(\mathfrak{L}\) gebildet	längs der Curve \(\Omega\) gebildet	längs der Curve \(\mathfrak{L}\) gebildet	letter
+section IV	p. 132	den ganzen Bogen \(\mathfrak{L}\)	den ganzen Bogen \(\Omega\)	den ganzen Bogen \(\mathfrak{L}\)	letter
+section IV	p. 132	längs der Curve \(\mathfrak{L}\) gebildet	längs der Curve \(\Omega\) gebildet	längs der Curve \(\mathfrak{L}\) gebildet	letter
+section IV	p. 132	des Gebietes \((\mathfrak{A})\) an	des Gebietes \(\mathfrak{A}\) an	des Gebietes \((\mathfrak{A})\) an	sign
+section IV	p. 131	des Feldes \((\mathfrak{A})\) angehörige	des Feldes \(\mathfrak{A}\) angehörige	des Feldes \((\mathfrak{A})\) angehörige	sign
+section IV	p. 131	auf \(\mathfrak{L}\) bezieht	auf \(\Omega\) bezieht	auf \(\mathfrak{L}\) bezieht	letter
+section IV	p. 131	von den Extremalen \((\mathfrak{A})\) bedeckten	von den Extremalen \(\mathfrak{A}\) bedeckten	von den Extremalen \((\mathfrak{A})\) bedeckten	sign
+section IV	p. 131	durch eine Curve \(\mathfrak{L}\) verbunden	durch eine Curve \(\Omega\) verbunden	durch eine Curve \(\mathfrak{L}\) verbunden	letter
+section IV	p. 131	für das Gebiet \((\mathfrak{A})\) von	für das Gebiet \(\mathfrak{A}\) von	für das Gebiet \((\mathfrak{A})\) von	sign
+section IV	p. 131	des Gebietes \((\mathfrak{A})\) angehört	des Gebietes \(\mathfrak{A}\) angehört	des Gebietes \((\mathfrak{A})\) angehört	sign
+section IV	p. 131	die Extremalen \((\mathfrak{A})\) bilden	die Extremalen \(\mathfrak{A}\) bilden	die Extremalen \((\mathfrak{A})\) bilden	sign
+section IV	p. 131	im Gebiet \((\mathfrak{A})\) nicht	im Gebiet \(\mathfrak{A}\) nicht	im Gebiet \((\mathfrak{A})\) nicht	sign
+section IV	p. 129	der Schar \((\mathfrak{A})\) ergebe	der Schar \(\mathfrak{A}\) ergebe	der Schar \((\mathfrak{A})\) ergebe	sign
+section IV	p. 129	der Schar \((\mathfrak{A})\) bedeckt	der Schar \(\mathfrak{A}\) bedeckt	der Schar \((\mathfrak{A})\) bedeckt	sign
+section IV	p. 128	dem Gebiet \((\mathfrak{A})\) angehöriger	dem Gebiet \(\mathfrak{A}\) angehöriger	dem Gebiet \((\mathfrak{A})\) angehöriger	sign
+section IV	p. 128	ebenfalls durch \((\mathfrak{A})\).	ebenfalls durch \(\mathfrak{A}\).	ebenfalls durch \((\mathfrak{A})\).	sign
+section IV	p. 128	mögen im Gebiete \((\mathfrak{A})\) zu	mögen im Gebiete \(\mathfrak{A}\) zu	mögen im Gebiete \((\mathfrak{A})\) zu	sign
+section IV	p. 128	In diesem Gebiete \((\mathfrak{A})\) sei	In diesem Gebiete \(\mathfrak{A}\) sei	In diesem Gebiete \((\mathfrak{A})\) sei	sign
+section IV	p. 128	begrenzten Gebiete \((\mathfrak{A})\) angehört	begrenzten Gebiete \(\mathfrak{A}\) angehört	begrenzten Gebiete \((\mathfrak{A})\) angehört	sign
+section IV	p. 122	in seinem Inneren	in seinem Innern	in seinem Inneren	word
+section IV	p. 121	\int_0^1dt\{R\delta x+S\delta y +[\delta x,\delta y,\delta x',\delta y']_2\},	\int_0^1dt\{R\delta x+S\delta y\} +[\delta x,\delta y,\delta x',\delta y']_2,	\int_0^1dt\{R\delta x+S\delta y +[\delta x,\delta y,\delta x',\delta y']_2\},	sign
+section IV	p. 121	g_{\mathfrak{b}}(x_0+\delta x_0,\ldots,y_1+\delta y_1)=0	g_b(x_0+\delta x_0,\ldots,y_1+\delta y_1)=0	g_{\mathfrak{b}}(x_0+\delta x_0,\ldots,y_1+\delta y_1)=0	letter
+section IV	p. 121	g_{\mathfrak{b}}(x_0,y_0,x_1,y_1)=0	g_b(x_0,y_0,x_1,y_1)=0	g_{\mathfrak{b}}(x_0,y_0,x_1,y_1)=0	letter
+section IV	p. 120	nennen wir eine \emph{Extremale} für	nennen wir eine Extremale für	nennen wir eine \emph{Extremale} für	emph
+section IV	p. 119	auf der Strecke 01, ebenso	auf der Strecke 01; ebenso	auf der Strecke 01, ebenso	word
+section V	p. 192	Die Grösse \(\mathscr E\) verschwindet, da	Die Grösse \(\mathfrak E\) verschwindet, da	Die Grösse \(\mathscr E\) verschwindet, da	letter
+section V	p. 192	Die Grösse \(\mathscr E\) kann	Die Grösse \(\mathfrak E\) kann	Die Grösse \(\mathscr E\) kann	letter
+section V	p. 192	Verschwinden der Grösse \(\mathscr E\) in	Verschwinden der Grösse \(\mathfrak E\) in	Verschwinden der Grösse \(\mathscr E\) in	letter
+section V	p. 192	\mathscr E^- = \mathscr E^+=0	\mathfrak E^- = \mathfrak E^+=0	\mathscr E^- = \mathscr E^+=0	letter
+section V	p. 191	und \(\mathscr E^+\) im Punkte 2	und \(\mathfrak E^+\) im Punkte 2	und \(\mathscr E^+\) im Punkte 2	letter
+section V	p. 191	die Grösse \(\mathscr E^-\) für	die Grösse \(\mathfrak E^-\) für	die Grösse \(\mathscr E^-\) für	letter
+section V	p. 191	=\mathscr E^-D\tau_- -\mathscr E^+D\tau_+	=\mathfrak E^-D\tau_- -\mathfrak E^+D\tau_+	=\mathscr E^-D\tau_- -\mathscr E^+D\tau_+	letter
+section V	p. 191	&=H_{x'}^-\frac{dx}{d\tau_-}+H_{y'}^-\frac{dy}{\delta\tau_-}\bigg|^1	&=H_{x'}^-\frac{dx}{d\tau_-}+H_{y'}^-\frac{dy}{d\tau_-}\bigg|^1	&=H_{x'}^-\frac{dx}{d\tau_-}+H_{y'}^-\frac{dy}{\delta\tau_-}\bigg|^1	sign
+section V	p. 189	\(\delta t_\pm\), \(da_-\), \(\delta b_\pm\) aufgelöst	\(\delta t_\pm\), \(\delta a_-\), \(\delta b_\pm\) aufgelöst	\(\delta t_\pm\), \(da_-\), \(\delta b_\pm\) aufgelöst	sign
+section V	p. 189	\delta y_++[dt_+,\delta a_+,\delta b_+]_2	\delta y_++[\delta t_+,\delta a_+,\delta b_+]_2	\delta y_++[dt_+,\delta a_+,\delta b_+]_2	sign
+section V	p. 185	\(\delta a_\pm\), \(db_\pm\), \(\delta t_\pm\) so	\(\delta a_\pm\), \(\delta b_\pm\), \(\delta t_\pm\) so	\(\delta a_\pm\), \(db_\pm\), \(\delta t_\pm\) so	sign
+section V	p. 185	der gebrochenen Linie, 012, sobald	der gebrochenen Linie 012, sobald	der gebrochenen Linie, 012, sobald	word
+section V	p. 181	\frac{\partial\overline{K}_{01}}{\partial a}\frac{da}{db}	\frac{\partial\overline{K}_{01}}{\partial a}\frac{da}{d\lambda}	\frac{\partial\overline{K}_{01}}{\partial a}\frac{da}{db}	sign
+section V	p. 180	definirten Werthsystemes	definirten Werthsystems	definirten Werthsystemes	word
+section V	p. 180	die Grösse \(\mathscr{E}\) nur	die Grösse \(\mathfrak{E}\) nur	die Grösse \(\mathscr{E}\) nur	letter
+section V	p. 179	die Grösse \(\mathscr{E}\) bei	die Grösse \(\mathfrak{E}\) bei	die Grösse \(\mathscr{E}\) bei	letter
+section V	p. 179	F_{x'}=\frac{d}{dt}\frac{yx'}{\sqrt{x'^2+y'^2}}=0	F_x-\frac{d}{dt}\frac{yx'}{\sqrt{x'^2+y'^2}}=0	F_{x'}=\frac{d}{dt}\frac{yx'}{\sqrt{x'^2+y'^2}}=0	sign
+section V	p. 178	mittelst des in § 34	mittels des in § 34	mittelst des in § 34	word
+section V	p. 178	nach dem Inneren des	nach dem Innern des	nach dem Inneren des	word
+section V	p. 178	so kann \(\mathscr{E}\) nicht	so kann \(\mathfrak{E}\) nicht	so kann \(\mathscr{E}\) nicht	letter
+section V	p. 177	nach dem Inneren von	nach dem Innern von	nach dem Inneren von	word
+section V	p. 177	die Grösse \(\mathscr{E}\) muss	die Grösse \(\mathfrak{E}\) muss	die Grösse \(\mathscr{E}\) muss	letter
+section V	p. 176	Summe \(\overline{J}_{03}+J_{32}\) bei	Summe \(\overline{J}_{03}+\overline{J}_{32}\) bei	Summe \(\overline{J}_{03}+J_{32}\) bei	sign
+section V	p. 176	diese Grösse \(\mathscr{E}\) von	diese Grösse \(\mathfrak{E}\) von	diese Grösse \(\mathscr{E}\) von	letter
+section V	p. 176	für die Curve \(\mathfrak{L}\) bewiesen	für die Curve \(\Omega\) bewiesen	für die Curve \(\mathfrak{L}\) bewiesen	letter
+section V	p. 174	\textbf{Zweites Beispiel. Aufgabe} VII (§ 11).	\textbf{Zweites Beispiel.} Aufgabe VII (§ 11).	\textbf{Zweites Beispiel. Aufgabe} VII (§ 11).	emph
+section V	p. 173	Verschiebung des Eckpunktes	Verschiebung des Eckpunkts	Verschiebung des Eckpunktes	word
+section V	p. 173	=u\mathscr{E}(x_1,y_1,x'_{-},y'_{-},x'_{+},y'_{+}) -v\mathscr{E}(x_1	=u\mathfrak{E}(x_1,y_1,x'_{-},y'_{-},x'_{+},y'_{+}) -v\mathfrak{E}(x_1	=u\mathscr{E}(x_1,y_1,x'_{-},y'_{-},x'_{+},y'_{+}) -v\mathscr{E}(x_1	letter
+section VI	p. 225	Die Grösse \(\mathscr{E}^0\) ist	Die Grösse \(\mathfrak{E}^0\) ist	Die Grösse \(\mathscr{E}^0\) ist	letter
+section VI	p. 225	y=y_0+\int^{\omega+\alpha}	y=y_0+\int_\alpha^{\omega+\alpha}	y=y_0+\int^{\omega+\alpha}	sign
+section VI	p. 223	und \(\mathscr{E}^0\) von festem	und \(\mathfrak{E}^0\) von festem	und \(\mathscr{E}^0\) von festem	letter
+section VI	p. 223	und \(\mathfrak{L}\) fallen zusammen, wenn \(\mathscr{E}^0\) überall	und \(\Omega\) fallen zusammen, wenn \(\mathfrak{E}^0\) überall	und \(\mathfrak{L}\) fallen zusammen, wenn \(\mathscr{E}^0\) überall	letter
+section VI	p. 223	der letzten \(\omega^{(\mathfrak{a}-1)}\) durch	der letzten \(\omega^{(a-1)}\) durch	der letzten \(\omega^{(\mathfrak{a}-1)}\) durch	letter
+section VI	p. 223	\omega_t^{(\mathfrak{a}-1)}\frac{dt}{d\tau} +\omega_a^{(\mathfrak{a}-1)}\frac{da}{d\tau} +\cdots+\omega_\lambda^{(\mathfrak{a}-1)}\frac{d\lambda}{d\tau} =\omega_t^{(\mathfrak{a}-1)}	\omega_t^{(a-1)}\frac{dt}{d\tau} +\omega_a^{(a-1)}\frac{da}{d\tau} +\cdots+\omega_\lambda^{(a-1)}\frac{d\lambda}{d\tau} =\omega_t^{(a-1)}	\omega_t^{(\mathfrak{a}-1)}\frac{dt}{d\tau} +\omega_a^{(\mathfrak{a}-1)}\frac{da}{d\tau} +\cdots+\omega_\lambda^{(\mathfrak{a}-1)}\frac{d\lambda}{d\tau} =\omega_t^{(\mathfrak{a}-1)}	letter
+section VI	p. 223	man für \(\mathfrak{a}=1,2	man für \(a=1,2	man für \(\mathfrak{a}=1,2	letter
+section VI	p. 223	der ganzen Curve \(\mathfrak{L}\), wenn	der ganzen Curve \(\Omega\), wenn	der ganzen Curve \(\mathfrak{L}\), wenn	letter
+section VI	p. 223	so verschwindet \(\mathscr{E}^0\) nach	so verschwindet \(\mathfrak{E}^0\) nach	so verschwindet \(\mathscr{E}^0\) nach	letter
+section VI	p. 223	definirte Ausdruck \(\mathscr{E}\),	definirte Ausdruck \(\mathfrak{E}\),	definirte Ausdruck \(\mathscr{E}\),	letter
+section VI	p. 223	-\overline{F}-\lambda\overline{G} =\mathscr{E}^0	-\overline{F}-\lambda\overline{G} =\mathfrak{E}^0	-\overline{F}-\lambda\overline{G} =\mathscr{E}^0	letter
+section VI	p. 222	der zweite auf \(\mathfrak{L}\) bezieht.	der zweite auf \(\Omega\) bezieht.	der zweite auf \(\mathfrak{L}\) bezieht.	letter
+section VI	p. 222	auf der Curve \(\mathfrak{L}\) zum	auf der Curve \(\Omega\) zum	auf der Curve \(\mathfrak{L}\) zum	letter
+section VI	p. 222	auf der Curve \(\mathfrak{L}\) dem	auf der Curve \(\Omega\) dem	auf der Curve \(\mathfrak{L}\) dem	letter
+section VI	p. 222	sich auf \(\mathfrak{L}\) bezieht, einen	sich auf \(\Omega\) bezieht, einen	sich auf \(\mathfrak{L}\) bezieht, einen	letter
+section VI	p. 222	zur Curve \(\mathfrak{L}\) dieselbe	zur Curve \(\Omega\) dieselbe	zur Curve \(\mathfrak{L}\) dieselbe	letter
+section VI	p. 222	\sum_{\mathfrak{a}}^{1,n}\left[R_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +S_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right]	\sum_a^{1,n}\left[R_a\frac{dx^{(a-1)}}{d\tau} +S_a\frac{dy^{(a-1)}}{d\tau}\right]	\sum_{\mathfrak{a}}^{1,n}\left[R_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +S_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right]	letter
+section VI	p. 222	\sum_{\mathfrak{a}}^{1,n}\left[P_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +Q_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right]	\sum_a^{1,n}\left[P_a\frac{dx^{(a-1)}}{d\tau} +Q_a\frac{dy^{(a-1)}}{d\tau}\right]	\sum_{\mathfrak{a}}^{1,n}\left[P_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +Q_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right]	letter
+section VI	p. 221	Punkt der Curve \(\mathfrak{L}\), und	Punkt der Curve \(\Omega\), und	Punkt der Curve \(\mathfrak{L}\), und	letter
+section VI	p. 221	links über \(\mathfrak{L}\), rechts	links über \(\Omega\), rechts	links über \(\mathfrak{L}\), rechts	letter
+section VI	p. 221	und \(\mathfrak{L}\) eine Curve 12	und \(\Omega\) eine Curve 12	und \(\mathfrak{L}\) eine Curve 12	letter
+section VI	p. 221	R=R_0=\sum_{\mathfrak{a}}^{0,n}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial G}{\partial x^{(\mathfrak{a})}}, \quad S=S_0=\sum_{\mathfrak{a}}^{0,n}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial G}{\partial y^{(\mathfrak{a})}}	R=R_0=\sum_a^{0,n}(-1)^a\frac{d^a}{dt^a}\frac{\partial G}{\partial x^{(a)}}, \quad S=S_0=\sum_a^{0,n}(-1)^a\frac{d^a}{dt^a}\frac{\partial G}{\partial y^{(a)}}	R=R_0=\sum_{\mathfrak{a}}^{0,n}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial G}{\partial x^{(\mathfrak{a})}}, \quad S=S_0=\sum_{\mathfrak{a}}^{0,n}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial G}{\partial y^{(\mathfrak{a})}}	letter
+section VI	p. 221	G=\sum_{\mathfrak{a}}^{1,n}\bigl[R_{\mathfrak{a}}x^{(\mathfrak{a})}+S_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	G=\sum_a^{1,n}\bigl[R_ax^{(a)}+S_ay^{(a)}\bigr]	G=\sum_{\mathfrak{a}}^{1,n}\bigl[R_{\mathfrak{a}}x^{(\mathfrak{a})}+S_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	letter
+section VI	p. 220	\[\left| \begin{array}{ccc}	\[= \left| \begin{array}{ccc}	\[\left| \begin{array}{ccc}	sign
+section VI	p. 219	+\cos b\,\dfrac{dy}{dt}}	+\cos b\,\dfrac{d\overline{y}}{dt}}	+\cos b\,\dfrac{dy}{dt}}	sign
+section VI	p. 219	Grösse ist; \(\mathscr{E}\) ist	Grösse ist; \(\mathfrak{E}\) ist	Grösse ist; \(\mathscr{E}\) ist	letter
+section VI	p. 219	\mathscr{E}=-\frac{F^2}{\overline{F}}	\mathfrak{E}=-\frac{F^2}{\overline{F}}	\mathscr{E}=-\frac{F^2}{\overline{F}}	letter
+section VI	p. 218	y=\sum_{\mathfrak{a}}^{0,\infty}y_0^{(\mathfrak{a})}\frac{(x-x_0)^{\mathfrak{a}}}{\mathfrak{a}!},\quad y^{(\mathfrak{b})}=\sum_{\mathfrak{a}}^{0,\infty}y_0^{(\mathfrak{b}+\mathfrak{a})}\frac{(x-x_0)^{\mathfrak{a}}}{\mathfrak{a}!}	y=\sum_a^{0,\infty}y_0^{(a)}\frac{(x-x_0)^a}{a!},\quad y^{(b)}=\sum_a^{0,\infty}y_0^{(b+a)}\frac{(x-x_0)^a}{a!}	y=\sum_{\mathfrak{a}}^{0,\infty}y_0^{(\mathfrak{a})}\frac{(x-x_0)^{\mathfrak{a}}}{\mathfrak{a}!},\quad y^{(\mathfrak{b})}=\sum_{\mathfrak{a}}^{0,\infty}y_0^{(\mathfrak{b}+\mathfrak{a})}\frac{(x-x_0)^{\mathfrak{a}}}{\mathfrak{a}!}	letter
+section VI	p. 218	auf den Curven \(\mathfrak{L}\) und	auf den Curven \(\Omega\) und	auf den Curven \(\mathfrak{L}\) und	letter
+section VI	p. 218	gegenüber den Curven \(\mathfrak{L}\) ein	gegenüber den Curven \(\Omega\) ein	gegenüber den Curven \(\mathfrak{L}\) ein	letter
+section VI	p. 217	verschiedene Curve \(\mathfrak{L}\) von	verschiedene Curve \(\Omega\) von	verschiedene Curve \(\mathfrak{L}\) von	letter
+section VI	p. 217	Die Grösse \(\mathscr{E}\) ist	Die Grösse \(\mathfrak{E}\) ist	Die Grösse \(\mathscr{E}\) ist	letter
+section VI	p. 217	sich auf der Curve \(\mathfrak{L}\) stetig	sich auf der Curve \(\Omega\) stetig	sich auf der Curve \(\mathfrak{L}\) stetig	letter
+section VI	p. 217	auch auf der Curve \(\mathfrak{L}\) das	auch auf der Curve \(\Omega\) das	auch auf der Curve \(\mathfrak{L}\) das	letter
+section VI	p. 217	in der Nähe des Systemes	in der Nähe des Systems	in der Nähe des Systemes	word
+section VI	p. 217	auch die Curve \(\mathfrak{L}\) genügen	auch die Curve \(\Omega\) genügen	auch die Curve \(\mathfrak{L}\) genügen	letter
+section VI	p. 217	erhaltenen Werthsystemes ihrer	erhaltenen Werthsystems ihrer	erhaltenen Werthsystemes ihrer	word
+section VI	p. 216	Werth von \(\mathfrak{a}\) das	Werth von \(a\) das	Werth von \(\mathfrak{a}\) das	letter
+section VI	p. 216	\ldots\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}}; \quad \omega,\omega',\ldots\omega^{(\mathfrak{a}-1)}	\ldots\frac{d^ay}{dx^a}; \quad \omega,\omega',\ldots\omega^{(a-1)}	\ldots\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}}; \quad \omega,\omega',\ldots\omega^{(\mathfrak{a}-1)}	letter
+section VI	p. 216	der ganzen Curve \(\mathfrak{L}\) überall	der ganzen Curve \(\Omega\) überall	der ganzen Curve \(\mathfrak{L}\) überall	letter
+section VI	p. 216	für die Curve \(\mathfrak{L}\) und	für die Curve \(\Omega\) und	für die Curve \(\mathfrak{L}\) und	letter
+section VI	p. 216	des für \(\mathscr{E}\) erhaltenen	des für \(\mathfrak{E}\) erhaltenen	des für \(\mathscr{E}\) erhaltenen	letter
+section VI	p. 216	\mathscr{E}=-\frac12(F_1)_m	\mathfrak{E}=-\frac12(F_1)_m	\mathscr{E}=-\frac12(F_1)_m	letter
+section VI	p. 216	das Vorzeichen der Grösse \(\mathscr{E}\) fest	das Vorzeichen der Grösse \(\mathfrak{E}\) fest	das Vorzeichen der Grösse \(\mathscr{E}\) fest	letter
+section VI	p. 216	allen Curven \(\mathfrak{L}\), je nachdem \(\mathscr{E}\) positiv	allen Curven \(\Omega\), je nachdem \(\mathfrak{E}\) positiv	allen Curven \(\mathfrak{L}\), je nachdem \(\mathscr{E}\) positiv	letter
+section VI	p. 215	herangezogenen Curven \(\mathfrak{L}\) ein	herangezogenen Curven \(\Omega\) ein	herangezogenen Curven \(\mathfrak{L}\) ein	letter
+section VI	p. 215	die Grösse \(\mathscr{E}\) hat	die Grösse \(\mathfrak{E}\) hat	die Grösse \(\mathscr{E}\) hat	letter
+section VI	p. 215	mit der Curve \(\mathfrak{L}\) eine	mit der Curve \(\Omega\) eine	mit der Curve \(\mathfrak{L}\) eine	letter
+section VI	p. 215	(\overline{q}-q)=\mathscr{E}	(\overline{q}-q)=\mathfrak{E}	(\overline{q}-q)=\mathscr{E}	letter
+section VI	p. 215	längs der Curve \(\mathfrak{L}\) gebildete	längs der Curve \(\Omega\) gebildete	längs der Curve \(\mathfrak{L}\) gebildete	letter
+section VI	p. 215	\\ &=\sum_{\mathfrak{a}}^{1,n-1}\bigl[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	\\ &=\sum_a^{1,n-1}\bigl[P_ax^{(a)}+Q_ay^{(a)}\bigr]	\\ &=\sum_{\mathfrak{a}}^{1,n-1}\bigl[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	letter
+section VI	p. 215	\frac{d\overline{J}_{03}}{d\tau} &=\sum_{\mathfrak{a}}^{1,n-1}\bigl[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	\frac{d\overline{J}_{03}}{d\tau} &=\sum_a^{1,n-1}\bigl[P_ax^{(a)}+Q_ay^{(a)}\bigr]	\frac{d\overline{J}_{03}}{d\tau} &=\sum_{\mathfrak{a}}^{1,n-1}\bigl[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}\bigr]	letter
+section VI	p. 214	\frac{dx^{(\mathfrak{a}-1)}}{d\tau}=\frac{d^{\mathfrak{a}}x}{d\tau^{\mathfrak{a}}},\quad \frac{dy^{(\mathfrak{a}-1)}}{d\tau}=\frac{d^{\mathfrak{a}}y}{d\tau^{\mathfrak{a}}}	\frac{dx^{(a-1)}}{d\tau}=\frac{d^a x}{d\tau^a},\quad \frac{dy^{(a-1)}}{d\tau}=\frac{d^a y}{d\tau^a}	\frac{dx^{(\mathfrak{a}-1)}}{d\tau}=\frac{d^{\mathfrak{a}}x}{d\tau^{\mathfrak{a}}},\quad \frac{dy^{(\mathfrak{a}-1)}}{d\tau}=\frac{d^{\mathfrak{a}}y}{d\tau^{\mathfrak{a}}}	letter
+section VI	p. 214	für \(\mathfrak{a}=1,2,3	für \(a=1,2,3	für \(\mathfrak{a}=1,2,3	letter
+section VI	p. 214	Bogen der Curve \(\mathfrak{L}\); nach	Bogen der Curve \(\Omega\); nach	Bogen der Curve \(\mathfrak{L}\); nach	letter
+section VI	p. 214	mit der Curve \(\mathfrak{L}\) in einer	mit der Curve \(\Omega\) in einer	mit der Curve \(\mathfrak{L}\) in einer	letter
+section VI	p. 214	längs der Curve \(\mathfrak{L}\) laufen	längs der Curve \(\Omega\) laufen	längs der Curve \(\mathfrak{L}\) laufen	letter
+section VI	p. 214	ein \emph{Feld} des Bogens 12	ein Feld des Bogens 12	ein \emph{Feld} des Bogens 12	emph
+section VI	p. 213	Element der Curve \(\mathfrak{L}\) giebt	Element der Curve \(\Omega\) giebt	Element der Curve \(\mathfrak{L}\) giebt	letter
+section VI	p. 213	längs der Curve \(\mathfrak{L}\) Functionen	längs der Curve \(\Omega\) Functionen	längs der Curve \(\mathfrak{L}\) Functionen	letter
+section VI	p. 213	durch eine Curve \(\mathfrak{L}\) verbunden	durch eine Curve \(\Omega\) verbunden	durch eine Curve \(\mathfrak{L}\) verbunden	letter
+section VI	p. 213	\sum_{\mathfrak{a}}^{1,n}\left(P_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +Q_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right)	\sum_a^{1,n}\left(P_a\frac{dx^{(a-1)}}{d\tau} +Q_a\frac{dy^{(a-1)}}{d\tau}\right)	\sum_{\mathfrak{a}}^{1,n}\left(P_{\mathfrak{a}}\frac{dx^{(\mathfrak{a}-1)}}{d\tau} +Q_{\mathfrak{a}}\frac{dy^{(\mathfrak{a}-1)}}{d\tau}\right)	letter
+section VI	p. 213	\sum_{\mathfrak{a}}^{1,n}\Bigl\{ P_{\mathfrak{a}}\left(\xi^{(\mathfrak{a})}\frac{dt}{d\tau}+\xi_a^{(\mathfrak{a}-1)}\frac{da}{d\tau}+\cdots\right) +Q_{\mathfrak{a}}\left(\eta^{(\mathfrak{a})}\frac{dt}{d\tau}+\eta_a^{(\mathfrak{a}-1)}\frac{da}{d\tau}+\cdots\right)	\sum_a^{1,n}\Bigl\{ P_a\left(\xi^{(a)}\frac{dt}{d\tau}+\xi_a^{(a-1)}\frac{da}{d\tau}+\cdots\right) +Q_a\left(\eta^{(a)}\frac{dt}{d\tau}+\eta_a^{(a-1)}\frac{da}{d\tau}+\cdots\right)	\sum_{\mathfrak{a}}^{1,n}\Bigl\{ P_{\mathfrak{a}}\left(\xi^{(\mathfrak{a})}\frac{dt}{d\tau}+\xi_a^{(\mathfrak{a}-1)}\frac{da}{d\tau}+\cdots\right) +Q_{\mathfrak{a}}\left(\eta^{(\mathfrak{a})}\frac{dt}{d\tau}+\eta_a^{(\mathfrak{a}-1)}\frac{da}{d\tau}+\cdots\right)	letter
+section VI	p. 213	differenzirbare	differenzierbare	differenzirbare	word
+section VI	p. 213	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi_a^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\eta_a^{(\mathfrak{a}-1)}\bigr]\bigg|^3	\sum_a^{1,n}\bigl[P_a\xi_a^{(a-1)}+Q_a\eta_a^{(a-1)}\bigr]\bigg|^3	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi_a^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\eta_a^{(\mathfrak{a}-1)}\bigr]\bigg|^3	letter
+section VI	p. 213	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi_a^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\eta_a^{(\mathfrak{a}-1)}\bigr]\bigg|_0^3	\sum_a^{1,n}\bigl[P_a\xi_a^{(a-1)}+Q_a\eta_a^{(a-1)}\bigr]\bigg|_0^3	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi_a^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\eta_a^{(\mathfrak{a}-1)}\bigr]\bigg|_0^3	letter
+section VI	p. 212	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi^{(\mathfrak{a})}+Q_{\mathfrak{a}}\eta^{(\mathfrak{a})}\bigr]	\sum_a^{1,n}\bigl[P_a\xi^{(a)}+Q_a\eta^{(a)}\bigr]	\sum_{\mathfrak{a}}^{1,n}\bigl[P_{\mathfrak{a}}\xi^{(\mathfrak{a})}+Q_{\mathfrak{a}}\eta^{(\mathfrak{a})}\bigr]	letter
+section VI	p. 212	\eta_a\bigg|^0\cdots\eta_a^{(n-1)}\bigg|=0	\eta_a\bigg|^0=\cdots=\eta_a^{(n-1)}\bigg|^0=0	\eta_a\bigg|^0\cdots\eta_a^{(n-1)}\bigg|=0	sign
+section VI	p. 211	\varphi_{\mathfrak{a}}\bigg|^0=0,\quad \mathfrak{a}=1,2	\varphi_a\bigg|^0=0,\quad a=1,2	\varphi_{\mathfrak{a}}\bigg|^0=0,\quad \mathfrak{a}=1,2	letter
+section VI	p. 211	\frac{d\varphi_{\mathfrak{a}}}{dt}=\varphi_{\mathfrak{a}+1}	\frac{d\varphi_a}{dt}=\varphi_{a+1}	\frac{d\varphi_{\mathfrak{a}}}{dt}=\varphi_{\mathfrak{a}+1}	letter
+section VI	p. 211	\varphi_{\mathfrak{a}}&=x'x^{(\mathfrak{a})}+y'y^{(\mathfrak{a})}+\cdots=0,\quad (\mathfrak{a}=2,3	\varphi_a&=x'x^{(a)}+y'y^{(a)}+\cdots=0,\quad (a=2,3	\varphi_{\mathfrak{a}}&=x'x^{(\mathfrak{a})}+y'y^{(\mathfrak{a})}+\cdots=0,\quad (\mathfrak{a}=2,3	letter
+section VI	p. 211	erhaltenen Gleichungssystemes von	erhaltenen Gleichungssystems von	erhaltenen Gleichungssystemes von	word
+section VI	p. 210	\frac{dx^{(\mathfrak{a})}}{dt}=x^{(\mathfrak{a}+1)},\quad \frac{dy^{(\mathfrak{a})}}{dt}=y^{(\mathfrak{a}+1)}\quad (\mathfrak{a}=0,1	\frac{dx^{(a)}}{dt}=x^{(a+1)},\quad \frac{dy^{(a)}}{dt}=y^{(a+1)}\quad (a=0,1	\frac{dx^{(\mathfrak{a})}}{dt}=x^{(\mathfrak{a}+1)},\quad \frac{dy^{(\mathfrak{a})}}{dt}=y^{(\mathfrak{a}+1)}\quad (\mathfrak{a}=0,1	letter
+section VI	p. 210	dass \(F_1\) nicht verschwinde.	dass \(F_1\) nicht verschwindet.	dass \(F_1\) nicht verschwinde.	word
+section VI	p. 209	\emph{Osculationsinvariante} \(\mathfrak{a}^{\mathrm{ter}}\) Ordnung	\emph{Osculationsinvariante} \(a^{\mathrm{ter}}\) Ordnung	\emph{Osculationsinvariante} \(\mathfrak{a}^{\mathrm{ter}}\) Ordnung	letter
+section VI	p. 209	die Grösse \(\omega^{(\mathfrak{a})}\), d. h. den \((\mathfrak{a}-1)^{\mathrm{ten}}\)	die Grösse \(\omega^{(a)}\), d. h. den \((a-1)^{\mathrm{ten}}\)	die Grösse \(\omega^{(\mathfrak{a})}\), d. h. den \((\mathfrak{a}-1)^{\mathrm{ten}}\)	letter
+section VI	p. 208	=\int_0\frac{x'y''-x''y'}{x'^2+y'^2}dt	=\int_0^t\frac{x'y''-x''y'}{x'^2+y'^2}dt	=\int_0\frac{x'y''-x''y'}{x'^2+y'^2}dt	sign
+section VI	p. 208	\sum_{\mathfrak{a}}^{1,n-1}G_{\mathfrak{a}}[x,y,\ldots y^{(n-\mathfrak{a}-1)}]	\sum_a^{1,n-1}G_a[x,y,\ldots y^{(n-a-1)}]	\sum_{\mathfrak{a}}^{1,n-1}G_{\mathfrak{a}}[x,y,\ldots y^{(n-\mathfrak{a}-1)}]	letter
+section VI	p. 207	\sum_{\mathfrak{a}}^{1,n-m-1}G_{\mathfrak{a}}[x,y,\ldots y^{(n-\mathfrak{a}-1)}]	\sum_a^{1,n-m-1}G_a[x,y,\ldots y^{(n-a-1)}]	\sum_{\mathfrak{a}}^{1,n-m-1}G_{\mathfrak{a}}[x,y,\ldots y^{(n-\mathfrak{a}-1)}]	letter
+section VI	p. 207	Factor \((-1)^{\mathfrak{b}}\) multiplicirt	Factor \((-1)^b\) multiplicirt	Factor \((-1)^{\mathfrak{b}}\) multiplicirt	letter
+section VI	p. 207	Setzt man hier für \(\mathfrak{b}\) successive	Setzt man hier für \(b\) successive	Setzt man hier für \(\mathfrak{b}\) successive	letter
+section VI	p. 207	\frac{d^{\mathfrak{b}}}{dx^{\mathfrak{b}}}\frac{\partial\Phi}{\partial y^{(\mathfrak{b})}}=\frac{d^{\mathfrak{b}}}{dx^{\mathfrak{b}}}\frac{\partial G}{\partial y^{(\mathfrak{b}-1)}}+\frac{d^{\mathfrak{b}+1}}{dx^{\mathfrak{b}+1}}\frac{\partial G}{\partial y^{(\mathfrak{b})}}	\frac{d^b}{dx^b}\frac{\partial\Phi}{\partial y^{(b)}}=\frac{d^b}{dx^b}\frac{\partial G}{\partial y^{(b-1)}}+\frac{d^{b+1}}{dx^{b+1}}\frac{\partial G}{\partial y^{(b)}}	\frac{d^{\mathfrak{b}}}{dx^{\mathfrak{b}}}\frac{\partial\Phi}{\partial y^{(\mathfrak{b})}}=\frac{d^{\mathfrak{b}}}{dx^{\mathfrak{b}}}\frac{\partial G}{\partial y^{(\mathfrak{b}-1)}}+\frac{d^{\mathfrak{b}+1}}{dx^{\mathfrak{b}+1}}\frac{\partial G}{\partial y^{(\mathfrak{b})}}	letter
+section VI	p. 207	\[\frac{\partial\Phi}{\partial y^{(\mathfrak{b})}}=\frac{\partial G}{\partial y^{(\mathfrak{b}-1)}}+\frac{d}{dx}\frac{\partial G}{\partial y^{(\mathfrak{b})}}	\[\frac{\partial\Phi}{\partial y^{(b)}}=\frac{\partial G}{\partial y^{(b-1)}}+\frac{d}{dx}\frac{\partial G}{\partial y^{(b)}}	\[\frac{\partial\Phi}{\partial y^{(\mathfrak{b})}}=\frac{\partial G}{\partial y^{(\mathfrak{b}-1)}}+\frac{d}{dx}\frac{\partial G}{\partial y^{(\mathfrak{b})}}	letter
+section VI	p. 207	offenbar für \(\mathfrak{b}=1,2,\ldots n-1\)	offenbar für \(b=1,2,\ldots n-1\)	offenbar für \(\mathfrak{b}=1,2,\ldots n-1\)	letter
+section VI	p. 206	\sum_{\mathfrak{a}}^{0,n-2}\frac{\partial G}{\partial y^{(\mathfrak{a})}}y^{(\mathfrak{a}+1)}	\sum_a^{0,n-2}\frac{\partial G}{\partial y^{(a)}}y^{(a+1)}	\sum_{\mathfrak{a}}^{0,n-2}\frac{\partial G}{\partial y^{(\mathfrak{a})}}y^{(\mathfrak{a}+1)}	letter
+section VI	p. 203	die definirte Fläche	die definite Fläche	die definirte Fläche	word
+section VI	p. 203	R_{\mathfrak{a}}=\frac{\partial H}{\partial\frac{d^{\mathfrak{a}}z}{dx^{\mathfrak{a}}}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+1}z}{dx^{\mathfrak{a}+1}}}+\frac{d^2}{dx^2}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+2}z}{dx^{\mathfrak{a}+2}}}	R_a=\frac{\partial H}{\partial\frac{d^az}{dx^a}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{a+1}z}{dx^{a+1}}}+\frac{d^2}{dx^2}\frac{\partial H}{\partial\frac{d^{a+2}z}{dx^{a+2}}}	R_{\mathfrak{a}}=\frac{\partial H}{\partial\frac{d^{\mathfrak{a}}z}{dx^{\mathfrak{a}}}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+1}z}{dx^{\mathfrak{a}+1}}}+\frac{d^2}{dx^2}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+2}z}{dx^{\mathfrak{a}+2}}}	letter
+section VI	p. 203	\sum_{\mathfrak{a}}^{1,n}(Q_{\mathfrak{a}}y^{(\mathfrak{a})}+R_{\mathfrak{a}}z^{(\mathfrak{a})}+\cdots)	\sum_a^{1,n}(Q_ay^{(a)}+R_az^{(a)}+\cdots)	\sum_{\mathfrak{a}}^{1,n}(Q_{\mathfrak{a}}y^{(\mathfrak{a})}+R_{\mathfrak{a}}z^{(\mathfrak{a})}+\cdots)	letter
+section VI	p. 202	\mathfrak E=H-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	\mathfrak E=H-\sum_a^{1,n}Q_ay^{(a)}	\mathfrak E=H-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	letter
+section VI	p. 202	y^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}},\quad Q_{\mathfrak{a}}=\frac{\partial H}{\partial\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+1}y}{dx^{\mathfrak{a}+1}}}	y^{(a)}=\frac{d^ay}{dx^a},\quad Q_a=\frac{\partial H}{\partial\frac{d^ay}{dx^a}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{a+1}y}{dx^{a+1}}}	y^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}},\quad Q_{\mathfrak{a}}=\frac{\partial H}{\partial\frac{d^{\mathfrak{a}}y}{dx^{\mathfrak{a}}}}-\frac{d}{dx}\frac{\partial H}{\partial\frac{d^{\mathfrak{a}+1}y}{dx^{\mathfrak{a}+1}}}	letter
+section VI	p. 202	für \(\mathfrak{a}>0\)	für \(a>0\)	für \(\mathfrak{a}>0\)	letter
+section VI	p. 202	\left(H-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}\right)	\left(H-\sum_a^{1,n}Q_ay^{(a)}\right)	\left(H-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}\right)	letter
+section VI	p. 202	P_1=H+Yy-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	P_1=H+Yy-\sum_a^{1,n}Q_ay^{(a)}	P_1=H+Yy-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	letter
+section VI	p. 202	P_1x'=F-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	P_1x'=F-\sum_a^{1,n}Q_ay^{(a)}	P_1x'=F-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	letter
+section VI	p. 201	f-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	f-\sum_a^{1,n}Q_ay^{(a)}	f-\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	letter
+section VI	p. 201	Q_{\mathfrak{a}}=\frac{\partial f}{\partial y^{(\mathfrak{a})}}-\frac{d}{dx}\frac{\partial f}{\partial y^{(\mathfrak{a}+1)}}+\frac{d^2}{dx^2}\frac{\partial f}{\partial y^{(\mathfrak{a}+2)}}	Q_a=\frac{\partial f}{\partial y^{(a)}}-\frac{d}{dx}\frac{\partial f}{\partial y^{(a+1)}}+\frac{d^2}{dx^2}\frac{\partial f}{\partial y^{(a+2)}}	Q_{\mathfrak{a}}=\frac{\partial f}{\partial y^{(\mathfrak{a})}}-\frac{d}{dx}\frac{\partial f}{\partial y^{(\mathfrak{a}+1)}}+\frac{d^2}{dx^2}\frac{\partial f}{\partial y^{(\mathfrak{a}+2)}}	letter
+section VI	p. 201	f=P_1+\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	f=P_1+\sum_a^{1,n}Q_ay^{(a)}	f=P_1+\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})}	letter
+section VI	p. 201	\ldots x^{(\mathfrak{a}-1)}\), \(y,y',\ldots y^{(\mathfrak{b}-1)}\)	\ldots x^{(a-1)}\), \(y,y',\ldots y^{(b-1)}\)	\ldots x^{(\mathfrak{a}-1)}\), \(y,y',\ldots y^{(\mathfrak{b}-1)}\)	letter
+section VI	p. 201	\((\mathfrak{a}+\mathfrak{b})\) mal	\((a+b)\) mal	\((\mathfrak{a}+\mathfrak{b})\) mal	letter
+section VI	p. 200	\sum_{\mathfrak{a}}^{0,n-1}\left\{\frac{\partial g_{\mathfrak{b}}}{\partial x_0^{(\mathfrak{a})}}\delta x_0^{(\mathfrak{a})}+\frac{\partial g_{\mathfrak{b}}}{\partial y_0^{(\mathfrak{a})}}\delta y_0^{(\mathfrak{a})}+\frac{\partial g_{\mathfrak{b}}}{\partial x_1^{(\mathfrak{a})}}\delta x_1^{(\mathfrak{a})} +\frac{\partial g_{\mathfrak{b}}}{\partial y_1^{(\mathfrak{a})}}\delta y_1^{(\mathfrak{a})}\right\}	\sum_a^{0,n-1}\left\{\frac{\partial g_b}{\partial x_0^{(a)}}\delta x_0^{(a)}+\frac{\partial g_b}{\partial y_0^{(a)}}\delta y_0^{(a)}+\frac{\partial g_b}{\partial x_1^{(a)}}\delta x_1^{(a)} +\frac{\partial g_b}{\partial y_1^{(a)}}\delta y_1^{(a)}\right\}	\sum_{\mathfrak{a}}^{0,n-1}\left\{\frac{\partial g_{\mathfrak{b}}}{\partial x_0^{(\mathfrak{a})}}\delta x_0^{(\mathfrak{a})}+\frac{\partial g_{\mathfrak{b}}}{\partial y_0^{(\mathfrak{a})}}\delta y_0^{(\mathfrak{a})}+\frac{\partial g_{\mathfrak{b}}}{\partial x_1^{(\mathfrak{a})}}\delta x_1^{(\mathfrak{a})} +\frac{\partial g_{\mathfrak{b}}}{\partial y_1^{(\mathfrak{a})}}\delta y_1^{(\mathfrak{a})}\right\}	letter
+section VI	p. 200	\[\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)}]	\[\sum_a^{1,n}[P_a\delta x^{(a-1)}+Q_a\delta y^{(a-1)}]	\[\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)}]	letter
+section VI	p. 200	\Delta J_{01}=\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)}]	\Delta J_{01}=\sum_a^{1,n}[P_a\delta x^{(a-1)}+Q_a\delta y^{(a-1)}]	\Delta J_{01}=\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)}]	letter
+section VI	p. 200	\frac{d^{\mathfrak{a}}\delta x}{dt^{\mathfrak{a}}}\bigg|^0=\delta x_0^{(\mathfrak{a})},\quad \frac{d^{\mathfrak{e}}\delta x}{dt^{\mathfrak{e}}}\bigg|^2=0;\quad \binom{\mathfrak{a}=0,1,\ldots n-1}{\mathfrak{e}=0,1,\ldots 2n}	\frac{d^a\delta x}{dt^a}\bigg|^0=\delta x_0^{(a)},\quad \frac{d^e\delta x}{dt^e}\bigg|^2=0;\quad \binom{a=0,1,\ldots n-1}{e=0,1,\ldots 2n}	\frac{d^{\mathfrak{a}}\delta x}{dt^{\mathfrak{a}}}\bigg|^0=\delta x_0^{(\mathfrak{a})},\quad \frac{d^{\mathfrak{e}}\delta x}{dt^{\mathfrak{e}}}\bigg|^2=0;\quad \binom{\mathfrak{a}=0,1,\ldots n-1}{\mathfrak{e}=0,1,\ldots 2n}	letter
+section VI	p. 199	g_{\mathfrak{b}}[x_0,x'_0	g_b[x_0,x'_0	g_{\mathfrak{b}}[x_0,x'_0	letter
+section VI	p. 198	\sum_{\mathfrak{a}}^{1,n}(P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)})\bigg|_0^1	\sum_a^{1,n}\{P_a\delta x^{(a-1)}+Q_a\delta y^{(a-1)}\}\bigg|_0^1	\sum_{\mathfrak{a}}^{1,n}(P_{\mathfrak{a}}\delta x^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}\delta y^{(\mathfrak{a}-1)})\bigg|_0^1	sign
+section VI	p. 198	\delta F=\sum_{\mathfrak{a}}^{0,n}\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\delta x^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}\delta y^{(\mathfrak{a})}\right)	\delta F=\sum_a^{0,n}\left(\frac{\partial F}{\partial x^{(a)}}\delta x^{(a)}+\frac{\partial F}{\partial y^{(a)}}\delta y^{(a)}\right)	\delta F=\sum_{\mathfrak{a}}^{0,n}\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\delta x^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}\delta y^{(\mathfrak{a})}\right)	letter
+section VI	p. 198	\delta x^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}\delta x}{dt^{\mathfrak{a}}},\quad \delta y^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}\delta y}{dt^{\mathfrak{a}}},\quad (\mathfrak{a}=1,2,\ldots n)	\delta x^{(a)}=\frac{d^a\delta x}{dt^a},\quad \delta y^{(a)}=\frac{d^a\delta y}{dt^a},\quad (a=1,2,\ldots n)	\delta x^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}\delta x}{dt^{\mathfrak{a}}},\quad \delta y^{(\mathfrak{a})}=\frac{d^{\mathfrak{a}}\delta y}{dt^{\mathfrak{a}}},\quad (\mathfrak{a}=1,2,\ldots n)	letter
+section VI	p. 197	F=\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}]	F=\sum_{a=1}^n[P_ax^{(a)}+Q_ay^{(a)}]	F=\sum_{\mathfrak{a}}^{1,n}[P_{\mathfrak{a}}x^{(\mathfrak{a})}+Q_{\mathfrak{a}}y^{(\mathfrak{a})}]	sign
+section VI	p. 197	F\tau=\sum_{\mathfrak{a}}^{1,n}\{P_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}(y'\tau)^{(\mathfrak{a}-1)}\}	F\tau=\sum_{a=1}^n\{P_a(x'\tau)^{(a-1)}+Q_a(y'\tau)^{(a-1)}\}	F\tau=\sum_{\mathfrak{a}}^{1,n}\{P_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}(y'\tau)^{(\mathfrak{a}-1)}\}	sign
+section VI	p. 196	\sum_{\mathfrak{a}}^{1,n}\{P_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}\}-F\tau	\sum_{a=1}^n\{P_a(x'\tau)^{(a-1)}+Q_a(y'\tau)^{(a-1)}\}-F\tau	\sum_{\mathfrak{a}}^{1,n}\{P_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}+Q_{\mathfrak{a}}(x'\tau)^{(\mathfrak{a}-1)}\}-F\tau	sign
+section VI	p. 196	P_m=\sum_{\mathfrak{a}}^{0,n-m}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial F}{\partial x^{(m+\mathfrak{a})}}, \quad Q_m=\sum_{\mathfrak{a}}^{0,n-m}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial F}{\partial y^{(m+\mathfrak{a})}}	P_m=\sum_{a=0}^{n-m}(-1)^a\frac{d^a}{dt^a}\frac{\partial F}{\partial x^{(m+a)}}, \quad Q_m=\sum_{a=0}^{n-m}(-1)^a\frac{d^a}{dt^a}\frac{\partial F}{\partial y^{(m+a)}}	P_m=\sum_{\mathfrak{a}}^{0,n-m}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial F}{\partial x^{(m+\mathfrak{a})}}, \quad Q_m=\sum_{\mathfrak{a}}^{0,n-m}(-1)^{\mathfrak{a}}\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\frac{\partial F}{\partial y^{(m+\mathfrak{a})}}	sign
+section VI	p. 196	\frac{\partial F}{\partial x^{(\mathfrak{b}+1)}} -\frac{d}{dt}\frac{\partial F}{\partial x^{(\mathfrak{b}+2)}} +\frac{d^2}{dt^2}\frac{\partial F}{\partial x^{(\mathfrak{b}+3)}}	\frac{\partial F}{\partial x^{(b+1)}} -\frac{d}{dt}\frac{\partial F}{\partial x^{(b+2)}} +\frac{d^2}{dt^2}\frac{\partial F}{\partial x^{(b+3)}}	\frac{\partial F}{\partial x^{(\mathfrak{b}+1)}} -\frac{d}{dt}\frac{\partial F}{\partial x^{(\mathfrak{b}+2)}} +\frac{d^2}{dt^2}\frac{\partial F}{\partial x^{(\mathfrak{b}+3)}}	letter
+section VI	p. 196	\((x'\tau)^{(\mathfrak{b})}\)	\((x'\tau)^{(b)}\)	\((x'\tau)^{(\mathfrak{b})}\)	letter
+section VI	p. 196	für \(\mathfrak{a}=1,2,\ldots n\) bilden	für \(a=1,2,\ldots n\) bilden	für \(\mathfrak{a}=1,2,\ldots n\) bilden	letter
+section VI	p. 196	+(-1)^{\mathfrak{a}}\int\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)x'\tau\,dt	+(-1)^a\int\frac{d^a}{dt^a}\left(\frac{\partial F}{\partial x^{(a)}}\right)x'\tau\,dt	+(-1)^{\mathfrak{a}}\int\frac{d^{\mathfrak{a}}}{dt^{\mathfrak{a}}}\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)x'\tau\,dt	letter
+section VI	p. 196	\int\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}dt =\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a}-1)} -\frac{d}{dt}\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a}-2)}+\cdots	\int\frac{\partial F}{\partial x^{(a)}}(x'\tau)^{(a)}dt =\frac{\partial F}{\partial x^{(a)}}(x'\tau)^{(a-1)} -\frac{d}{dt}\frac{\partial F}{\partial x^{(a)}}(x'\tau)^{(a-2)}+\cdots	\int\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}dt =\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a}-1)} -\frac{d}{dt}\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a}-2)}+\cdots	letter
+section VI	p. 196	v=\frac{\partial F}{\partial x^{(\mathfrak{a})}},\quad u=x'\tau	v=\frac{\partial F}{\partial x^{(a)}},\quad u=x'\tau	v=\frac{\partial F}{\partial x^{(\mathfrak{a})}},\quad u=x'\tau	letter
+section VI	p. 196	\int vu^{(\mathfrak{a})}dt=vu^{(\mathfrak{a}-1)}-v'u^{(\mathfrak{a}-2)}+v''u^{(\mathfrak{a}-3)}-\cdots +(-1)^{\mathfrak{a}-1}v^{(\mathfrak{a}-1)}u+(-1)^{\mathfrak{a}}\int v^{(\mathfrak{a})}u\,dt	\int vu^{(a)}dt=vu^{(a-1)}-v'u^{(a-2)}+v''u^{(a-3)}-\cdots +(-1)^{a-1}v^{(a-1)}u+(-1)^a\int v^{(a)}u\,dt	\int vu^{(\mathfrak{a})}dt=vu^{(\mathfrak{a}-1)}-v'u^{(\mathfrak{a}-2)}+v''u^{(\mathfrak{a}-3)}-\cdots +(-1)^{\mathfrak{a}-1}v^{(\mathfrak{a}-1)}u+(-1)^{\mathfrak{a}}\int v^{(\mathfrak{a})}u\,dt	letter
+section VI	p. 195	F\tau=\int dt\sum_{\mathfrak{a}}^{0,n}\left\{\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}(y'\tau)^{(\mathfrak{a})}\right\}	F\tau=\int dt\sum_{a=0}^n\left\{\frac{\partial F}{\partial x^{(a)}}(x'\tau)^{(a)}+\frac{\partial F}{\partial y^{(a)}}(y'\tau)^{(a)}\right\}	F\tau=\int dt\sum_{\mathfrak{a}}^{0,n}\left\{\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}(y'\tau)^{(\mathfrak{a})}\right\}	sign
+section VI	p. 195	(F\tau)'=\sum_{\mathfrak{a}}^{0,n}\left\{\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}(y'\tau)^{(\mathfrak{a})}\right\}	(F\tau)'=\sum_{a=0}^n\left\{\frac{\partial F}{\partial x^{(a)}}(x'\tau)^{(a)}+\frac{\partial F}{\partial y^{(a)}}(y'\tau)^{(a)}\right\}	(F\tau)'=\sum_{\mathfrak{a}}^{0,n}\left\{\frac{\partial F}{\partial x^{(\mathfrak{a})}}(x'\tau)^{(\mathfrak{a})}+\frac{\partial F}{\partial y^{(\mathfrak{a})}}(y'\tau)^{(\mathfrak{a})}\right\}	sign
+section VI	p. 195	\[=\sum_{\mathfrak{a}}^{0,n}\left\{\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\varphi'(t)]}{dt^{\mathfrak{a}}} +\left(\frac{\partial F}{\partial y^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\psi'(t)]}{dt^{\mathfrak{a}}}\right\}	\[=\sum_{a=0}^n\left\{\left(\frac{\partial F}{\partial x^{(a)}}\right)_{\varphi\psi}\frac{d^a[\tau\varphi'(t)]}{dt^a} +\left(\frac{\partial F}{\partial y^{(a)}}\right)_{\varphi\psi}\frac{d^a[\tau\psi'(t)]}{dt^a}\right\}	\[=\sum_{\mathfrak{a}}^{0,n}\left\{\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\varphi'(t)]}{dt^{\mathfrak{a}}} +\left(\frac{\partial F}{\partial y^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\psi'(t)]}{dt^{\mathfrak{a}}}\right\}	sign
+section VI	p. 195	=F_{\varphi\psi}+\sum_{\mathfrak{a}}^{0,n}\left\{\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\varphi'(t)]}{dt^{\mathfrak{a}}} +\left(\frac{\partial F}{\partial y^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\psi'(t)]}{dt^{\mathfrak{a}}}\right\}+[\varepsilon]_2	=F_{\varphi\psi}+\sum_{a=0}^n\left\{\left(\frac{\partial F}{\partial x^{(a)}}\right)_{\varphi\psi}\frac{d^a[\tau\varphi'(t)]}{dt^a} +\left(\frac{\partial F}{\partial y^{(a)}}\right)_{\varphi\psi}\frac{d^a[\tau\psi'(t)]}{dt^a}\right\}+[\varepsilon]_2	=F_{\varphi\psi}+\sum_{\mathfrak{a}}^{0,n}\left\{\left(\frac{\partial F}{\partial x^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\varphi'(t)]}{dt^{\mathfrak{a}}} +\left(\frac{\partial F}{\partial y^{(\mathfrak{a})}}\right)_{\varphi\psi}\frac{d^{\mathfrak{a}}[\tau\psi'(t)]}{dt^{\mathfrak{a}}}\right\}+[\varepsilon]_2	sign
+section VI	p. 195	\frac{d^{\mathfrak{a}}x}{d\theta^{\mathfrak{a}}}=\varphi^{(\mathfrak{a})}(\theta)=\varphi^{(\mathfrak{a})}(t+\tau), \quad \frac{d^{\mathfrak{a}}y}{d\theta^{\mathfrak{a}}}=\psi^{(\mathfrak{a})}(\theta)=\psi^{(\mathfrak{a})}(t+\tau)	\frac{d^\alpha x}{d\theta^\alpha}=\varphi^{(\alpha)}(\theta)=\varphi^{(\alpha)}(t+\tau), \quad \frac{d^\alpha y}{d\theta^\alpha}=\psi^{(\alpha)}(\theta)=\psi^{(\alpha)}(t+\tau)	\frac{d^{\mathfrak{a}}x}{d\theta^{\mathfrak{a}}}=\varphi^{(\mathfrak{a})}(\theta)=\varphi^{(\mathfrak{a})}(t+\tau), \quad \frac{d^{\mathfrak{a}}y}{d\theta^{\mathfrak{a}}}=\psi^{(\mathfrak{a})}(\theta)=\psi^{(\mathfrak{a})}(t+\tau)	letter
+section VI	p. 194	\frac{d^{\mathfrak{a}} x}{dt^{\mathfrak{a}}}-\varphi^{(\mathfrak{a})}(t) =\frac{d^{\mathfrak{a}}[\varphi'(t)\tau]}{dt^{\mathfrak{a}}}+\cdots, \quad \frac{d^{\mathfrak{a}} y}{dt^{\mathfrak{a}}}-\psi^{(\mathfrak{a})}(t) =\frac{d^{\mathfrak{a}}[\psi'(t)\tau]}{dt^{\mathfrak{a}}}+\cdots	\frac{d^\alpha x}{dt^\alpha}-\varphi^{(\alpha)}(t) =\frac{d^\alpha[\varphi'(t)\tau]}{dt^\alpha}+\cdots, \quad \frac{d^\alpha y}{dt^\alpha}-\psi^{(\alpha)}(t) =\frac{d^\alpha[\psi'(t)\tau]}{dt^\alpha}+\cdots	\frac{d^{\mathfrak{a}} x}{dt^{\mathfrak{a}}}-\varphi^{(\mathfrak{a})}(t) =\frac{d^{\mathfrak{a}}[\varphi'(t)\tau]}{dt^{\mathfrak{a}}}+\cdots, \quad \frac{d^{\mathfrak{a}} y}{dt^{\mathfrak{a}}}-\psi^{(\mathfrak{a})}(t) =\frac{d^{\mathfrak{a}}[\psi'(t)\tau]}{dt^{\mathfrak{a}}}+\cdots	letter
+front	p. XV	§§ 19, 26, 43, 50, 58.	§§ 19, 25, 43, 50, 58.	§§ 19, 26, 43, 50, 58.	word
+front	p. XIV	Grösse \(\mathscr{E}\);	Grösse \(\mathfrak{E}\);	Grösse \(\mathscr{E}\);	letter
+front	p. XIII	derselben mittelst partieller	derselben mittels partieller	derselben mittelst partieller	word
+front	p. XIII	unabhängig sei}{263}	unabhängig sei}{265}	unabhängig sei}{263}	word
+front	p. XIII	Grösse \(\mathscr{E}\);	Grösse \(\mathfrak{E}\);	Grösse \(\mathscr{E}\);	letter
+front	p. XIII	Ausdruck \(\mathscr{E}\);	Ausdruck \(\mathfrak{E}\);	Ausdruck \(\mathscr{E}\);	letter
+front	p. XIII	wenn dieselbe Ertremale des Feldes ist	wenn dieselbe Extremale des Feldes ist	wenn dieselbe Ertremale des Feldes ist	word
+front	p. XIII	}{\(\mathscr{E}\) verschwindet	}{\(\mathfrak{E}\) verschwindet	}{\(\mathscr{E}\) verschwindet	letter
+front	p. XIII	Ausdrucks \(\mathscr{E}\)}{	Ausdrucks \(\mathfrak{E}\)}{	Ausdrucks \(\mathscr{E}\)}{	letter
+front	p. XIII	\((n-1)^{\mathrm{ter}}\)	\((m-1)^{\mathrm{ter}}\)	\((n-1)^{\mathrm{ter}}\)	sign
+front	p. XIII	\(n\)-fach	\(m\)-fach	\(n\)-fach	sign
+front	p. XII	unmittelbare Integrationen zulassen	unmittelbare Integration zulassen	unmittelbare Integrationen zulassen	word
+front	p. XII	beschränkt, und enthält	beschränkt und enthält	beschränkt, und enthält	word
+front	p. XII	Aufgabe IX}{155}	Aufgabe IX}{156}	Aufgabe IX}{155}	word
+front	p. XI	Ausdruck \(\mathscr{E}\).	Ausdruck \(\mathfrak{E}\).	Ausdruck \(\mathscr{E}\).	letter
+front	p. XI	Ausnahmefall	Aufgabenfall	Ausnahmefall	word
+front	p. XI	Grösse \(\mathscr{E}\) längs	Grösse \(\mathfrak{E}\) längs	Grösse \(\mathscr{E}\) längs	letter
+front	p. X	Ausdrucks \(\mathscr{E}\);	Ausdrucks \(\mathfrak{E}\);	Ausdrucks \(\mathscr{E}\);	letter
+front	p. X	Ausdrucks \(\mathscr{E}\)}{	Ausdrucks \(\mathfrak{E}\)}{	Ausdrucks \(\mathscr{E}\)}{	letter
+front	p. IX	Besondere Art von Variation	Besondere Arten von Variation	Besondere Art von Variation	word
+front	p. IX	mittelst eines Parameters	mittels eines Parameters	mittelst eines Parameters	word
+section I	p. 19	und \(\delta n\) ein festes Vorzeichen, so hat	und ist \(\delta n\) von festem Vorzeichen, so hat	und \(\delta n\) ein festes Vorzeichen, so hat	word
+section I	p. 19	\frac{dx}{ds}d\delta x+\frac{dy}{ds}d\delta y+\frac{dz}{ds}d\delta z	\frac{dx}{ds}\delta dx+\frac{dy}{ds}\delta dy+\frac{dz}{ds}\delta dz	\frac{dx}{ds}d\delta x+\frac{dy}{ds}d\delta y+\frac{dz}{ds}d\delta z	sign
+section I	p. 18	f_\zeta\delta_0z	f_\xi\delta_0z	f_\zeta\delta_0z	letter
+section I	p. 18	\delta_0z=\delta z-\zeta\delta x	\delta_0z=\delta z-\xi\delta x	\delta_0z=\delta z-\zeta\delta x	letter
+section I	p. 18	R(\delta z-\zeta\delta x)	R(\delta z-\xi\delta x)	R(\delta z-\zeta\delta x)	letter
+section I	p. 18	F_{z'}=f_\zeta,\ldots	F_{z'}=f_\xi,\ldots	F_{z'}=f_\zeta,\ldots	letter
+section I	p. 18	-\zeta f_\zeta-\cdots	-\xi f_\xi-\cdots	-\zeta f_\zeta-\cdots	letter
+section I	p. 18	\zeta=\frac{dz}{dx}	\xi=\frac{dz}{dx}	\zeta=\frac{dz}{dx}	letter
+section I	p. 18	w,\eta,\zeta,\ldots,\omega)	w,\eta,\xi,\ldots,\omega)	w,\eta,\zeta,\ldots,\omega)	letter
+section I	p. 17	diese Grössen stetigen Functionen	diese Grössen stetige Functionen	diese Grössen stetigen Functionen	word
+section I	p. 17	beliebig vieler Variablen	beliebig vieler Variabeln	beliebig vieler Variablen	word
+section I	p. 16	\left(d\delta x\sqrt{1+p^2}+\frac{p	\left(\delta dx\sqrt{1+p^2}+\frac{p	\left(d\delta x\sqrt{1+p^2}+\frac{p	sign
+section I	p. 16	\left(d\delta x\,.\sqrt{1+p^2}+dx\delta	\left(\delta dx\sqrt{1+p^2}+dx\delta	\left(d\delta x\,.\sqrt{1+p^2}+dx\delta	sign
+section I	p. 15	\frac{d\delta x}{dt}\cdot dt=\delta x'.\,dt=	\frac{d\delta x}{dt}\,dt=\delta x'\,dt=	\frac{d\delta x}{dt}\cdot dt=\delta x'.\,dt=	sign
+section I	p. 14	für sie bestehen die Gleichungen:	für sie bestehen die Gleichungen	für sie bestehen die Gleichungen:	word
+section I	p. 13	längs des Bogens 23 nicht	längs des Bogens \(\mathfrak B\) nicht	längs des Bogens 23 nicht	word
+section I	p. 13	\[\begin{aligned}\Delta f(x,y,p)&=f_x\delta x+f_y\delta y+f_p\delta p+[\delta x,\delta y,\delta p]_2\\ &=f_x\delta x+f_y\delta y+f_p\delta p+[\delta x,\delta y,\delta x',\delta y']_2,\end{aligned}\]	\[\Delta f(x,y,p)=f_x\delta x+f_y\delta y+f_p\delta p+[\delta x,\delta y,\delta p]_2\]	\[\begin{aligned}\Delta f(x,y,p)&=f_x\delta x+f_y\delta y+f_p\delta p+[\delta x,\delta y,\delta p]_2\\ &=f_x\delta x+f_y\delta y+f_p\delta p+[\delta x,\delta y,\delta x',\delta y']_2,\end{aligned}\]	sign
+section I	p. 13	\frac{F(x,y,x',y')}{x'-x'_0+x'_0}	\frac{F(x,y,x',y')}{x'}	\frac{F(x,y,x',y')}{x'-x'_0+x'_0}	sign
+section I	p. 13	=[x'-x'_0,y-y'_0]_0\]	=[x'-x'_0,y'-y'_0]_0\]	=[x'-x'_0,y-y'_0]_0\]	sign
+section I	p. 12	\int_0^1(dx\delta y-dy\delta x)	\int(dx\delta y-dy\delta x)	\int_0^1(dx\delta y-dy\delta x)	sign
+section I	p. 12	zur inneren Normale so liegt	zur innern-Normale so liegt	zur inneren Normale so liegt	word
+section I	p. 11	um welchen eine Halbgerade	um welchen eine solche Halbgerade	um welchen eine Halbgerade	word
+section I	p. 11	Q=\frac{d}{dt}\left(\frac{-y'}{\sqrt{x'^2+y'^2}}\right)	Q=\frac{d}{dt}\left(-\frac{y'}{\sqrt{x'^2+y'^2}}\right)	Q=\frac{d}{dt}\left(\frac{-y'}{\sqrt{x'^2+y'^2}}\right)	sign
+section I	p. 11	P=\frac{d}{dt}\left(\frac{-x'}{\sqrt{x'^2+y'^2}}\right)	P=\frac{d}{dt}\left(-\frac{x'}{\sqrt{x'^2+y'^2}}\right)	P=\frac{d}{dt}\left(\frac{-x'}{\sqrt{x'^2+y'^2}}\right)	sign
+section I	p. 10	dt\,.\,P(\delta x-q\delta y)	dt\,P(\delta x-q\delta y)	dt\,.\,P(\delta x-q\delta y)	sign
+section I	p. 10	Differenzirt man ferner	Differentzirt man ferner	Differenzirt man ferner	word
+section I	p. 7	\int_{t_0}^{t}F(x,y,x'\,y')\,dt	\int_{t_0}^{t}F(x,y,x',y')\,dt	\int_{t_0}^{t}F(x,y,x'\,y')\,dt	sign
+section I	p. 5	dann ergiebt sich sofort	dann ergibt sich sofort	dann ergiebt sich sofort	word
+section I	p. 4	\[\Delta p=\frac{y	\[,\quad \Delta p=\frac{y	\[\Delta p=\frac{y	sign
+section I	p. 3	demselben Werthe von \(t\) gehörigen	demselben Werthe \(t\) gehörigen	demselben Werthe von \(t\) gehörigen	word
+section I	p. 3	rechtwinkligen Coordinaten	rechtwinkeligen Coordinaten	rechtwinkligen Coordinaten	word
+section I	p. 2	ihre Werthe in Punkten 0, 1,	ihre Werthe in den Punkten 0, 1,	ihre Werthe in Punkten 0, 1,	word
+section I	p. 1	eingetretene Abänderung des	eingetretene Änderung des	eingetretene Abänderung des	word
+section I	p. 1	betrachtete Grösse selbst ist	betrachtete Grösse selber ist	betrachtete Grösse selbst ist	word
+section I	p. 1	eine kleine Abänderung dieser Verhältnisse	eine kleine Änderung dieser Verhältnisse	eine kleine Abänderung dieser Verhältnisse	word
+section I	p. 1	kleinen Abänderungen der Argumente	kleinen Änderungen der Argumente	kleinen Abänderungen der Argumente	word
+section II	p. 42	und \(\nu\) fallen	und \(v\) fallen	und \(\nu\) fallen	letter
+section II	p. 42	\(\cos(\nu z)\)	\(\cos(vz)\)	\(\cos(\nu z)\)	letter
+section II	p. 42	\(\cos(\nu y)\)	\(\cos(vy)\)	\(\cos(\nu y)\)	letter
+section II	p. 42	\(\cos(\nu x)\)	\(\cos(vx)\)	\(\cos(\nu x)\)	letter
+section II	p. 42	Ist \(\nu\) die Hauptnormale	Ist \(v\) die Hauptnormale	Ist \(\nu\) die Hauptnormale	letter
+section II	p. 41	\[P+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial x}=0,\quad Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}=0,\ \ldots,\ W+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial w}=0\]	\[P+\sum_a l_a\frac{\partial g_a}{\partial x}=0,\quad Q+\sum_a l_a\frac{\partial g_a}{\partial y}=0,\ \ldots,\ W+\sum_a l_a\frac{\partial g_a}{\partial w}=0\]	\[P+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial x}=0,\quad Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}=0,\ \ldots,\ W+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial w}=0\]	letter
+section II	p. 41	Grössen \(l_{\mathfrak{a}}\) existiren,	Grössen \(l_a\) existiren,	Grössen \(l_{\mathfrak{a}}\) existiren,	letter
+section II	p. 41	Grössen \(l_{\mathfrak{a}}\) angesetzt.	Grössen \(l_a\) angesetzt.	Grössen \(l_{\mathfrak{a}}\) angesetzt.	letter
+section II	p. 41	\[Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}=0.\]	\[Q+\sum_a l_a\frac{\partial g_a}{\partial y}=0.\]	\[Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}=0.\]	letter
+section II	p. 41	\[\Delta J=\varepsilon\int_2^3 dt\left(Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}\right)(t-t_2)^3(t_3-t)^3+[\varepsilon]_2,\]	\[\Delta J=\varepsilon\int_2^3 dt\left(Q+\sum_a l_a\frac{\partial g_a}{\partial y}\right)(t-t_2)^3(t_3-t)^3+[\varepsilon]_2,\]	\[\Delta J=\varepsilon\int_2^3 dt\left(Q+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial y}\right)(t-t_2)^3(t_3-t)^3+[\varepsilon]_2,\]	letter
+section II	p. 41	Wahl der Grössen \(l_{\mathfrak{a}}\)	Wahl der Grössen \(l_a\)	Wahl der Grössen \(l_{\mathfrak{a}}\)	letter
+section II	p. 41	Unbekannten \(l_{\mathfrak{a}}\)	Unbekannten \(l_a\)	Unbekannten \(l_{\mathfrak{a}}\)	letter
+section II	p. 41	Grössen \(l_{\mathfrak{a}}\) so,	Grössen \(l_a\) so,	Grössen \(l_{\mathfrak{a}}\) so,	letter
+section II	p. 40	\[\left.{}+\delta w\left(W+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial w}\right)\right\}+\int_0^1dt[\delta x,\delta x',\ldots,\delta w,\delta w']_2;\]	\[\left.{}+\delta w\left(W+\sum_a l_a\frac{\partial g_a}{\partial w}\right)\right\}+\int_0^1dt[\delta x,\delta x',\ldots,\delta w,\delta w']_2;\]	\[\left.{}+\delta w\left(W+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial w}\right)\right\}+\int_0^1dt[\delta x,\delta x',\ldots,\delta w,\delta w']_2;\]	letter
+section II	p. 40	\[\Delta J=\left. F_{x'}\delta x+\cdots+F_{w'}\delta w\right|_0^1+\int_0^1dt\left\{\delta x\left(P+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial x}\right)+\cdots \right.\]	\[\Delta J=\left. F_{x'}\delta x+\cdots+F_{w'}\delta w\right|_0^1+\int_0^1dt\left\{\delta x\left(P+\sum_a l_a\frac{\partial g_a}{\partial x}\right)+\cdots \right.\]	\[\Delta J=\left. F_{x'}\delta x+\cdots+F_{w'}\delta w\right|_0^1+\int_0^1dt\left\{\delta x\left(P+\sum_{\mathfrak{a}} l_{\mathfrak{a}}\frac{\partial g_{\mathfrak{a}}}{\partial x}\right)+\cdots \right.\]	letter
+section II	p. 40	\[\int_0^1 dt\left[l_{\mathfrak{a}}\left(\frac{\partial g_{\mathfrak{a}}}{\partial x}\delta x+\cdots+\frac{\partial g_{\mathfrak{a}}}{\partial w}\delta w\right)+[\delta x,\ldots,\delta w]_2\right]=0,\]	\[\int_0^1 dt\left[l_a\left(\frac{\partial g_a}{\partial x}\delta x+\cdots+\frac{\partial g_a}{\partial w}\delta w\right)+[\delta x,\ldots,\delta w]_2\right]=0,\]	\[\int_0^1 dt\left[l_{\mathfrak{a}}\left(\frac{\partial g_{\mathfrak{a}}}{\partial x}\delta x+\cdots+\frac{\partial g_{\mathfrak{a}}}{\partial w}\delta w\right)+[\delta x,\ldots,\delta w]_2\right]=0,\]	letter
+section II	p. 40	\(l_{\mathfrak{a}}\)	\(l_a\)	\(l_{\mathfrak{a}}\)	letter
+section II	p. 40	\[\frac{\partial g_{\mathfrak{a}}}{\partial x}\delta x+\cdots+\frac{\partial g_{\mathfrak{a}}}{\partial w}\delta w+[\delta x,\ldots,\delta w]_2=0, \tag{25}\]	\[\frac{\partial g_a}{\partial x}\delta x+\cdots+\frac{\partial g_a}{\partial w}\delta w+[\delta x,\ldots,\delta w]_2=0, \tag{25}\]	\[\frac{\partial g_{\mathfrak{a}}}{\partial x}\delta x+\cdots+\frac{\partial g_{\mathfrak{a}}}{\partial w}\delta w+[\delta x,\ldots,\delta w]_2=0, \tag{25}\]	letter
+section II	p. 40	\[g_{\mathfrak{a}}(x+\delta x,\ldots,w+\delta w)=0,\]	\[g_a(x+\delta x,\ldots,w+\delta w)=0,\]	\[g_{\mathfrak{a}}(x+\delta x,\ldots,w+\delta w)=0,\]	letter
+section II	p. 40	\[g_{\mathfrak{a}}(x,y,z,\ldots,w)=0,\quad \mathfrak{a}=1,2,\ldots,n, \tag{24}\]	\[g_a(x,y,z,\ldots,w)=0,\quad a=1,2,\ldots,n, \tag{24}\]	\[g_{\mathfrak{a}}(x,y,z,\ldots,w)=0,\quad \mathfrak{a}=1,2,\ldots,n, \tag{24}\]	letter
+section II	p. 39	\right|^1(\delta y_1-\delta y_0)=0	\right|_0^1(\delta y_1-\delta y_0)=0	\right|^1(\delta y_1-\delta y_0)=0	sign
+section II	p. 39	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|^1(\delta x_1-\delta x_0) +\left.\frac{y'}{	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|_0^1(\delta x_1-\delta x_0) +\left.\frac{y'}{	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|^1(\delta x_1-\delta x_0) +\left.\frac{y'}{	sign
+section II	p. 39	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|^1(\delta x_1-\delta x_0) +\left.\frac{y'\delta y}	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|_0^1(\delta x_1-\delta x_0) +\left.\frac{y'\delta y}	\[\left.\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\right|^1(\delta x_1-\delta x_0) +\left.\frac{y'\delta y}	sign
+section II	p. 38	\frac{x'}{\sqrt{x'^2+y'^2}}\frac{\delta x}{\sqrt{x-\alpha}}+\frac{y'}{\sqrt{x'^2+y'^2}}\frac{\delta y}{\sqrt{x-\alpha}}	\frac{x'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\delta x+\frac{y'}{\sqrt{x'^2+y'^2}\sqrt{x-\alpha}}\delta y	\frac{x'}{\sqrt{x'^2+y'^2}}\frac{\delta x}{\sqrt{x-\alpha}}+\frac{y'}{\sqrt{x'^2+y'^2}}\frac{\delta y}{\sqrt{x-\alpha}}	sign
+section II	p. 36	\frac{\partial g_{\mathfrak{a}}}{\partial y_1}	\frac{\partial g_a}{\partial y_1}	\frac{\partial g_{\mathfrak{a}}}{\partial y_1}	letter
+section II	p. 36	\frac{\partial g_{\mathfrak{a}}}{\partial x_1}	\frac{\partial g_a}{\partial x_1}	\frac{\partial g_{\mathfrak{a}}}{\partial x_1}	letter
+section II	p. 36	\frac{\partial g_{\mathfrak{a}}}{\partial y_0}	\frac{\partial g_a}{\partial y_0}	\frac{\partial g_{\mathfrak{a}}}{\partial y_0}	letter
+section II	p. 36	\frac{\partial g_{\mathfrak{a}}}{\partial x_0}	\frac{\partial g_a}{\partial x_0}	\frac{\partial g_{\mathfrak{a}}}{\partial x_0}	letter
+section II	p. 36	ebenso wie \(g_{\mathfrak{a}}\)	ebenso wie \(g_a\)	ebenso wie \(g_{\mathfrak{a}}\)	letter
+section II	p. 36	\[g_{\mathfrak{a}}(x_0,y_0	\[g_a(x_0,y_0	\[g_{\mathfrak{a}}(x_0,y_0	letter
+section II	p. 35	einfachen Charakter als	einfachen Character als	einfachen Charakter als	word
+section II	p. 32	liege \emph{transversal} zum Element	liege transversal zum Element	liege \emph{transversal} zum Element	emph
+section II	p. 32	\delta g_{\mathfrak{a}}=0	\delta g_a=0	\delta g_{\mathfrak{a}}=0	letter
+section II	p. 32	\frac{\partial g_{\mathfrak{a}}}{\partial y_1}	\frac{\partial g_a}{\partial y_1}	\frac{\partial g_{\mathfrak{a}}}{\partial y_1}	letter
+section II	p. 32	\frac{\partial g_{\mathfrak{a}}}{\partial x_1}	\frac{\partial g_a}{\partial x_1}	\frac{\partial g_{\mathfrak{a}}}{\partial x_1}	letter
+section II	p. 32	\frac{\partial g_{\mathfrak{a}}}{\partial y_0}	\frac{\partial g_a}{\partial y_0}	\frac{\partial g_{\mathfrak{a}}}{\partial y_0}	letter
+section II	p. 32	\frac{\partial g_{\mathfrak{a}}}{\partial x_0}	\frac{\partial g_a}{\partial x_0}	\frac{\partial g_{\mathfrak{a}}}{\partial x_0}	letter
+section II	p. 31	g_{\mathfrak{a}}(x_0+	g_a(x_0+	g_{\mathfrak{a}}(x_0+	letter
+section II	p. 30	y_1\) regulär, die Grössen	y_1\) regulär; die Grössen	y_1\) regulär, die Grössen	word
+section II	p. 30	die Functionen \(g_{\mathfrak{a}}\)	die Functionen \(g_a\)	die Functionen \(g_{\mathfrak{a}}\)	letter
+section II	p. 30	g_{\mathfrak{a}}(x_0,y_0	g_a(x_0,y_0	g_{\mathfrak{a}}(x_0,y_0	letter
+section II	p. 30	\sqrt[3]{\frac52 a}\,x^{\frac12}	\sqrt[3]{\frac52 ax^{\frac32}}	\sqrt[3]{\frac52 a}\,x^{\frac12}	sign
+section II	p. 29	Die nach eben dieser Richtung	Die nach oben dieser Richtung	Die nach eben dieser Richtung	word
+section II	p. 24	\[F_{x'}'=0,\quad F_{x'}=f-pf_p	\[F_x=0,\quad F_{x'}=f-pf_p	\[F_{x'}'=0,\quad F_{x'}=f-pf_p	sign
+section II	p. 24	nennen wir eine \emph{Extremale} des	nennen wir eine Extremale des	nennen wir eine \emph{Extremale} des	emph
+section II	p. 22	a_{\mathfrak{a} m}\\	a_{\alpha m}\\	a_{\mathfrak{a} m}\\	letter
+section II	p. 22	a_{\mathfrak{a}2},\ldots	a_{\alpha2},\ldots	a_{\mathfrak{a}2},\ldots	letter
+section II	p. 22	a_{\mathfrak{a}1} &	a_{\alpha1} &	a_{\mathfrak{a}1} &	letter
+section II	p. 21	a_{\mathfrak{a} m}u_m	a_{\alpha m}u_m	a_{\mathfrak{a} m}u_m	letter
+section II	p. 21	a_{\mathfrak{a}2}u_2	a_{\alpha2}u_2	a_{\mathfrak{a}2}u_2	letter
+section II	p. 21	a_{\mathfrak{a}1}u_1	a_{\alpha1}u_1	a_{\mathfrak{a}1}u_1	letter
+section II	p. 21	(\mathfrak{a}=1,2,\ldots,n)	(\alpha=1,2,\ldots,n)	(\mathfrak{a}=1,2,\ldots,n)	letter
+section II	p. 21	a_{\mathfrak{a} m}\varepsilon_m	a_{\alpha m}\varepsilon_m	a_{\mathfrak{a} m}\varepsilon_m	letter
+section II	p. 21	a_{\mathfrak{a} 2}\varepsilon_2	a_{\alpha 2}\varepsilon_2	a_{\mathfrak{a} 2}\varepsilon_2	letter
+section II	p. 21	0=a_{\mathfrak{a} 1}\varepsilon_1	0=a_{\alpha 1}\varepsilon_1	0=a_{\mathfrak{a} 1}\varepsilon_1	letter
+section III	p. 113	\left.\mathfrak{y}_tdt_0+\mathfrak{y}_ada+\mathfrak{y}_cdc\right|^0	\left.(\eta_tdt_0+\eta_ada+\eta_cdc)\right|^0	\left.\mathfrak{y}_tdt_0+\mathfrak{y}_ada+\mathfrak{y}_cdc\right|^0	letter
+section III	p. 113	\left.\mathfrak{x}_tdt_0+\mathfrak{x}_ada+\mathfrak{x}_cdc\right|^0	\left.(\xi_tdt_0+\xi_ada+\xi_cdc)\right|^0	\left.\mathfrak{x}_tdt_0+\mathfrak{x}_ada+\mathfrak{x}_cdc\right|^0	letter
+section III	p. 113	\eta_t=\mathfrak{y}_t, \quad \eta_a=\mathfrak{y}_a+\mathfrak{y}_c\frac{dc}{da}	\eta_t=\eta_t, \quad \eta_a=\eta_a+\eta_c\frac{dc}{da}	\eta_t=\mathfrak{y}_t, \quad \eta_a=\mathfrak{y}_a+\mathfrak{y}_c\frac{dc}{da}	letter
+section III	p. 113	\xi_t=\mathfrak{x}_t, \quad \xi_a=\mathfrak{x}_a+\mathfrak{x}_c\frac{dc}{da}	\xi_t=\xi_t, \quad \xi_a=\xi_a+\xi_c\frac{dc}{da}	\xi_t=\mathfrak{x}_t, \quad \xi_a=\mathfrak{x}_a+\mathfrak{x}_c\frac{dc}{da}	letter
+section III	p. 113	\mathfrak{y}(t,a,c)=\eta(t,a)	\eta(t,a,c)=\eta(t,a)	\mathfrak{y}(t,a,c)=\eta(t,a)	letter
+section III	p. 113	\mathfrak{x}(t,a,c)=\xi(t,a)	\xi(t,a,c)=\xi(t,a)	\mathfrak{x}(t,a,c)=\xi(t,a)	letter
+section III	p. 113	x_0=\mathfrak{x}(t_0,a,c), \quad y_0=\mathfrak{y}(t_0,a,c)	x_0=\xi(t_0,a,c), \quad y_0=\eta(t_0,a,c)	x_0=\mathfrak{x}(t_0,a,c), \quad y_0=\mathfrak{y}(t_0,a,c)	letter
+section III	p. 113	die Functionen \(\mathfrak{x}\) und \(\mathfrak{y}\) nicht	die Functionen \(\xi\) und \(\eta\) nicht	die Functionen \(\mathfrak{x}\) und \(\mathfrak{y}\) nicht	letter
+section III	p. 113	\theta_2(t,a\,c)=\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,c)}	\theta_2(t,a,c)=\frac{\partial(\xi,\eta)}{\partial(t,c)}	\theta_2(t,a\,c)=\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,c)}	letter
+section III	p. 113	\theta_1(t,a,c)=\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,a)}	\theta_1(t,a,c)=\frac{\partial(\xi,\eta)}{\partial(t,a)}	\theta_1(t,a,c)=\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,a)}	letter
+section III	p. 113	die Functionen \(\mathfrak{x},\mathfrak{y}\) regulär	die Functionen \(\xi,\eta\) regulär	die Functionen \(\mathfrak{x},\mathfrak{y}\) regulär	letter
+section III	p. 113	\[\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,a)}=	\[\frac{\partial(\xi,\eta)}{\partial(t,a)}=	\[\frac{\partial(\mathfrak{x},\mathfrak{y})}{\partial(t,a)}=	letter
+section III	p. 112	\mathfrak{y}(t,a,c)=b+	\eta(t,a,c)=b+	\mathfrak{y}(t,a,c)=b+	letter
+section III	p. 112	\mathfrak{x}(t,a,c)=a+	\xi(t,a,c)=a+	\mathfrak{x}(t,a,c)=a+	letter
+section III	p. 112	so sind \(\mathfrak{x}\) und \(\mathfrak{y}\) regulär an der Stelle	so sind \(\xi\) und \(\eta\) regulär an der Stelle	so sind \(\mathfrak{x}\) und \(\mathfrak{y}\) regulär an der Stelle	letter
+section III	p. 112	x=\mathfrak{x}(t,a,c), \quad y=\mathfrak{y}(t,a,c), \tag{102}	x=\xi(t,a,c), \quad y=\eta(t,a,c), \tag{102}	x=\mathfrak{x}(t,a,c), \quad y=\mathfrak{y}(t,a,c), \tag{102}	letter
+section III	p. 110	D\big|^{t=0}=	D\big|_{t=0}=	D\big|^{t=0}=	sign
+section III	p. 109	zusammen bestünden	zusammen beständen	zusammen bestünden	word
+section III	p. 109	\Gamma_bF_{x'}(\alpha,b,\alpha\,\beta)-	\Gamma_bF_{x'}(a,b,\alpha,\beta)-	\Gamma_bF_{x'}(\alpha,b,\alpha\,\beta)-	sign
+section III	p. 108	definirten Werthsystemes \((x	definirten Werthsystems \((x	definirten Werthsystemes \((x	word
+section III	p. 107	(x-x_1)+[x-x_1]_2,\]	(x-x_1)+[x-x_1]_2;\]	(x-x_1)+[x-x_1]_2,\]	word
+section III	p. 106	u=-\frac{F^1\sqrt{\xi_t^2+\eta_t^2}}	u=-\frac{F_1\sqrt{\xi_t^2+\eta_t^2}}	u=-\frac{F^1\sqrt{\xi_t^2+\eta_t^2}}	sign
+section III	p. 105	=\frac{\alpha^2\varepsilon}{2}\int_0^7\omega^2dt	=\frac{\alpha^2\varepsilon}{2}\int_0^7w^2dt	=\frac{\alpha^2\varepsilon}{2}\int_0^7\omega^2dt	letter
+section III	p. 105	Inneren des Intervalles 02	Inneren des Intervalls 02	Inneren des Intervalles 02	word
+section III	p. 103	nennt ihn die \emph{zweite Variation} von	nennt ihn die zweite Variation von	nennt ihn die \emph{zweite Variation} von	emph
+section III	p. 102	\[|y_1-Y_1|<\delta_1\quad |z_1-Z_1|<\delta_1	\[|y_1-Y_1|<\delta_1,\quad |z_1-Z_1|<\delta_1	\[|y_1-Y_1|<\delta_1\quad |z_1-Z_1|<\delta_1	sign
+section III	p. 100	und \(\mathfrak{E}_1\)	und \(\mathfrak{C}_1\)	und \(\mathfrak{E}_1\)	letter
+section III	p. 100	Enveloppe \(\mathfrak{E}\)	Enveloppe \(\mathfrak{C}\)	Enveloppe \(\mathfrak{E}\)	letter
+section III	p. 99	nach \(-\infty\) hin, erreicht also	nach \(-\infty\), erreicht also	nach \(-\infty\) hin, erreicht also	word
+section III	p. 99	deren Product 3 ist	deren Produkt 3 ist	deren Product 3 ist	word
+section III	p. 98	durch ihren Bogen die Differenz	durch deren Bogen die Differenz	durch ihren Bogen die Differenz	word
+section III	p. 97	Curve \(\mathfrak{E}\)	Curve \(\mathfrak{C}\)	Curve \(\mathfrak{E}\)	letter
+section III	p. 97	Setzt man \(x=t\)	Setzt man \(a=t\)	Setzt man \(x=t\)	sign
+section III	p. 97	in welchen wir die Curve	in welchem wir die Curve	in welchen wir die Curve	word
+section III	p. 97	gemein haben, und so beschaffen	gemein haben; und so beschaffen	gemein haben, und so beschaffen	word
+section III	p. 96	\[\overline{J}_{06}-J_{036}=\overline{J}_{06}-(\overline{J}_{03}+J_{36})\]	\[J_{06}-J_{036}=J_{06}-(J_{03}+J_{36})\]	\[\overline{J}_{06}-J_{036}=\overline{J}_{06}-(\overline{J}_{03}+J_{36})\]	sign
+section III	p. 96	Curven \(\mathfrak{L}\)	Curven \(\Omega\)	Curven \(\mathfrak{L}\)	letter
+section III	p. 96	welche stetig in den Bogen 06 übergeht	welche stetig in die des Bogens 06 übergeht	welche stetig in den Bogen 06 übergeht	word
+section III	p. 96	Curve \(\mathfrak{E}_1\)	Curve \(\mathfrak{C}_1\)	Curve \(\mathfrak{E}_1\)	letter
+section III	p. 96	Curve \(\mathfrak{E}\)	Curve \(\mathfrak{C}\)	Curve \(\mathfrak{E}\)	letter
+section III	p. 96	Bogen \(\mathfrak{E}_1\)	Bogen \(\mathfrak{C}_1\)	Bogen \(\mathfrak{E}_1\)	letter
+section III	p. 95	Curve \(\mathfrak{E}\) entspricht.	Curve \(\mathfrak{C}\) entspricht.	Curve \(\mathfrak{E}\) entspricht.	letter
+section III	p. 95	Curve \(\mathfrak{E}\) das	Curve \(\mathfrak{C}\) das	Curve \(\mathfrak{E}\) das	letter
+section III	p. 95	hat man beim Fortgang	hat man bei Fortgang	hat man beim Fortgang	word
+section III	p. 95	Curve \(\mathfrak{E}\);	Curve \(\mathfrak{C}\);	Curve \(\mathfrak{E}\);	letter
+section III	p. 95	im Gebiete \(\mathfrak{G}'\)	im Gebiete \(\mathfrak{B}'\)	im Gebiete \(\mathfrak{G}'\)	letter
+section III	p. 95	\(\xi,\eta\,F(\xi,\eta,\xi_t,\eta_t)\) regulär	\(\xi,\eta,F(\xi,\eta,\xi_t,\eta_t)\) regulär	\(\xi,\eta\,F(\xi,\eta,\xi_t,\eta_t)\) regulär	sign
+section III	p. 95	demjenigen Gebiete \(\mathfrak{G}'\)	demjenigen Gebiete \(\mathfrak{B}'\)	demjenigen Gebiete \(\mathfrak{G}'\)	letter
+section III	p. 95	Bogen \(\mathfrak{E}_1\)	Bogen \(\mathfrak{C}_1\)	Bogen \(\mathfrak{E}_1\)	letter
+section III	p. 94	Curve \(\mathfrak{E}\) im	Curve \(\mathfrak{C}\) im	Curve \(\mathfrak{E}\) im	letter
+section III	p. 94	=\left.\eta_t\Delta_a-\eta_a\Delta_t\right|^6 =	=\eta_t\Delta_a-\eta_a\Delta_t =	=\left.\eta_t\Delta_a-\eta_a\Delta_t\right|^6 =	sign
+section III	p. 94	Bogens \(\mathfrak{E}_1\)	Bogens \(\mathfrak{C}_1\)	Bogens \(\mathfrak{E}_1\)	letter
+section III	p. 94	Dy=\alpha\cdot\eta_tdt	Dy=\alpha\eta_tdt	Dy=\alpha\cdot\eta_tdt	sign
+section III	p. 94	Dx=\alpha\cdot\xi_tdt	Dx=\alpha\xi_tdt	Dx=\alpha\cdot\xi_tdt	sign
+section III	p. 94	wir \(\mathfrak{E}_1\)	wir \(\mathfrak{C}_1\)	wir \(\mathfrak{E}_1\)	letter
+section III	p. 94	Curve \(\mathfrak{E}\),	Curve \(\mathfrak{C}\),	Curve \(\mathfrak{E}\),	letter
+section III	p. 94	Curve \(\mathfrak{E}\) überein	Curve \(\mathfrak{C}\) überein	Curve \(\mathfrak{E}\) überein	letter
+section III	p. 94	\left.\left|\frac{dx}{da}\right|\,\right|^6>0	\left|\frac{dx}{da}\right|^6>0	\left.\left|\frac{dx}{da}\right|\,\right|^6>0	sign
+section III	p. 94	Curve \(\mathfrak{E}\) nähert	Curve \(\mathfrak{C}\) nähert	Curve \(\mathfrak{E}\) nähert	letter
+section III	p. 94	Curve \(\mathfrak{E}\) wird	Curve \(\mathfrak{C}\) wird	Curve \(\mathfrak{E}\) wird	letter
+section III	p. 93	ganz in diesen Punkt zusammenziehen	ganz in diesem Punkt zusammenziehen	ganz in diesen Punkt zusammenziehen	word
+section III	p. 93	durch \(\mathfrak{E}\)	durch \(\mathfrak{C}\)	durch \(\mathfrak{E}\)	letter
+section III	p. 93	-\left.\frac{\Delta_a}{\Delta_t}\right|^6(a-a_0)	-\frac{\Delta_a}{\Delta_t}(a-a_0)	-\left.\frac{\Delta_a}{\Delta_t}\right|^6(a-a_0)	sign
+section III	p. 92	deren Coëfficienten	deren Coefficienten	deren Coëfficienten	word
+section III	p. 91	eine \emph{Normalvariation}.	eine Normalvariation.	eine \emph{Normalvariation}.	emph
+section III	p. 90	\bar x-x=\frac{-\eta_t\Delta\delta a}{	\bar x-x=-\frac{\eta_t\Delta\delta a}{	\bar x-x=\frac{-\eta_t\Delta\delta a}{	sign
+section III	p. 90	für diese \(x,y,t\) gesetzt	für diese \(\bar x,\bar y,t\) gesetzt	für diese \(x,y,t\) gesetzt	sign
+section III	p. 90	\(\xi_t,\xi_a,\ldots\)	\(\xi_t,\xi_a\ldots\)	\(\xi_t,\xi_a,\ldots\)	sign
+section III	p. 90	\bar y=\eta(\tau,a+\delta a)	\bar y=\eta(t,a+\delta a)	\bar y=\eta(\tau,a+\delta a)	letter
+section III	p. 90	\bar x&=\xi(\tau,a+\delta a)	\bar x&=\xi(t,a+\delta a)	\bar x&=\xi(\tau,a+\delta a)	letter
+section III	p. 89	ausführlicher \emph{extremal conjugirte Punkte}.	ausführlicher extremal conjugirte Punkte.	ausführlicher \emph{extremal conjugirte Punkte}.	emph
+section III	p. 89	0 und 6 \emph{conjugirte Punkte} oder	0 und 6 conjugirte Punkte oder	0 und 6 \emph{conjugirte Punkte} oder	emph
+section III	p. 89	den \emph{extremalen Brennpunkt} der	den extremalen Brennpunkt der	den \emph{extremalen Brennpunkt} der	emph
+section III	p. 89	\(t,a\) ein Gebiet \(\mathfrak{G}'\) definirt wird	\(t,a\) ein Gebiet definirt wird	\(t,a\) ein Gebiet \(\mathfrak{G}'\) definirt wird	word
+section III	p. 89	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 88	wenn \(\mathfrak{L}_1\)	wenn \(\Omega_1\)	wenn \(\mathfrak{L}_1\)	letter
+section III	p. 88	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 88	Curve \(\mathfrak{L}_1\)	Curve \(\Omega_1\)	Curve \(\mathfrak{L}_1\)	letter
+section III	p. 88	daher \(\mathscr{E}\)	daher \(\mathfrak{E}\)	daher \(\mathscr{E}\)	letter
+section III	p. 88	dass \(\mathscr{E}d\tau\)	dass \(\mathfrak{E}d\tau\)	dass \(\mathscr{E}d\tau\)	letter
+section III	p. 88	von \(\mathscr{E}d\tau\)	von \(\mathfrak{E}d\tau\)	von \(\mathscr{E}d\tau\)	letter
+section III	p. 87	\[\mathscr{E}	\[\mathfrak{E}	\[\mathscr{E}	letter
+section III	p. 87	Linie \(\mathfrak{L}_1\)	Linie \(\Omega_1\)	Linie \(\mathfrak{L}_1\)	letter
+section III	p. 87	\[d(\overline{J}_{02}+J_{23})=\mathscr{E}	\[d(\overline{J}_{02}+J_{23})=\mathfrak{E}	\[d(\overline{J}_{02}+J_{23})=\mathscr{E}	letter
+section III	p. 87	Curve \(\mathfrak{L}_1\) von	Curve \(\Omega_1\) von	Curve \(\mathfrak{L}_1\) von	letter
+section III	p. 87	Curve \(\mathfrak{L}_1\) die	Curve \(\Omega_1\) die	Curve \(\mathfrak{L}_1\) die	letter
+section III	p. 87	Curve \(\mathfrak{L}_1\),	Curve \(\Omega_1\),	Curve \(\mathfrak{L}_1\),	letter
+section III	p. 87	Curve \(\mathfrak{L}_1\) ein	Curve \(\Omega_1\) ein	Curve \(\mathfrak{L}_1\) ein	letter
+section III	p. 87	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 86	Curve \(\mathfrak{L}_1\)	Curve \(\Omega_1\)	Curve \(\mathfrak{L}_1\)	letter
+section III	p. 86	Ist \(\mathfrak{L}\)	Ist \(\Omega\)	Ist \(\mathfrak{L}\)	letter
+section III	p. 84	+0\cdot dx_0+	+0\,dx_0+	+0\cdot dx_0+	sign
+section III	p. 83	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 83	\(\overline{J}_{12}+J_{25}\)	\(J_{13}+J_{23}\)	\(\overline{J}_{12}+J_{25}\)	sign
+section III	p. 83	\(\overline{J}\) bezeichnet	\(\overline{J}\) bezeichnet,	\(\overline{J}\) bezeichnet	word
+section III	p. 82	Ausdruckes \(\mathscr{E}\)	Ausdruckes \(\mathfrak{E}\)	Ausdruckes \(\mathscr{E}\)	letter
+section III	p. 82	im Verhältniss zu den	im Verhältnis zu den	im Verhältniss zu den	word
+section III	p. 82	\[\mathscr{E}d\tau	\[\mathfrak{E}d\tau	\[\mathscr{E}d\tau	letter
+section III	p. 82	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 82	\[\mathscr{E} =	\[\mathfrak{E} =	\[\mathscr{E} =	letter
+section III	p. 81	Grösse \(\mathscr{E}(x,y,x',y',D x,D y)\) in	Grösse \(\mathfrak{E}(x,y,x',y',D x,D y)\) in	Grösse \(\mathscr{E}(x,y,x',y',D x,D y)\) in	letter
+section III	p. 81	Grösse \(\mathscr{E}(x,y,x',y',D x,D y)\) die	Grösse \(\mathfrak{E}(x,y,x',y',D x,D y)\) die	Grösse \(\mathscr{E}(x,y,x',y',D x,D y)\) die	letter
+section III	p. 81	beliebig wenig geneigt sind	beliebig wenig geneigt seien	beliebig wenig geneigt sind	word
+section III	p. 81	also \(\mathscr{E}\)	also \(\mathfrak{E}\)	also \(\mathscr{E}\)	letter
+section III	p. 81	Curve \(\mathfrak{L}\) mit	Curve \(\Omega\) mit	Curve \(\mathfrak{L}\) mit	letter
+section III	p. 81	Curve \(\mathfrak{L}\) eine	Curve \(\Omega\) eine	Curve \(\mathfrak{L}\) eine	letter
+section III	p. 81	Curve \(\mathfrak{L}\) in	Curve \(\Omega\) in	Curve \(\mathfrak{L}\) in	letter
+section III	p. 81	nachdem \(\mathscr{E}\)	nachdem \(\mathfrak{E}\)	nachdem \(\mathscr{E}\)	letter
+section III	p. 81	Curven \(\mathfrak{L}\)	Curven \(\Omega\)	Curven \(\mathfrak{L}\)	letter
+section III	p. 80	Curve \(\mathfrak{L}\) kein	Curve \(\Omega\) kein	Curve \(\mathfrak{L}\) kein	letter
+section III	p. 80	Curven \(\mathfrak{L}\)	Curven \(\Omega\)	Curven \(\mathfrak{L}\)	letter
+section III	p. 80	Grösse \(\mathscr{E}\) entweder	Grösse \(\mathfrak{E}\) entweder	Grösse \(\mathscr{E}\) entweder	letter
+section III	p. 80	Curve \(\mathfrak{L}\) mit	Curve \(\Omega\) mit	Curve \(\mathfrak{L}\) mit	letter
+section III	p. 80	Curve \(\mathfrak{L}\) constant	Curve \(\Omega\) constant	Curve \(\mathfrak{L}\) constant	letter
+section III	p. 80	Grösse \(\mathscr{E}\) in	Grösse \(\mathfrak{E}\) in	Grösse \(\mathscr{E}\) in	letter
+section III	p. 80	Curve \(\mathfrak{L}\) die	Curve \(\Omega\) die	Curve \(\mathfrak{L}\) die	letter
+section III	p. 80	Curve \(\mathfrak{L}\) durchläuft,	Curve \(\Omega\) durchläuft,	Curve \(\mathfrak{L}\) durchläuft,	letter
+section III	p. 80	Grösse \(\mathscr{E}\) auf	Grösse \(\mathfrak{E}\) auf	Grösse \(\mathscr{E}\) auf	letter
+section III	p. 80	hat \(\mathscr{E}\)	hat \(\mathfrak{E}\)	hat \(\mathscr{E}\)	letter
+section III	p. 79	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 79	\[\mathscr{E}	\[\mathfrak{E}	\[\mathscr{E}	letter
+section III	p. 79	Grösse \(\mathscr{E}d\tau\)	Grösse \(\mathfrak{E}d\tau\)	Grösse \(\mathscr{E}d\tau\)	letter
+section III	p. 79	\[\overline{J}_{17}=\overline{J}_{10},\quad \mathscr{E}	\[\overline{J}_{17}=\overline{J}_{10},\quad \mathfrak{E}	\[\overline{J}_{17}=\overline{J}_{10},\quad \mathscr{E}	letter
+section III	p. 78	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 78	Verschwinden \emph{ausserordentlich}.	Verschwinden ausserordentlich.	Verschwinden \emph{ausserordentlich}.	emph
+section III	p. 78	Nimmt \(\mathscr{E}\)	Nimmt \(\mathfrak{E}\)	Nimmt \(\mathscr{E}\)	letter
+section III	p. 78	in \emph{ordentlicher} Weise	in ordentlicher Weise	in \emph{ordentlicher} Weise	emph
+section III	p. 78	dann, \(\mathscr{E}\)	dann, \(\mathfrak{E}\)	dann, \(\mathscr{E}\)	letter
+section III	p. 78	\[\mathscr{E}	\[\mathfrak{E}	\[\mathscr{E}	letter
+section III	p. 78	denen \(\mathscr{E}\)	denen \(\mathfrak{E}\)	denen \(\mathscr{E}\)	letter
+section III	p. 77	\[\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathscr{E}\left(x,y,x',y',-\frac{dx}{d\tau},-\frac{dy}{d\tau}\right)\]	\[\mathfrak{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathfrak{E}\left(x,y,x',y',-\frac{dx}{d\tau},-\frac{dy}{d\tau}\right)\]	\[\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathscr{E}\left(x,y,x',y',-\frac{dx}{d\tau},-\frac{dy}{d\tau}\right)\]	letter
+section III	p. 77	\[\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathscr{E}\left(x,y,-x',-y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right)\]	\[\mathfrak{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathfrak{E}\left(x,y,-x',-y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right)\]	\[\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right),\quad \mathscr{E}\left(x,y,-x',-y',\frac{dx}{d\tau},\frac{dy}{d\tau}\right)\]	letter
+section III	p. 77	dass \(\mathscr{E}\)	dass \(\mathfrak{E}\)	dass \(\mathscr{E}\)	letter
+section III	p. 77	\[\mathscr{E}\,d\tau	\[\mathfrak{E}\,d\tau	\[\mathscr{E}\,d\tau	letter
+section III	p. 77	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 77	Grösse \(\mathscr{E}\)	Grösse \(\mathfrak{E}\)	Grösse \(\mathscr{E}\)	letter
+section III	p. 77	-\int_{\tau_4}^{\tau_2}\mathscr{E}	-\int_{\tau_4}^{\tau_2}\mathfrak{E}	-\int_{\tau_4}^{\tau_2}\mathscr{E}	letter
+section III	p. 76	Curve \(\mathfrak{L}\) verbunden,	Curve \(\Omega\) verbunden,	Curve \(\mathfrak{L}\) verbunden,	letter
+section III	p. 76	Ausdruckes \(\mathscr{E}\)	Ausdruckes \(\mathfrak{E}\)	Ausdruckes \(\mathscr{E}\)	letter
+section III	p. 76	Curve \(\mathfrak{L}\) innerhalb	Curve \(\Omega\) innerhalb	Curve \(\mathfrak{L}\) innerhalb	letter
+section III	p. 76	-\int_{\tau_0}^{\tau_2}\mathscr{E}	-\int_{\tau_0}^{\tau_2}\mathfrak{E}	-\int_{\tau_0}^{\tau_2}\mathscr{E}	letter
+section III	p. 76	\[\frac{d(\overline{J}_{03}+J_{32})}{d\tau}=\mathscr{E}	\[\frac{d(\overline{J}_{03}+J_{32})}{d\tau}=\mathfrak{E}	\[\frac{d(\overline{J}_{03}+J_{32})}{d\tau}=\mathscr{E}	letter
+section III	p. 76	von \(\mathscr{E}\)	von \(\mathfrak{E}\)	von \(\mathscr{E}\)	letter
+section III	p. 76	-\int_{\tau_1}^{\tau_2} \mathscr{E}	-\int_{\tau_1}^{\tau_2} \mathfrak{E}	-\int_{\tau_1}^{\tau_2} \mathscr{E}	letter
+section III	p. 76	\[J_{12}-\overline{J}_{12} =	\[\overline{J}_{12}-J_{12} =	\[J_{12}-\overline{J}_{12} =	sign
+section III	p. 76	= \zeta(a)\bigg|_1^2	= \xi(a)\bigg|_1^2	= \zeta(a)\bigg|_1^2	letter
+section III	p. 76	\frac{d\zeta(a)}{d\tau}	\frac{d\xi(a)}{d\tau}	\frac{d\zeta(a)}{d\tau}	letter
+section III	p. 76	so ist \(\zeta\) ebenfalls	so ist \(\xi\) ebenfalls	so ist \(\zeta\) ebenfalls	letter
+section III	p. 75	da=\zeta(a)	da=\xi(a)	da=\zeta(a)	letter
+section III	p. 75	+\int_{\tau_1}^{\tau_2}\mathscr{E}	+\int_{\tau_1}^{\tau_2}\mathfrak{E}	+\int_{\tau_1}^{\tau_2}\mathscr{E}	letter
+section III	p. 75	\[\mathscr{E}	\[\mathfrak{E}	\[\mathscr{E}	letter
+section III	p. 75	heisse \(\mathscr{E}\)	heisse \(\mathfrak{E}\)	heisse \(\mathscr{E}\)	letter
+section III	p. 75	\bigg|^3,\]	\bigg|^3;\]	\bigg|^3,\]	word
+section III	p. 75	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 74	der Parameter \(\tau\) wachse	der Parameter \(t\) wachse	der Parameter \(\tau\) wachse	letter
+section III	p. 74	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 73	willkürliche Constante stehen	willkürliche Constanten stehen	willkürliche Constante stehen	word
+section III	p. 73	H(x,\ldots,p,q\ldots)	H(x,\ldots,p,q,\ldots)	H(x,\ldots,p,q\ldots)	sign
+section III	p. 73	zu integriren ist	zu integrieren ist	zu integriren ist	word
+section III	p. 72	\[x'\frac{\partial^2V}{\partial x\,\partial c_{\mathfrak{a}}} + y'\frac{\partial^2V}{\partial y\,\partial c_{\mathfrak{a}}} + z'\frac{\partial^2V}{\partial z\,\partial c_{\mathfrak{a}}} =0,\quad \mathfrak{a}=1,2.\]	\[x'\frac{\partial^2V}{\partial x\,\partial c_\alpha} + y'\frac{\partial^2V}{\partial y\,\partial c_\alpha} + z'\frac{\partial^2V}{\partial z\,\partial c_\alpha} =0,\quad \alpha=1,2.\]	\[x'\frac{\partial^2V}{\partial x\,\partial c_{\mathfrak{a}}} + y'\frac{\partial^2V}{\partial y\,\partial c_{\mathfrak{a}}} + z'\frac{\partial^2V}{\partial z\,\partial c_{\mathfrak{a}}} =0,\quad \mathfrak{a}=1,2.\]	letter
+section III	p. 72	Gleichungen (50) ergiebt	Gleichungen (50) ergibt	Gleichungen (50) ergiebt	word
+section III	p. 71	Curve \(\mathfrak{K}\)	Curve \(\Omega\)	Curve \(\mathfrak{K}\)	letter
+section III	p. 71	Differenzirt man	Differenziert man	Differenzirt man	word
+section III	p. 71	der Schar integrirt ist	der Schar integriert ist	der Schar integrirt ist	word
+section III	p. 70	Curve \(\mathfrak{K}\) fortgeht,	Curve \(\Omega\) fortgeht,	Curve \(\mathfrak{K}\) fortgeht,	letter
+section III	p. 70	Curven \(\mathfrak{K}\)	Curven \(\Omega\)	Curven \(\mathfrak{K}\)	letter
+section III	p. 70	Curve \(\mathfrak{K}\) als	Curve \(\Omega\) als	Curve \(\mathfrak{K}\) als	letter
+section III	p. 69	Curven \(\mathfrak{K}\) liegen	Curven \(\Omega\) liegen	Curven \(\mathfrak{K}\) liegen	letter
+section III	p. 69	Curven \(\mathfrak{K}\) dargestellt	Curven \(\Omega\) dargestellt	Curven \(\mathfrak{K}\) dargestellt	letter
+section III	p. 67	und \(\mathfrak{L}^0\)	und \(\Omega^0\)	und \(\mathfrak{L}^0\)	letter
+section III	p. 67	Linien \(\mathfrak{L}\)	Linien \(\Omega\)	Linien \(\mathfrak{L}\)	letter
+section III	p. 67	Bogen \(\mathfrak{L}_0\)	Bogen \(\Omega_0\)	Bogen \(\mathfrak{L}_0\)	letter
+section III	p. 67	\right|^{\tau_0}=0	\right|_{\tau_0}=0	\right|^{\tau_0}=0	sign
+section III	p. 67	Curve \(\mathfrak{L}_0\)	Curve \(\Omega_0\)	Curve \(\mathfrak{L}_0\)	letter
+section III	p. 66	\[\left.\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)\right|^0=1	\[\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)^0=1	\[\left.\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)\right|^0=1	sign
+section III	p. 66	Curve \(\mathfrak{L}_0\) unter	Curve \(\Omega_0\) unter	Curve \(\mathfrak{L}_0\) unter	letter
+section III	p. 66	\[\left.\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)\right|^0<1	\[\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)^0<1	\[\left.\left(\frac{dy}{d\tau}:\frac{dx}{d\tau}\right)\right|^0<1	sign
+section III	p. 66	Curve \(\mathfrak{L}_0\) von	Curve \(\Omega_0\) von	Curve \(\mathfrak{L}_0\) von	letter
+section III	p. 65	Curve \(\mathfrak{L}_0\),	Curve \(\Omega_0\),	Curve \(\mathfrak{L}_0\),	letter
+section III	p. 65	Curve \(\mathfrak{L}_0\) zwischen	Curve \(\Omega_0\) zwischen	Curve \(\mathfrak{L}_0\) zwischen	letter
+section III	p. 65	F_{y'}=\frac{-yy'}{	F_{y'}=-\frac{yy'}{	F_{y'}=\frac{-yy'}{	sign
+section III	p. 65	erfordern insofern besondere Betrachtung, als	erfordern besondere Betrachtung, als	erfordern insofern besondere Betrachtung, als	word
+section III	p. 64	Curve \(\mathfrak{L}_0\) liegt,	Curve \(\Omega_0\) liegt,	Curve \(\mathfrak{L}_0\) liegt,	letter
+section III	p. 64	Curven \(\mathfrak{L}_0\)	Curven \(\Omega_0\)	Curven \(\mathfrak{L}_0\)	letter
+section III	p. 64	Curve \(\mathfrak{L}^0\) ist,	Curve \(\Omega^0\) ist,	Curve \(\mathfrak{L}^0\) ist,	letter
+section III	p. 64	Curve \(\mathfrak{L}_0\),	Curve \(\Omega_0\),	Curve \(\mathfrak{L}_0\),	letter
+section III	p. 64	Curve \(\mathfrak{L}^0\) entspricht	Curve \(\Omega^0\) entspricht	Curve \(\mathfrak{L}^0\) entspricht	letter
+section III	p. 64	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 64	Curve \(\mathfrak{L}^0\) mit	Curve \(\Omega^0\) mit	Curve \(\mathfrak{L}^0\) mit	letter
+section III	p. 63	Curve \(\mathfrak{L}^0\) ist	Curve \(\Omega^0\) ist	Curve \(\mathfrak{L}^0\) ist	letter
+section III	p. 63	Curve \(\mathfrak{L}\)	Curve \(\Omega\)	Curve \(\mathfrak{L}\)	letter
+section III	p. 63	Curve \(\mathfrak{L}^0\),	Curve \(\Omega^0\),	Curve \(\mathfrak{L}^0\),	letter
+section III	p. 63	\(wy\)-Ebene \(\mathfrak{L}\)	\(wy\)-Ebene \(\Omega\)	\(wy\)-Ebene \(\mathfrak{L}\)	letter
+section III	p. 63	Linie \(\mathfrak{L}\)	Linie \(\Omega\)	Linie \(\mathfrak{L}\)	letter
+section III	p. 62	Richtung der Normale, welche	Richtung der Normalen, welche	Richtung der Normale, welche	word
+section III	p. 62	die Differenz \(\overline{J}_{12}-J_{12}\)	die Differenz \(J_{12}-\overline{J}_{12}\)	die Differenz \(\overline{J}_{12}-J_{12}\)	sign
+section III	p. 62	Curve \(\mathfrak{L}\) gelten	Curve \(\Omega\) gelten	Curve \(\mathfrak{L}\) gelten	letter
+section III	p. 61	Curve \(\mathfrak{L}\) charakterisiert	Curve \(\Omega\) charakterisiert	Curve \(\mathfrak{L}\) charakterisiert	letter
+section III	p. 61	Curve \(\mathfrak{L}\) ganz	Curve \(\Omega\) ganz	Curve \(\mathfrak{L}\) ganz	letter
+section III	p. 61	Linie \(\mathfrak{L}\) angehört	Linie \(\Omega\) angehört	Linie \(\mathfrak{L}\) angehört	letter
+section III	p. 60	, \(\mathfrak{L}\) sei	, \(\Omega\) sei	, \(\mathfrak{L}\) sei	letter
+section III	p. 60	Curven \(\mathfrak{L}\) mit	Curven \(\Omega\) mit	Curven \(\mathfrak{L}\) mit	letter
+section III	p. 60	und sei \(F\) regulär	und \(F\) sei regulär	und sei \(F\) regulär	word
+section III	p. 59	Curve \(\mathfrak{L}\),	Curve \(\Omega\),	Curve \(\mathfrak{L}\),	letter
+section III	p. 59	Bogens \(\mathfrak{C}\) auf	Bogens \(\mathfrak{E}\) auf	Bogens \(\mathfrak{C}\) auf	letter
+section III	p. 59	Curven \(\mathfrak{L}\) verlaufen	Curven \(\Omega\) verlaufen	Curven \(\mathfrak{L}\) verlaufen	letter
+section III	p. 59	Bogens \(\mathfrak{L}\) auf	Bogens \(\Omega\) auf	Bogens \(\mathfrak{L}\) auf	letter
+section III	p. 59	der obigen Definitionen gesichert	der obigen Definition gesichert	der obigen Definitionen gesichert	word
+section III	p. 59	Curve \(\mathfrak{C}\) gemein	Curve \(\mathfrak{E}\) gemein	Curve \(\mathfrak{C}\) gemein	letter
+section III	p. 59	Curven \(\mathfrak{L}\) ein	Curven \(\Omega\) ein	Curven \(\mathfrak{L}\) ein	letter
+section III	p. 59	dass sie innerhalb	dass sie immer innerhalb	dass sie innerhalb	word
+section III	p. 59	Curve \(\mathfrak{L}\) noch	Curve \(\Omega\) noch	Curve \(\mathfrak{L}\) noch	letter
+section III	p. 58	Curve \(\mathfrak{L}\) constant	Curve \(\Omega\) constant	Curve \(\mathfrak{L}\) constant	letter
+section III	p. 58	Wird aber \(\frac{du}{d\tau}\)	Wird aber \(du/d\tau\)	Wird aber \(\frac{du}{d\tau}\)	sign
+section III	p. 58	in diesem Falle ist der Intergrand wiederum	in diesem Falle ist der Integrand wiederum	in diesem Falle ist der Intergrand wiederum	word
+section III	p. 58	wo \(\frac{du}{d\tau}\)	wo \(du/d\tau\)	wo \(\frac{du}{d\tau}\)	sign
+section III	p. 58	die Grösse \(\frac{dv}{d\tau}\)	die Grösse \(dv/d\tau\)	die Grösse \(\frac{dv}{d\tau}\)	sign
+section III	p. 58	Curven \(\mathfrak{L}\) und	Curven \(\Omega\) und	Curven \(\mathfrak{L}\) und	letter
+section III	p. 57	Curve \(\mathfrak{L}\) reguläre	Curve \(\Omega\) reguläre	Curve \(\mathfrak{L}\) reguläre	letter
+section III	p. 57	und \(\frac{dy}{d\tau}\)	und \(dy/d\tau\)	und \(\frac{dy}{d\tau}\)	sign
+section III	p. 57	für \(\frac{dx}{d\tau}\)	für \(dx/d\tau\)	für \(\frac{dx}{d\tau}\)	sign
+section III	p. 57	Curve \(\mathfrak{L}\) definirte	Curve \(\Omega\) definirte	Curve \(\mathfrak{L}\) definirte	letter
+section III	p. 57	Curve \(\mathfrak{C}\) darstellt	Curve \(\mathfrak{E}\) darstellt	Curve \(\mathfrak{C}\) darstellt	letter
+section III	p. 57	Liegt \(\mathfrak{L}\) in	Liegt \(\Omega\) in	Liegt \(\mathfrak{L}\) in	letter
+section III	p. 57	Curve \(\mathfrak{L}\) Ecken	Curve \(\Omega\) Ecken	Curve \(\mathfrak{L}\) Ecken	letter
+section III	p. 56	Curve \(\mathfrak{L}\) Functionen	Curve \(\Omega\) Functionen	Curve \(\mathfrak{L}\) Functionen	letter
+section III	p. 55	\(-\alpha\), erstere	\(-\alpha\); erstere	\(-\alpha\), erstere	word
+section III	p. 54	Curven \(\mathfrak{L}\) gewisse	Curven \(\Omega\) gewisse	Curven \(\mathfrak{L}\) gewisse	letter
+section III	p. 54	Curven \(\mathfrak{L}\) herangezogen	Curven \(\Omega\) herangezogen	Curven \(\mathfrak{L}\) herangezogen	letter
+section III	p. 54	ein \emph{schwaches Extremum} statt	ein schwaches Extremum statt	ein \emph{schwaches Extremum} statt	emph
+section III	p. 54	wenn \(\mathfrak{L}\) in	wenn \(\Omega\) in	wenn \(\mathfrak{L}\) in	letter
+section III	p. 54	ein \emph{starkes Extremum} des	ein starkes Extremum des	ein \emph{starkes Extremum} des	emph
+section III	p. 54	sobald \(\mathfrak{L}\) in	sobald \(\Omega\) in	sobald \(\mathfrak{L}\) in	letter
+section III	p. 54	Bogen \(\mathfrak{L}\) liege	Bogen \(\Omega\) liege	Bogen \(\mathfrak{L}\) liege	letter
+section III	p. 54	Bogens \(\mathfrak{L}\) mit	Bogens \(\Omega\) mit	Bogens \(\mathfrak{L}\) mit	letter
+section III	p. 54	Curven \(\mathfrak{L}\),	Curven \(\Omega\),	Curven \(\mathfrak{L}\),	letter
+section III	p. 54	Bogen \(\mathfrak{L}\) ganz	Bogen \(\Omega\) ganz	Bogen \(\mathfrak{L}\) ganz	letter
+section III	p. 54	verschwindenden Werthen \(\frac{du}{d\tau}\)	verschwindenden Werthen \(du/d\tau\)	verschwindenden Werthen \(\frac{du}{d\tau}\)	sign
+section III	p. 54	bei positiven Werthen \(\frac{du}{d\tau}\)	bei positiven Werthen \(du/d\tau\)	bei positiven Werthen \(\frac{du}{d\tau}\)	sign
+section III	p. 53	dagegen \(\frac{du}{d\tau}\)	dagegen \(du/d\tau\)	dagegen \(\frac{du}{d\tau}\)	sign
+section III	p. 53	Curve \(\mathfrak{L}\) eine	Curve \(\Omega\) eine	Curve \(\mathfrak{L}\) eine	letter
+section III	p. 53	F_1\cdot(x_vy_u	F_1\,(x_vy_u	F_1\cdot(x_vy_u	sign
+section III	p. 52	ist \(\frac{du}{d\tau}\) negativ	ist \(du/d\tau\) negativ	ist \(\frac{du}{d\tau}\) negativ	sign
+section III	p. 52	sobald \(\frac{du}{d\tau}\)	sobald \(du/d\tau\)	sobald \(\frac{du}{d\tau}\)	sign
+section III	p. 51	Curve \(\mathfrak{L}\) verbunden	Curve \(\Omega\) verbunden	Curve \(\mathfrak{L}\) verbunden	letter
+section III	p. 51	Extremale \(\mathfrak{C}\) mit	Extremale \(\mathfrak{E}\) mit	Extremale \(\mathfrak{C}\) mit	letter
+section III	p. 48	Voraussetzungen ungültig werden	Voraussetzungen ungiltig werden	Voraussetzungen ungültig werden	word
+section III	p. 47	Curve \(\mathfrak{C}\) und	Curve \(\mathfrak{E}\) und	Curve \(\mathfrak{C}\) und	letter
+section III	p. 47	Curve \(\mathfrak{C}\) überall	Curve \(\mathfrak{E}\) überall	Curve \(\mathfrak{C}\) überall	letter
+section III	p. 46	Dy=\left.\eta_a+\eta_t\frac{dt_0}{da}\right|^0da	Dy=\left(\eta_a+\eta_t\left.\frac{dt_0}{da}\right|^0\right)da	Dy=\left.\eta_a+\eta_t\frac{dt_0}{da}\right|^0da	sign
+section III	p. 46	Dx=\left.\xi_a+\xi_t\frac{dt_0}{da}\right|^0da	Dx=\left(\xi_a+\xi_t\left.\frac{dt_0}{da}\right|^0\right)da	Dx=\left.\xi_a+\xi_t\frac{dt_0}{da}\right|^0da	sign
+section III	p. 45	Curven \(\mathfrak{C}\) und	Curven \(\mathfrak{E}\) und	Curven \(\mathfrak{C}\) und	letter
+section III	p. 44	(27) ein \emph{Feld} des Bogens	(27) ein Feld des Bogens	(27) ein \emph{Feld} des Bogens	emph
+section III	p. 43	Extremale \(\mathfrak{C}\) definirt	Extremale \(\mathfrak{E}\) definirt	Extremale \(\mathfrak{C}\) definirt	letter
+section III	p. 43	Stellen \((x,y,x'\,y')\) regulär	Stellen \((x,y,x',y')\) regulär	Stellen \((x,y,x'\,y')\) regulär	sign
+section IV	p. 122	\frac{\partial g_{\mathfrak{b}}}{\partial x_0}\delta x_0+ \frac{\partial g_{\mathfrak{b}}}{\partial y_0}\delta y_0+ \frac{\partial g_{\mathfrak{b}}}{\partial x_1}\delta x_1+ \frac{\partial g_{\mathfrak{b}}}{\partial y_1}\delta y_1=0	\frac{\partial g_b}{\partial x_0}\delta x_0+ \frac{\partial g_b}{\partial y_0}\delta y_0+ \frac{\partial g_b}{\partial x_1}\delta x_1+ \frac{\partial g_b}{\partial y_1}\delta y_1=0	\frac{\partial g_{\mathfrak{b}}}{\partial x_0}\delta x_0+ \frac{\partial g_{\mathfrak{b}}}{\partial y_0}\delta y_0+ \frac{\partial g_{\mathfrak{b}}}{\partial x_1}\delta x_1+ \frac{\partial g_{\mathfrak{b}}}{\partial y_1}\delta y_1=0	sign
+section IV	p. 168	x'\left(g_y-\frac{dg_p}{dx}\right)=G_y-G'_y=	x'\left(g_y-\frac{dg_p}{dx}\right)=G_y-G'_{y'}=	x'\left(g_y-\frac{dg_p}{dx}\right)=G_y-G'_y=	sign
+section V	p. 176	\frac{d(\overline{J}_{03}+J_{32})}{d\tau} =\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau}	\frac{d(\overline{J}_{03}+\overline{J}_{32})}{d\tau} =\mathfrak{E}\left(x,y,x',y',\frac{dx}{d\tau}	\frac{d(\overline{J}_{03}+J_{32})}{d\tau} =\mathscr{E}\left(x,y,x',y',\frac{dx}{d\tau}	sign
+section VI	p. 206	\Phi=\frac{dG}{dx}=\frac{\partial G}{\partial x}+\sum_{\mathfrak{a}}^{0,n-1}\frac{\partial G}{\partial y^{(\mathfrak{a})}}y^{(\mathfrak{a}+1)}	\Phi=\frac{dG}{dx}=\frac{\partial G}{\partial x}+\sum_a^{0,n-1}\frac{\partial G}{\partial y^{(a)}}y^{(a+1)}	\Phi=\frac{dG}{dx}=\frac{\partial G}{\partial x}+\sum_{\mathfrak{a}}^{0,n-1}\frac{\partial G}{\partial y^{(\mathfrak{a})}}y^{(\mathfrak{a}+1)}	letter
+section VIII	p. 306	ält \(\mathscr{E}\) ein	ält \(\mathcal{E}\) ein	ält \(\mathscr{E}\) ein	letter
+section VIII	p. 306	hat \(\mathscr{E}\) ebe	hat \(\mathcal{E}\) ebe	hat \(\mathscr{E}\) ebe	letter
+section VIII	p. 305	on \(-\mathscr{E}\) mit	on \(-\mathcal{E}\) mit	on \(-\mathscr{E}\) mit	letter
+section VIII	p. 305	+\bar f_{qq}(q^0-q)^2] \end{aligned}\]	+\bar f_{qq}(q^0-q)^3\} \end{aligned}\]	+\bar f_{qq}(q^0-q)^2] \end{aligned}\]	sign
+section VIII	p. 305	&+\frac12[\bar f_{pp}(p^0-p)^2	&+\frac12\{\bar f_{pp}(p^0-p)^2	&+\frac12[\bar f_{pp}(p^0-p)^2	sign
+section VIII	p. 305	\[\mathscr{E}\,dt=\	\[\mathcal{E}\,dt=\	\[\mathscr{E}\,dt=\	letter
+section VIII	p. 305	gned} \mathscr{E}\,dt={	gned} \mathcal{E}\,dt={	gned} \mathscr{E}\,dt={	letter
+section VIII	p. 305	für \(\mathscr{E}\) fol	für \(\mathcal{E}\) fol	für \(\mathscr{E}\) fol	letter
+section VIII	p. 304	nach dem Inneren der Fläche \(\mathfrak{T}_a^0\) ebenso	nach dem Inneren der Fläche \(\mathfrak{T}_a\) ebenso	nach dem Inneren der Fläche \(\mathfrak{T}_a^0\) ebenso	sign
+section VIII	p. 304	\mathscr{E}	\mathcal{E}	\mathscr{E}	letter
+section VIII	p. 303	rechtwinkeliger Coordinaten	rechtwinkliger Coordinaten	rechtwinkeliger Coordinaten	word
+section VIII	p. 303	sse \(\mathscr{E}\) beh	sse \(\mathcal{E}\) beh	sse \(\mathscr{E}\) beh	letter
+section VIII	p. 303	sse \(\mathscr{E}\,dt\)	sse \(\mathcal{E}\,dt\)	sse \(\mathscr{E}\,dt\)	letter
+section VIII	p. 303	\[\mathscr{E}\,dt=\	\[\mathcal{E}\,dt=\	\[\mathscr{E}\,dt=\	letter
+section VIII	p. 303	\[\mathscr{E}\,dt= \begin{vmatrix}	\[\mathcal{E}\,dt= \begin{vmatrix}	\[\mathscr{E}\,dt= \begin{vmatrix}	letter
+section VIII	p. 303	gned} \mathscr{E}={}& \	gned} \mathcal{E}={}& \	gned} \mathscr{E}={}& \	letter
+section VIII	p. 302	gned} \mathscr{E}={}& (	gned} \mathcal{E}={}& (	gned} \mathscr{E}={}& (	letter
+section VIII	p. 302	{C}_a}\mathscr{E}\,dt,\	{C}_a}\mathcal{E}\,dt,\	{C}_a}\mathscr{E}\,dt,\	letter
+section VIII	p. 302	nach dem Inneren der Fläche \(\mathfrak{T}_a^0\) hinein	nach dem Inneren der Fläche \(\mathfrak{T}_a\) hinein	nach dem Inneren der Fläche \(\mathfrak{T}_a^0\) hinein	sign
+section VIII	p. 300	Werthen \(\gamma\) von \(c_\gamma\) und die Gleichung	Werthen \(\gamma\) von \(c_\gamma\), und die Gleichung	Werthen \(\gamma\) von \(c_\gamma\) und die Gleichung	word
+section VIII	p. 299	\(p=-\Phi_0+\gamma\)	\(p=-\bar\Phi_0+\gamma\)	\(p=-\Phi_0+\gamma\)	sign
+section VIII	p. 299	\(p=-\Phi_0\)	\(p=-\bar\Phi_0\)	\(p=-\Phi_0\)	sign
+section VIII	p. 298	\(\Phi_0-\gamma\)	\(\bar\Phi_0-\gamma\)	\(\Phi_0-\gamma\)	sign
+section VIII	p. 298	\(\Phi_0\)	\(\bar\Phi_0\)	\(\Phi_0\)	sign
+section VIII	p. 298	\[\Omega=\Phi_0\omega-\frac{\partial^2\omega}{\partial u^2} -\frac{\partial^2\omega}{\partial v^2},\qquad \psi(k,l)=k^2+l^2,\]	\[\Omega=\bar\Phi_0\omega-\frac{\partial^2\omega}{\partial u^2} -\frac{\partial^2\omega}{\partial v^2},\qquad \psi(k,l)=k^2+l^2,\]	\[\Omega=\Phi_0\omega-\frac{\partial^2\omega}{\partial u^2} -\frac{\partial^2\omega}{\partial v^2},\qquad \psi(k,l)=k^2+l^2,\]	sign
+section VIII	p. 296	Extremalenstücke bilden ein \emph{Feld}.	Extremalenstücke bilden ein Feld.	Extremalenstücke bilden ein \emph{Feld}.	emph
+section VIII	p. 296	\psi(wk-w_uh,wl-w_vk)	\psi(wk-w_uh,wl-w_vh)	\psi(wk-w_uh,wl-w_vk)	sign
+section VIII	p. 296	Nimmt die Grösse \(\Phi_0\) auch	Nimmt die Grösse \(\bar\Phi_0\) auch	Nimmt die Grösse \(\Phi_0\) auch	sign
+section VIII	p. 296	\(\Phi_0h^2+\psi(k,l)\)	\(\bar\Phi_0h^2+\psi(k,l)\)	\(\Phi_0h^2+\psi(k,l)\)	sign
+section VIII	p. 296	wenn \(\Phi_0\) auf der ganzen	wenn \(\bar\Phi_0\) auf der ganzen	wenn \(\Phi_0\) auf der ganzen	sign
+section VIII	p. 295	\[(\Phi_0-\gamma)w -\frac{\partial}{\partial u}(\Phi_{11}w_u+\Phi_{12}w_v) -\frac{\partial}{\partial v}(\Phi_{21}w_u+\Phi_{22}w_v)=0 \tag{35}\]	\[(\bar\Phi_0-\gamma)w -\frac{\partial}{\partial u}(\bar\Phi_{11}w_u+\bar\Phi_{12}w_v) -\frac{\partial}{\partial v}(\bar\Phi_{21}w_u+\bar\Phi_{22}w_v)=0 \tag{35}\]	\[(\Phi_0-\gamma)w -\frac{\partial}{\partial u}(\Phi_{11}w_u+\Phi_{12}w_v) -\frac{\partial}{\partial v}(\Phi_{21}w_u+\Phi_{22}w_v)=0 \tag{35}\]	sign
+section VIII	p. 295	\[\Phi_0w+\sigma_u+\tau_v=\gamma w,\]	\[\bar\Phi_0w+\sigma_u+\tau_v=\gamma w,\]	\[\Phi_0w+\sigma_u+\tau_v=\gamma w,\]	sign
+section VIII	p. 295	\[\sigma=-\Phi_{11}w_u-\Phi_{12}w_v,\qquad \tau=-\Phi_{21}w_u-\Phi_{22}w_v,\]	\[\sigma=-\bar\Phi_{11}w_u-\bar\Phi_{12}w_v,\qquad \tau=-\bar\Phi_{21}w_u-\bar\Phi_{22}w_v,\]	\[\sigma=-\Phi_{11}w_u-\Phi_{12}w_v,\qquad \tau=-\Phi_{21}w_u-\Phi_{22}w_v,\]	sign
+section VIII	p. 295	\[\begin{aligned} &(\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) [\Phi_0w^2+w(\sigma_u+\tau_v)]\\ &\quad+\sigma[-(\Phi_{11}\Phi_{22}-\Phi_{12}^{2})w_u +\Phi_{12}\tau-\Phi_{22}\sigma]\\ &\quad+\tau[-(\Phi_{11}\Phi_{22}-\Phi_{12}^{2})w_v -\Phi_{11}\tau+\Phi_{12}\sigma]\\ &\hspace{35mm}=\gamma w^2 (\Phi_{11}\Phi_{22}-\Phi_{12}^{2}); \end{aligned}\]	\[\begin{aligned} &(\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2}) [\bar\Phi_0w^2+w(\sigma_u+\tau_v)]\\ &\quad+\sigma[-(\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2})w_u +\bar\Phi_{12}\tau-\bar\Phi_{22}\sigma]\\ &\quad+\tau[-(\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2})w_v -\bar\Phi_{11}\tau+\bar\Phi_{12}\sigma]\\ &\hspace{35mm}=\gamma w^2 (\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2}); \end{aligned}\]	\[\begin{aligned} &(\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) [\Phi_0w^2+w(\sigma_u+\tau_v)]\\ &\quad+\sigma[-(\Phi_{11}\Phi_{22}-\Phi_{12}^{2})w_u +\Phi_{12}\tau-\Phi_{22}\sigma]\\ &\quad+\tau[-(\Phi_{11}\Phi_{22}-\Phi_{12}^{2})w_v -\Phi_{11}\tau+\Phi_{12}\sigma]\\ &\hspace{35mm}=\gamma w^2 (\Phi_{11}\Phi_{22}-\Phi_{12}^{2}); \end{aligned}\]	sign
+section VIII	p. 295	\[\begin{aligned} &(\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) (\Phi_0+\alpha_u+\beta_v)-\Phi_{11}\beta^2 +2\Phi_{12}\alpha\beta-\Phi_{22}\alpha^2\\ &\hspace{35mm}=\gamma (\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) \end{aligned}\]	\[\begin{aligned} &(\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2}) (\bar\Phi_0+\alpha_u+\beta_v)-\bar\Phi_{11}\beta^2 +2\bar\Phi_{12}\alpha\beta-\bar\Phi_{22}\alpha^2\\ &\hspace{35mm}=\gamma (\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2}) \end{aligned}\]	\[\begin{aligned} &(\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) (\Phi_0+\alpha_u+\beta_v)-\Phi_{11}\beta^2 +2\Phi_{12}\alpha\beta-\Phi_{22}\alpha^2\\ &\hspace{35mm}=\gamma (\Phi_{11}\Phi_{22}-\Phi_{12}^{2}) \end{aligned}\]	sign
+section VIII	p. 295	\[\Phi_{11}\Phi_{22}-\Phi_{12}^{2}>0\]	\[\bar\Phi_{11}\bar\Phi_{22}-\bar\Phi_{12}^{2}>0\]	\[\Phi_{11}\Phi_{22}-\Phi_{12}^{2}>0\]	sign
+section VIII	p. 294	\[\theta(h,k,l)=(\Phi_0+\alpha_u+\beta_v)h^2 +2\alpha hk+2\beta hl+\psi(k,l).\]	\[\theta(h,k,l)=(\bar\Phi_0+\alpha_u+\beta_v)h^2 +2\alpha hk+2\beta hl+\psi(k,l).\]	\[\theta(h,k,l)=(\Phi_0+\alpha_u+\beta_v)h^2 +2\alpha hk+2\beta hl+\psi(k,l).\]	sign
+section VIII	p. 293	\[2\Delta J=\iint_{\mathfrak{S}}du\,dv \left\{\Phi_0\omega^2+\psi(\omega_u,\omega_v)+2\rho\right\}.\]	\[2\Delta J=\iint_{\mathfrak{S}}du\,dv \left\{\bar\Phi_0\omega^2+\psi(\omega_u,\omega_v)+2\rho\right\}.\]	\[2\Delta J=\iint_{\mathfrak{S}}du\,dv \left\{\Phi_0\omega^2+\psi(\omega_u,\omega_v)+2\rho\right\}.\]	sign
+section VIII	p. 293	\[\psi(h,k)=\Phi_{11}h^2+2\Phi_{12}hk+\Phi_{22}k^2;\]	\[\psi(h,k)=\bar\Phi_{11}h^2+2\bar\Phi_{12}hk+\bar\Phi_{22}k^2;\]	\[\psi(h,k)=\Phi_{11}h^2+2\Phi_{12}hk+\Phi_{22}k^2;\]	sign
+section VIII	p. 293	\[\delta^2J=\iint_{\mathfrak{S}}\Omega\omega\,du\,dv =\iint_{\mathfrak{S}}du\,dv \left\{\Phi_0\omega^2+\psi(\omega_u,\omega_v)\right\}, \tag{33}\]	\[\delta^2J=\iint_{\mathfrak{S}}\Omega\omega\,du\,dv =\iint_{\mathfrak{S}}du\,dv \left\{\bar\Phi_0\omega^2+\psi(\omega_u,\omega_v)\right\}, \tag{33}\]	\[\delta^2J=\iint_{\mathfrak{S}}\Omega\omega\,du\,dv =\iint_{\mathfrak{S}}du\,dv \left\{\Phi_0\omega^2+\psi(\omega_u,\omega_v)\right\}, \tag{33}\]	sign
+section VIII	p. 292	mittelst der Lagrange'sche Restformel	mittelst der Lagrange'schen Restformel	mittelst der Lagrange'sche Restformel	word
+section VIII	p. 289	+(\Phi_{\alpha\gamma}+\Phi_{\alpha c})Z_v	+(\Phi_{a\gamma}+\Phi_{\alpha c})Z_v	+(\Phi_{\alpha\gamma}+\Phi_{\alpha c})Z_v	letter
+section VIII	p. 286	eine \emph{Normalvariation}.	eine Normalvariation.	eine \emph{Normalvariation}.	emph
+section VIII	p. 285	\delta^2J=\delta\iint\delta\Phi\,du\,dv	\delta^2J=\delta\iint_{\mathfrak{S}}\delta\Phi\,du\,dv	\delta^2J=\delta\iint\delta\Phi\,du\,dv	sign
+section VIII	p. 284	\rho\left(\Phi_{ll}^0h_0^2+2\Phi_{l\lambda}h_0k_0	\rho\left(\Phi_{ll}^0h_0^2+2\Phi_{l\lambda}^0h_0k_0	\rho\left(\Phi_{ll}^0h_0^2+2\Phi_{l\lambda}h_0k_0	sign
+section VIII	p. 284	die Grössen \(a\) und \(\alpha\) nur	die Grössen \(a\) und \(\alpha'\) nur	die Grössen \(a\) und \(\alpha\) nur	sign
+section VIII	p. 282	in welchen die Grössen \(e_{\mathfrak{a}\mathfrak{b}}\) durch	in welchen die Grössen \(e_{ab}\) durch	in welchen die Grössen \(e_{\mathfrak{a}\mathfrak{b}}\) durch	letter
+section VIII	p. 282	wenn man den Grössen \(e_{\mathfrak{a}\mathfrak{b}}\) folgende	wenn man den Grössen \(e_{ab}\) folgende	wenn man den Grössen \(e_{\mathfrak{a}\mathfrak{b}}\) folgende	letter
+section VIII	p. 282	0&=a\Phi_{\alpha a}+b\Phi_{\beta a}+c\Phi_{\gamma a}+\Phi_\alpha	0&=a\Phi_{\alpha a}+b\Phi_{\beta a}+c\Phi_{\gamma a}+\Phi_a	0&=a\Phi_{\alpha a}+b\Phi_{\beta a}+c\Phi_{\gamma a}+\Phi_\alpha	letter
+section VIII	p. 281	e_{\mathfrak{a}1}:e_{\mathfrak{a}2}:e_{\mathfrak{a}3}	e_{a1}:e_{a2}:e_{a3}	e_{\mathfrak{a}1}:e_{\mathfrak{a}2}:e_{\mathfrak{a}3}	letter
+section VIII	p. 281	e_{\mathfrak{a}1}\alpha+e_{\mathfrak{a}2}\beta+e_{\mathfrak{a}3}\gamma&=0,\quad(\mathfrak{a}=1,2,3)	e_{a1}\alpha+e_{a2}\beta+e_{a3}\gamma&=0,\quad(a=1,2,3)	e_{\mathfrak{a}1}\alpha+e_{\mathfrak{a}2}\beta+e_{\mathfrak{a}3}\gamma&=0,\quad(\mathfrak{a}=1,2,3)	letter
+section VIII	p. 281	e_{\mathfrak{a}1}a+e_{\mathfrak{a}2}b+e_{\mathfrak{a}3}c	e_{a1}a+e_{a2}b+e_{a3}c	e_{\mathfrak{a}1}a+e_{\mathfrak{a}2}b+e_{\mathfrak{a}3}c	letter
+section VIII	p. 281	e_{\mathfrak{a}\mathfrak{b}}=e_{\mathfrak{b}\mathfrak{a}}\quad(\mathfrak{a},\mathfrak{b}=1,2,3)	e_{ab}=e_{ba}\quad(a,b=1,2,3)	e_{\mathfrak{a}\mathfrak{b}}=e_{\mathfrak{b}\mathfrak{a}}\quad(\mathfrak{a},\mathfrak{b}=1,2,3)	letter
+section VIII	p. 277	\delta z=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\zeta_{\mathfrak{a}}	\delta z=\sum_a\varepsilon_a\zeta_a	\delta z=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\zeta_{\mathfrak{a}}	letter
+section VIII	p. 277	\delta y=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\eta_{\mathfrak{a}}	\delta y=\sum_a\varepsilon_a\eta_a	\delta y=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\eta_{\mathfrak{a}}	letter
+section VIII	p. 277	\delta x=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\xi_{\mathfrak{a}}	\delta x=\sum_a\varepsilon_a\xi_a	\delta x=\sum_{\mathfrak{a}}\varepsilon_{\mathfrak{a}}\xi_{\mathfrak{a}}	letter
+section VIII	p. 275	-\iint_{\mathfrak{S}}\frac{du^0\,dv^0}{3}	-\iint_{\mathfrak{S}^0}\frac{du^0\,dv^0}{3}	-\iint_{\mathfrak{S}}\frac{du^0\,dv^0}{3}	sign
+section VIII	p. 275	-c\iint_{\mathfrak{S}^0}\frac{z^2}{2}	-c\iint_{\mathfrak{S}}\frac{z^2}{2}	-c\iint_{\mathfrak{S}^0}\frac{z^2}{2}	sign
+section VIII	p. 272	heisse eine \emph{Extremale} für	heisse eine Extremale für	heisse eine \emph{Extremale} für	emph
+section VIII	p. 271	eine \emph{Extremale} des Integrals	eine Extremale des Integrals	eine \emph{Extremale} des Integrals	emph
+section VIII	p. 269	den von 0 ausgehenden	den von \(O\) ausgehenden	den von 0 ausgehenden	letter
+section VIII	p. 269	ihres Inneren sei 0, der entsprechende	ihres Inneren sei \(O\), der entsprechende	ihres Inneren sei 0, der entsprechende	letter
+section VIII	p. 265	die vorausgesetzte Identiät (1)	die vorausgesetzte Identität (1)	die vorausgesetzte Identiät (1)	word
+literature	p. 310	{\partial x}\left(\frac{\partial f(x,y)}{\partial y)}\right).\]	{\partial x}\left(\frac{\partial f(x,y)}{\partial y}\right).\]	{\partial x}\left(\frac{\partial f(x,y)}{\partial y)}\right).\]	sign
+literature	p. 307	intégrales indefinies	intégrales indéfinies	intégrales indefinies	word
+section VII	pp. 227-262				the 36 pages transcribed anew from the scan (reader E), because the small Fraktur indices had been lost and nu had become v; 2 pages checked again against the scan
+section I-section VIII	24 places				run-in headings in one form
+section VII	pp. 228, 247				three further misprints of the print marked (reader C, second comparison of pp. 227-262: 10 of 10 known errors found, no other difference)
+section VI	p. 225				a further misprint of the print marked (lower limit missing), found by the comparison of the formulas with the machine reading

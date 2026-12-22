@@ -1,0 +1,79 @@
+mark	printed page	the print has	read	note	corrected by the author (K)
+K-1	XIII	Ertremale	Extremale		
+K-2	2	\(f(b)\,db-f(a)\,da\)	\(\varphi(b)\,db-\varphi(a)\,da\)	the integrand of \(J\) is \(\varphi(x)\)	
+K-3	5	§ 2	§ 1		K
+K-4	7	\(x'\,y'\)	\(x',y'\)	the comma is missing	
+K-5	13	\(y-y'_0\)	\(y'-y'_0\)		K
+K-6	13	\(\delta p\)	\(\Delta p\)		K
+K-7	18	\(dx\)	\(dt\)		K
+K-8	18	\(dx\)	\(dt\)		K
+K-9	29	\(x=0\)	\(x=1\)	\(x=\cos\theta\), and \(\theta=0\) at this point	
+K-10	34	(17)		the number (17) stands at two formulas	
+K-11	34	\(\frac{\partial}{\partial p}\bigl(\frac{yp^3}{1+p^2}\bigr)\)	\(\frac{yp^3}{1+p^2}-p\frac{\partial}{\partial p}\bigl(\frac{yp^3}{1+p^2}\bigr)\)		
+K-12	43	\(x'\,y'\)	\(x',y'\)	the comma is missing	
+K-13	43	\(\xi_t\eta\)	\(\xi_t\eta_a\)	the index has fallen out in the print	
+K-14	57		\(\,d\tau\)	missing after \(F(\ldots)\)	
+K-15	58	Intergrand	Integrand		
+K-16	65	\(a=0\)	\(a=\frac{x}{\pi}\)		K
+K-17	65	alle positiven Werthe	alle positiven Werthe, die grösser als \(\frac{x}{\pi}\) sind		K
+K-18	69	§ 17	§ 16	the special form of the integrand is introduced in § 16	
+K-19	71	\(x\) und \(c\)	\(x\), \(y\) und \(c\)		
+K-20	77	Punkte 2	Punkte 3	compare pp. 74--76	
+K-21	86	Linie \(y\)	Linie \(y=0\)		
+K-22	91	\(\frac{\partial\bar{\ }}{\partial\delta a}\)	\(\frac{\partial\bar y}{\partial\delta a}\)	the letter has fallen out in the print	
+K-23	95	\(\eta\,F\)	\(\eta,F\)	the comma is missing	
+K-24	102	\(\delta_1\)	\(\delta_1,\)	the comma is missing	K
+K-25	105	\(\omega^2\)	\(w^2\)	in two formulas	K
+K-26	109	\((\alpha,b,\alpha\,\beta)\)	\((a,b,\alpha,\beta)\)		
+K-27	113	\((t,a\,c)\)	\((t,a,c)\)	the comma is missing	
+K-28	123	\(\mathfrak{C}\)	\(\mathfrak{B}\)	the arc is called \(\mathfrak{B}\) on pp. 121 and 124	
+K-29	137	\(K_{03}\)	\(K_{04}\)		
+K-30	156	\(x=y_1\)	\(y=y_1\)		
+K-31	163	\(x=\varphi\)	\(y=\varphi\)		
+K-32	168	\(G'_y\)	\(G'_{y'}\)		
+K-33	168	verchwindet	verschwindet		
+K-34	169	\(\frac{\partial\lambda}{\partial a}\)	\(\frac{\partial\lambda}{\partial b}\)		K
+K-35	172	02	12		
+K-36	174	\(cr\)	\(cr^2\)	here and in the integral that follows	
+K-37	179	\(F_{x'}=\frac{d}{dt}\cdots\)	\(F'_{x'}=\frac{d}{dt}\cdots\)		
+K-38	179	\(y\)-Axe	\(x\)-Axe	\(\mathscr{E}\) vanishes for \(y=0\)	
+K-39	181	\(\frac{da}{db}\)	\(\frac{da}{d\lambda}\)		
+K-40	185	\(db_\pm\)	\(\delta b_\pm\)		
+K-41	189	\(t_+\)	\(t_\pm\)		
+K-42	189	\(dt_+\)	\(\delta t_+\)		
+K-43	189	\(da_-\)	\(\delta a_-\)		
+K-44	191	\(\delta\tau_-\)	\(d\tau_-\)		
+K-45	196	\(Q_{\mathfrak{a}}(x'\tau)\)	\(Q_{\mathfrak{a}}(y'\tau)\)		
+K-46	205	\(x'y''-x''y'\)	\((x'y''-x''y')^2\)	in both quotients, compare p. 204	
+K-47	208	\(\int_0\)	\(\int_0^t\)		
+K-48	219	\(\frac{dy}{dt}\)	\(\frac{d\overline{y}}{dt}\)	the bar is missing	
+K-78	225	\(y=y_0+\int^{\omega+\alpha}\)	\(y=y_0+\int_{\alpha}^{\omega+\alpha}\)	the lower limit is missing, compare the formula for \(x\) on p. 224	
+K-75	228	\(\int f\bigl(x,y,\frac{dy}{dx},\sigma\bigr)\)	\(\int f\bigl(x,y,\frac{dy}{dx},\sigma\bigr)\,dx\)		
+K-76	228	\(\sigma=\int_{x_0}^{x_1}\)	\(\sigma=\int_{x_0}^{x}\)	\(\sigma\) is a function of \(x\), as the next formula shows	
+K-49	231	\(\overline{z}_{\mathfrak{a}}-z_{\mathfrak{a}}\)	\(\overline{z}_{\mathfrak{e}}-z_{\mathfrak{e}}\)		
+K-50	233	\(\varepsilon_{\mathfrak{m}}\)	\(\varepsilon_m\)	the last value of the index	
+K-51	234	\(\varepsilon_{\mathfrak{m}}\)	\(\varepsilon_m\)	the last value of the index	
+K-77	247	\(-\frac{\lambda'_1}{\lambda}Y_1-\frac{\lambda'_2}{\lambda}Y_2-\cdots\)	\(+\frac{\lambda'_1}{\lambda}Y_1+\frac{\lambda'_2}{\lambda}Y_2+\cdots\)	the terms are added to \(\eta=-\lambda\{Y+\ldots\}\); compare p. 248	
+K-52	258	(58)	(64)		K
+K-53	258	kommen	komme		K
+K-54	258	\(F\)	\(f\)		K
+K-55	258	(59)	(65)		K
+K-56	265	Identiät	Identität		
+K-57	266	\(x\) und \(y\)	\(x\), \(y\) und \(z\)		
+K-58	274	\(\frac{2FD'-ED''-GD}{EG-F^2}\)	\(\frac{ED''-2FD'+GD}{EG-F^2}\)	the sign, compare p. 276	
+K-59	275	\(\cos(nz)\)	\(\cos(n^0z)\)		
+K-60	275	\(\mathfrak{S}^0\)	\(\mathfrak{S}\)	the integral over the free surface	
+K-61	275	\(\mathfrak{S}\)	\(\mathfrak{S}^0\)	the integral over the wall	
+K-62	280	die Wand und die freie Oberfläche	die freie Oberfläche und die Wand	\(\nu\) touches the free surface, \(\nu^0\) the wall	
+K-63	282	\(\Phi_{c\beta}\)	\(\Phi_{\beta c}\)		
+K-64	284	\(\Phi_{l\lambda}\)	\(\Phi_{l\lambda}^0\)		
+K-65	286	(25)	(26)		
+K-66	289	\(\Phi_{\alpha\gamma}\)	\(\Phi_{a\gamma}\)		
+K-67	292	Lagrange'sche	Lagrange'schen		
+K-68	295	definit	definirt		
+K-69	296	\(w_vk\)	\(w_vh\)		
+K-70	303	der Winkel	den Winkel		
+K-71	305	\(q_0\)	\(q^0\)		
+K-72	307	indefinies	indéfinies		
+K-73	310	Cap. 8, 1	Cap. 8, I		
+K-74	310	\(\partial y)\)	\(\partial y\)		
