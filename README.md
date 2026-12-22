@@ -2,7 +2,7 @@
 
 Adolf Kneser's textbook of the calculus of variations (Braunschweig: Friedrich Vieweg und Sohn, 1900): the German text, an English translation and a Simplified Chinese translation, made by AI.
 
-**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (634 pages) · [LaTeX source](reader_german_english_chinese/source/)
+**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (634 pages) · [LaTeX source](reader_german_english_chinese/source/) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253)
 
 The reader holds the whole book three times: title page, preface, table of contents, list of worked problems, all 69 sections in eight parts, the bibliography, and the author's lists of errata. The contents, the page numbers of the print in the margin and the letters at the head of each page link the three texts to each other. The 24 figures are redrawn in TikZ. An appendix gives a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the 78 misprints of the print.
 
