@@ -246,7 +246,7 @@
 等式 (2) 是函数关于 \(x',y'\) 为一次\Example{31}齐次的特征条件；若 \(x'\) 不为零，可以置
 \[\alpha=\pm\frac{1}{x'}=\left|\frac{1}{x'}\right|,\]
 从而得到
-\[F(x,y,x',y')=x'F\left(x,y,\pm1,\pm\frac{y'}{x'}\right)=x'f(x,y,p).\]
+\[F(x,y,x',y')=x'F\left(x,y,\pm1,\pm\frac{y'}{x'}\right)\text{\Sic{K-79}}=x'f(x,y,p).\]
 
 由于 \(dt\) 为正，积分 \(J\) 的元素可以写成
 \[F(x,y,x',y')\,dt=F(x,y,dx,dy)=dx\,f(x,y,p),\]
@@ -612,7 +612,7 @@
 \[-2\left(b-\frac{x}{a^2}\right)\frac{dx}{a^2}=-\frac{2y\,dy}{a^2},\]
 并且 \(y\) 在点 \(x=y=0\) 随 \(x\) 增大，所以 \(b=+1\)。再由 (14) 有
 \[\frac{y^2dy^2}{1-\left(\frac{y}{a}\right)^2}=y^2(du^2+dy^2),\quad \frac{y\,dy}{\sqrt{1-\left(\frac{y}{a}\right)^2}}=a\,du,\]
-\[\sqrt{1-\left(\frac{y}{a}\right)^2}=\frac{u}{a}+b.\]
+\[\sqrt{1-\left(\frac{y}{a}\right)^2}=\frac{u}{a}+b\text{\Sic{K-80}}.\]
 这个方程表示一个圆，其圆心位于旋转轴上。因此，如果所求物体确实存在，并且它的子午线具有弧 \(\mathfrak{B}\) 的性质，那么它只能是球。
 
 \textbf{问题五。} 用给定量的均匀物质\ZD{}它依牛顿定律产生\Example{3}引力\ZD{}构成一个旋转体，使它对其表面与轴相交的一点产生尽可能大的引力。
@@ -864,7 +864,7 @@
 而依第4节，
 \[\Delta J=\delta J+\int_0^1[\delta x,\delta y,\delta z,\delta x',\delta y',\delta z']_2dt\]
 \[{}=\left.\frac{dx}{ds}\delta x+\frac{dy}{ds}\delta y+\frac{dz}{ds}\delta z\right|_0^1\]
-\NFolio{K}{42}\[{}+\int_0^1\left\{\delta x\left(\frac{dx}{ds}\right)'+\delta y\left(\frac{dy}{ds}\right)'+\delta z\left(\frac{dz}{ds}\right)'+[\delta x,\ldots,\delta z']_2\right\}dt.\]
+\NFolio{K}{42}\[{}+\int_0^1\left\{\delta x\left(\frac{dx}{ds}\right)'+\delta y\left(\frac{dy}{ds}\right)'+\delta z\left(\frac{dz}{ds}\right)'+[\delta x,\ldots,\delta z']_2\right\}dt\text{\Sic{K-81}}.\]
 另一方面，方程 (26) 给出
 \[0=\int_0^1\left\{\frac{\partial g}{\partial x}\delta x+\frac{\partial g}{\partial y}\delta y+\frac{\partial g}{\partial z}\delta z+[\delta x,\delta y,\delta z]_2\right\}l\,dt,\]
 所以一般地
@@ -928,7 +928,7 @@
 \[\frac{\partial u}{\partial t}=F(\xi,\eta,\xi_t,\eta_t)=\xi_tF_{x'}+\eta_tF_{y'},\]
 \[\frac{\partial u}{\partial a} =-\left.F\right|^0\frac{dt_0}{da} +\int_{t_0}^{t}\frac{\partial F(\xi,\eta,\xi_t,\eta_t)}{\partial a}\,dt \tag{30}\]
 \NFolio{K}{46}\[=-\left.F\right|^0\frac{dt_0}{da} +\int_{t_0}^{t}\left(F_x\xi_a+F_y\eta_a+F_{x'}\xi_{at}+F_{y'}\eta_{at}\right)dt\]
-\[=-\left.F\right|^0\frac{dt_0}{da} +\left.F_{x'}\xi_a+F_{y'}\eta_a\right|_0^1 +\int_{t_0}^{t}\left[(F_x-F_{x'}')\xi_a+(F_y-F_{y'}')\eta_a\right]dt. \tag{30}\]
+\[=-\left.F\right|^0\frac{dt_0}{da} +\left.F_{x'}\xi_a+F_{y'}\eta_a\right|_0^1 +\int_{t_0}^{t}\left[(F_x-F_{x'}')\xi_a+(F_y-F_{y'}')\eta_a\right]dt\text{\Sic{K-82}}. \tag{30}\]
 这里的积分消失，因为令 \(x=\xi\)、\(y=\eta\) 得到一条极值曲线；所以最终得到
 \[\frac{\partial u}{\partial a} =-\left.F\right|^0\frac{dt_0}{da} +\left.F_{x'}\xi_a+F_{y'}\eta_a\right|_0^1, \tag{31}\]
 或者，由于 \(F=x'F_{x'}+y'F_{y'}\)，
@@ -1157,7 +1157,7 @@
 \[g(u,v,s)=\sqrt{1+(u+\alpha)^2s^2},\]
 最后一个平方根也取正，因为表达式 \(g\) 只对 \(du>0\) 的情形形成。在差
 \[J_{12}-\overline{J}_{12} = \int_{\tau_1}^{\tau_2} \left[ G\left(u,v,\frac{du}{d\tau},\frac{dv}{d\tau}\right) -\frac{du}{d\tau} \right]d\tau\]
-中，只要 \(\frac{du}{d\tau}\) 为负或消失，被积函数自然为正；这正表征曲线 \(\mathfrak{L}\) 上半径 \(t\) 减小的那些部分。若 \(\frac{du}{d\tau}\) 为正，被积函数可写成 \NFolio{K}{62}\[\sqrt{1+(u+\alpha)^2s^2}-1,\]
+中，只要 \(\frac{du}{d\tau}\) 为负或消失，被积函数自然为正；这正表征曲线 \(\mathfrak{L}\) 上半径 \(t\) 减小的那些部分。若 \(\frac{du}{d\tau}\) 为正，被积函数可写成 \NFolio{K}{62}\[\sqrt{1+(u+\alpha)^2s^2}-1\text{\Sic{K-83}},\]
 所以也不为负，并且只有在 \(s=0\) 时才消失。若 \(s\) 在任何位置不为零，或被积函数为正，则依第17节，在曲线 \(\mathfrak{L}\) 的某一有限区间上也如此；因此差 \(\overline{J}_{12}-J_{12}\) 只有在 \(du\) 处处为正且 \(s=0\) 时才可能消失。除去这种情形，显然有
 \[J_{12}>\overline{J}_{12},\]
 这就证明了强极小值，而且还得到更多。
@@ -1175,7 +1175,7 @@
 \[0<t_2<r\]
 成立时，长度为 \(t_2\) 的直线段 12 可以被一个 \(\Delta\) 不消失的场包围；也就是说，只要线段 12 不包含点 1 的曲率中心即可（图 6）。该场的极值曲线 \NFolio{K}{63}是法线 \(v=\text{const.}\)，它们横截曲线 \(\mathfrak{C}_1\)。因此一般理论表明，直线段 12 给出曲线 \(\mathfrak{C}_1\) 与点 2 之间距离的一个强极小值，并且短于场内任何具有上述连续性性质、从曲线 \(\mathfrak{C}_1\) 通向点 2 的线 \(\mathfrak{L}\)。量 \(u\) 是到曲线 \(\mathfrak{C}_1\) 的法向距离；容易得到公式
 \FigLine{\Fig{6}}
-\[\sqrt{dx^2+dy^2} = \sqrt{du^2+(u-r)^2dv^2} =G(u,v,du,dv),\]
+\[\sqrt{dx^2+dy^2} = \sqrt{du^2+(u-r)^2dv^2} =G(u,v,du,dv)\text{\Sic{K-84}},\]
 由此可以作出与先前变换弧元时相同的推论。
 
 \textbf{问题三（第9节）。} 设在 \(wy\) 平面内，\(\mathfrak{L}\) 是从点 0 在半平面 \(y>0\) 中引向 \(w\) 轴的任一条长度为 \(l\) 的线；沿该线，\(w,y\) 作为参数 \(\tau\) 的函数，具有第17节中 \(\varphi(\tau)\) 的性质。要证明其面积积分小于长度为 \(l\) 的半圆面积。若 \(\frac{dw}{d\tau}\) 在某些区间为负，则考察由方程
@@ -1218,7 +1218,7 @@
 时，微分 \(dJ_{02}\) 向变量 \(u,v\) 的变换变得不可能，因为此时被积函数 \(F\) 奇异。尽管如此，原始定义
 \[J=\int y\,\frac{dw}{d\tau}\,d\tau\]
 表明，在这些位置 \(J_{02}\) 仍然是第17节意义下的一个函数 \(\varphi(\tau)\)。显然，此时 \(dJ_{02}:d\tau\) 消失，而对于 \(du\) 有
-\[du=dx(F_{x'}\pm F_{y'})=a\,dx\left(1\pm\cos\frac{x}{a}\right),\]
+\[du=dx(F_{x'}\pm F_{y'})=a\,dx\left(1\pm\cos\frac{x}{a}\right)\text{\Sic{K-85}},\]
 所以 \(d(u-J_{02})\) 现在仍为正。因而，当点 2 沿曲线 \(\mathfrak{L}_0\) 从 0 走向 3 时，量 \(u-J_{02}\) 增长。
 
 由于点 0 的奇异性，\(u\) 的初始值需要更仔细的研究。若不等式
@@ -1552,7 +1552,7 @@
 所以它随 \(u\) 的增大而不断减小。又容易求得 \NFolio{K}{86}\[\Ctg(\mp\infty)=\mp1,\quad \Ctg(\pm0)=\pm\infty,\]
 因此，当
 \[|B|>|A|,\]
-时，方程 (65) 有唯一的有限根；否则没有根。再把 \(u_0\) 与 \(y_0\) 固定，也就是固定点 0 以及曲线 \(\mathfrak{C}_0\) 的方向，则可以选取该曲线的曲率，使 \(B:A\) 取得任意给定值。因此，总可以适当地选择 \(r\)，使与曲线 \(\mathfrak{C}_0\) 正交的极值曲线到给定点 2 为止时，不再能保证相对于一切连接 \(\mathfrak{C}_0\) 与点 2 的曲线给出极小值。
+时，方程 (65) 有唯一的有限根；否则没有根\Sic{K-86}。再把 \(u_0\) 与 \(y_0\) 固定，也就是固定点 0 以及曲线 \(\mathfrak{C}_0\) 的方向，则可以选取该曲线的曲率，使 \(B:A\) 取得任意给定值。因此，总可以适当地选择 \(r\)，使与曲线 \(\mathfrak{C}_0\) 正交的极值曲线到给定点 2 为止时，不再能保证相对于一切连接 \(\mathfrak{C}_0\) 与点 2 的曲线给出极小值。
 
 \textbf{问题四（第9节）。} 设 \(\mathfrak{L}\) 是 \(wy\) 平面内的一条任意曲线：它从点 \(w=y=0\) 出发，穿过半平面 \(y>0\)，再下降到直线 \(y\)\Sic{K-21}，并具有第17节中同名曲线所具的连续性。若参数 \(\tau\) 在坐标原点取值 \(\tau_0\)，并用 \(w\) 代替第9节中的符号 \(u\)，则取正平方根时
 \[x=\int_{\tau_0}^{\tau} y\sqrt{\left(\frac{dw}{d\tau}\right)^2+\left(\frac{dy}{d\tau}\right)^2}\,d\tau, \tag{66}\]
@@ -1906,7 +1906,7 @@
 从每个方程组都可将 \(x'',y''\) 算作 \(x,y,x',y'\) 的函数；它们表现为分式，分子是沿弧 02 关于 \(t\) 的正则函数，分母则是行列式
 \[\begin{vmatrix} F_{x'x'}&F_{x'y'}\\ x'&y' \end{vmatrix}, \quad \begin{vmatrix} F_{y'x'}&F_{y'y'}\\ x'&y' \end{vmatrix}\]
 考虑到第16节导出的恒等式，它们可以化为如下形式：
-\[F_1y'(x'^2+y'^2)=F_1y'=\frac{\bar f_{qq}}{y'^2}, \quad F_1x'(x'^2+y'^2)=F_1x'=\frac{f_{pp}}{x'^2}.\]
+\[F_1y'(x'^2+y'^2)=F_1y'=\frac{\bar f_{qq}}{y'^2}, \quad F_1x'(x'^2+y'^2)=F_1x'=\frac{f_{pp}}{x'^2}\text{\Sic{K-87}}.\]
 因此，我们再次引入第17节中的限制：对于弧 02 的每个线元，量 \(F_1\) 均不为零；这可能排除方程 (95)、(96) 的某些奇解。于是，无论以方程组 (95) 还是 (96) 为基础，都可得到 \(x''\) 和 \(y''\) 的表达式；这些表达式在弧 02 的一个线元所定义的每个数值组 \((x,y,x',y')\) 的邻域内都是正则的。把这些表达式记为
 \[\frac{dx'}{dt}=M(x,y,x',y'), \quad \frac{dy'}{dt}=N(x,y,x',y')\]
 并添上方程
@@ -1969,8 +1969,8 @@
 \[\Delta=\frac{\partial(\xi,\eta)}{\partial(t,a)}\]
 在位置 0 的邻域内也不为零。由此，所构造的那些横截曲线 \(\mathfrak C_0\) 的极值曲线，只要不把它们考察到某个界限以外，就恰好在第14节的意义下构成弧 02 的场，或者构成该弧从 0 开始的一段有限部分的场。
 
-当量 \(D\) 是针对曲线 02 构成时，它只含有 \(\Gamma\) 在数值组 \(a=x_0,b=y_0\) 处的一阶和二阶导数。由此容易推出：任意两条在点 0 处密切接触的曲线 \(\mathfrak C_0\)，在极值曲线 02 上有相同的焦点。如果曲线 \(\mathfrak C_0\) 收缩成点 0，那么 \(a\) 和 \(b\) 不再能够自由变化，因而可以从函数符号 \(X,Y\) 下略去。行列式
-\[D_0(t)= \begin{vmatrix} X_t&X_{\alpha}&X_{\beta}\\ Y_t&Y_{\alpha}&Y_{\beta}\\ 0&\alpha&\beta \end{vmatrix} =\frac{\partial(X,Y,\alpha^2+\beta^2)}{\partial(t,\alpha,\beta)}\]
+当量 \(D\) 是针对曲线\Sic{K-88} 02 构成时，它只含有 \(\Gamma\) 在数值组 \(a=x_0,b=y_0\) 处的一阶和二阶导数。由此容易推出：任意两条在点 0 处密切接触的曲线 \(\mathfrak C_0\)，在极值曲线 02 上有相同的焦点。如果曲线 \(\mathfrak C_0\) 收缩成点 0，那么 \(a\) 和 \(b\) 不再能够自由变化，因而可以从函数符号 \(X,Y\) 下略去。行列式
+\[D_0(t)= \begin{vmatrix} X_t&X_{\alpha}&X_{\beta}\\ Y_t&Y_{\alpha}&Y_{\beta}\\ 0&\alpha&\beta \end{vmatrix} =\frac{\partial(X,Y,\alpha^2+\beta^2)}{\partial(t,\alpha,\beta)}\text{\Sic{K-89}}\]
 根据方程 (98) 可以写成：
 \[D_0(t)= \begin{vmatrix} \alpha+[t]_1&t+[t]_2&[t]_2\\ \beta+[t]_1&[t]_2&t+[t]_2\\ 0&\alpha&\beta \end{vmatrix} =\begin{vmatrix} \alpha&t&0\\ \beta&0&t\\ 0&\alpha&\beta \end{vmatrix}+[t]_2=-t+[t]_2,\]
 所以它虽然在点 0 本身消失，却不在该点的邻域内消失。现在例如设 \(y'_0\) 不为零，因而 \(\beta\) 是 \(\alpha\) 的正则函数，并且在位置 \(x'_0\) 处正则；令 \NFolio{K}{112}\[X(t,\alpha,\sqrt{1-\alpha^2})=\xi(t,\alpha), \quad Y(t,\alpha,\sqrt{1-\alpha^2})=\eta(t,\alpha),\]
@@ -2746,7 +2746,7 @@
 \[y_0=\gamma(x_0)\]
 当下列方程满足时，这就实现了：
 \[\begin{aligned} M&=\Phi(x_0,a,b,\lambda)-\gamma(x_0)=0,\\ N&=f+\lambda g-p(f_p+\lambda g_p)+(f_p+\lambda g_p)\gamma'(x)\big|^{x=x_0}=0; \end{aligned} \tag{48}\]
-\NFolio{K}{162}这里在第二个方程中，对 \(y\) 和 \(p\) 应代入值 \(\Phi\) 和 \(\Phi_x\)。这些方程的左边在位置 \(x_0=x_{00}\)、\(a=a_0\)、\(b=b_0\)、\(\lambda=\lambda_0\) 正则；容易看出，在什么情形下可以由它们把量 \(x,a,b,\lambda\) 中的两个表示为其余的量的函数。事实上，若作出
+\NFolio{K}{162}这里在第二个方程中，对 \(y\) 和 \(p\) 应代入值 \(\Phi\) 和 \(\Phi_x\)。这些方程的左边在位置 \(x_0=x_{00}\)、\(a=a_0\)、\(b=b_0\)、\(\lambda=\lambda_0\) 正则；容易看出，在什么情形下可以由它们把量 \(x,a,b,\lambda\)\Sic{K-90} 中的两个表示为其余的量的函数。事实上，若作出
 \[\frac{\partial(M,N)}{\partial(x_0,b)}= \left|\begin{array}{cc} \Phi_x-\gamma'(x)&\Phi_b\\[6pt] \dfrac{\partial N}{\partial x}+\Phi_x\dfrac{\partial N}{\partial y}+\Phi_{xx}\dfrac{\partial N}{\partial p}& \dfrac{\partial N}{\partial y}\Phi_b+\dfrac{\partial N}{\partial p}\Phi_{bx} \end{array}\right|^{x=x_0}\]
 并注意到显然有
 \[\frac{\partial N}{\partial p}=[\gamma'(x)-\Phi_x](f_{pp}+\lambda g_{pp})\big|^{x=x_0},\]
@@ -2760,7 +2760,7 @@
 \[y=\varphi(x,a,\lambda), \tag{49}\]
 它在位置 \((x_{00},a_0,\lambda_0)\) 正则，并确定与曲线 \(\mathfrak{C}_0\) 横截的双参数无穷多条极值曲线。若曲线 \(\mathfrak{C}_0\) 缩为点 0，则得到同样的结果；这就是说，只要把方程
 \[\Phi(x_{00},a,b,\lambda)-y_{00}=0 \tag{50}\]
-对 \(b\) 解出，就直接得到通过该点的极值曲线的方程。
+对 \(b\)\Sic{K-91} 解出，就直接得到通过该点的极值曲线的方程。
 
 在每一种情形下，\(a,b,\lambda\) 之间都由方程
 \[\Omega(a,b,\lambda)=0 \tag{51}\]
@@ -2948,7 +2948,7 @@
 \[\left(\frac{dx}{ds}\right)_{-}-\left(\frac{dx}{ds}\right)_{+} = \left(\frac{dy}{ds}\right)_{-}-\left(\frac{dy}{ds}\right)_{+}=0.\]
 然而，当要求用一条最短的线连接点 0 和 2，这条线与给定曲线有一个未指定的公共点 1 时，可能会出现角点。设 \(D\) 表示沿此曲线前进时的增量，\(Ds\) 表示该曲线的弧元，则根据方程 (3)，量
 \[\left\{E\left(\frac{dx}{ds}\right)_{-}+F\left(\frac{dy}{ds}\right)_{-}\right\}Dx + \left\{F\left(\frac{dx}{ds}\right)_{-}+G\left(\frac{dy}{ds}\right)_{-}\right\}Dy\]
-在把下标 \(-\) 换成 \(+\) 时必须保持其值。若 \(ds_+\)、\(ds_-\) 是测地线 01、12 的线元，则该量为 \(Ds\cos(Ds,ds_-)\)；因此极值条件为
+在把下标 \(-\) 换成 \(+\) 时必须保持其值。若 \(ds_+\)、\(ds_-\)\Sic{K-92} 是测地线 01、12 的线元，则该量为 \(Ds\cos(Ds,ds_-)\)；因此极值条件为
 \[\cos(Ds,ds_-)=\cos(Ds,ds_+).\]
 由符号 \(+\)、\(-\) 所表示的测地线方向因此相对于给定曲线的方向对称，弧 01、12 位于该曲线的同一侧，并与该曲线形成相等的锐角。
 
@@ -3298,7 +3298,7 @@
 \[x_0,x'_0,\ldots x_0^{(n-1)},\ y_0,y'_0,\ldots y_0^{(n-1)},\ x_1,\ldots x_1^{(n-1)},\ y_1,\ldots y_1^{(n-1)}. \tag{11}\]
 的变分均消失。因此，公式 (9) 给出
 \[\Delta J_{01}=\varepsilon\int_2^3P(t_3-t)^{2n+1}(t-t_2)^{2n+1}dt\]
-\[+\eta\int_2^3Q(t_3-t)^{2n+1}(t-t_2)^{2n+1}dt+[\varepsilon]_2.\]
+\[+\eta\int_2^3Q(t_3-t)^{2n+1}(t-t_2)^{2n+1}dt+[\varepsilon]_2\text{\Sic{K-93}}.\]
 对于任意小的 \(\varepsilon\)、\(\eta\) 值，这个量一般既可为正也可为负；因此，若曲线 \(\mathfrak B\) 要在所有连接 0 和 1、具有相同连续性性质并且使量 (11) 取相同值的曲线中使积分 \(J\) 达到极值，那么 \(\varepsilon\) 与 \(\eta\) 在表达式 \(\Delta J_{01}\) 中的因子必须消失。由此通过第8节中所作的推论，得到方程
 \[P=0,\quad Q=0,\]
 由于恒等式 (6)，这两个方程实质上等价。满足这两个方程的曲线称为一条\ZhEmph{极值曲线}。特别地，若量 \(x'_0\)、\(x'_1\) 不为零，从而在端点邻域内可以令 \(x=t\)，那么，在量
@@ -3333,7 +3333,7 @@
 特别令
 \[x=t,\quad Fdt=f[x,y,y',\ldots y^{(n)}]dx, \tag{14}\]
 并且 \(x\) 不显含于表达式 \(f\) 中，那么首先得到积分 (13) 中的第一个。可是第48节的方程 (7) 在假定 (14) 下，由于
-\[\frac{\partial F}{\partial x''}=\frac{\partial F}{\partial x'''}=\cdots=0,\]
+\[\frac{\partial F}{\partial x''}=\frac{\partial F}{\partial x'''}=\cdots=0\text{\Sic{K-94}},\]
 化为特殊形式
 \[f=P_1+\sum_{\mathfrak{a}}^{1,n}Q_{\mathfrak{a}}y^{(\mathfrak{a})};\]
 这里
@@ -3516,7 +3516,7 @@
 极值曲线 \(\mathfrak C\) 的一个正则弧段，在其上 \(F_1\) 不消失；若再规定方程
 \[\begin{aligned} \varphi_1&=x'^2+y'^2-1=0,\\ \varphi_{\mathfrak{a}}&=x'x^{(\mathfrak{a})}+y'y^{(\mathfrak{a})}+\cdots=0,\quad (\mathfrak{a}=2,3,\ldots 2n-1) \end{aligned} \tag{33}\]
 则该弧段确定所得方程组的一个特殊解。这些方程由公式
-\[\frac{d\varphi_{\mathfrak{a}}}{dt}=\varphi_{\mathfrak{a}+1}\]
+\[\frac{d\varphi_{\mathfrak{a}}}{dt}=\varphi_{\mathfrak{a}+1}\text{\Sic{K-95}}\]
 联系起来。对于方程 (31)、(32) 的任一积分系，若例如在 \(t=0\) 处假定这些关系成立：
 \[\varphi_{\mathfrak{a}}\bigg|^0=0,\quad \mathfrak{a}=1,2,\ldots 2n-1. \tag{34}\]
 那么它们处处成立。事实上，由方程组 (31) 可推出方程 (28)，即
@@ -3535,7 +3535,7 @@
 中的一个成员。并且各量
 \[\xi\bigg|^0,\frac{\partial\xi}{\partial t}\bigg|^0,\ldots \frac{\partial^{n-1}\xi}{\partial t^{n-1}}\bigg|^0, \eta\bigg|^0,\frac{\partial\eta}{\partial t}\bigg|^0,\ldots \frac{\partial^{n-1}\eta}{\partial t^{n-1}}\bigg|^0\]
 由于 \(t\) 是从点 0 量起的弧长，故与 \(a,b,\ldots k\) 无关，从而方程
-\[\xi_a\bigg|^0=\xi'_a\bigg|^0=\cdots=\xi_a^{(n-1)}\bigg|^0= \eta_a\bigg|^0\cdots\eta_a^{(n-1)}\bigg|=0 \tag{36}\]
+\[\xi_a\bigg|^0=\xi'_a\bigg|^0=\cdots=\xi_a^{(n-1)}\bigg|^0= \eta_a\bigg|^0\cdots\eta_a^{(n-1)}\bigg|=0\text{\Sic{K-96}} \tag{36}\]
 成立；并且把 \(a\) 换成各量 \(b,c,\ldots k\) 中的任一个时，方程仍然成立。
 
 \Sect{53}
@@ -3650,11 +3650,11 @@
 \[x=a\{\sin(b-t)+t\cos b-\sin b\},\]
 \[y=a\{-\cos(b-t)+t\sin b+\cos b\},\]
 \[\frac{dx}{dy}= \frac{\cos b\,\dfrac{d\overline{x}}{dt}-\sin b\,\dfrac{d\overline{y}}{dt}} {\sin b\,\dfrac{d\overline{x}}{dt}+\cos b\,\dfrac{dy}{dt}\text{\Sic{K-48}}} =\tg\left(\frac{t}{2}-b\right),\]
-\NFolio{K}{220}\[\omega=-\frac{t}{2}.\]
+\NFolio{K}{220}\[\omega=-\frac{t}{2}\text{\Sic{K-97}}.\]
 这些表达式 \(x,y,\omega\) 给出 \(\Delta\) 的下列方程：
-\[-\Delta= \frac{\partial\left(x,y,\dfrac{t}{2}\right)}{\partial(t,a,b)}\]
+\[-\Delta= \frac{\partial\left(x,y,\dfrac{t}{2}\right)}{\partial(t,a,b)}\text{\Sic{K-98}}\]
 \[\left| \begin{array}{ccc} -a\cos(b-t)+a\cos b & -a\sin(b-t)+a\sin b & \frac12\\ \sin(b-t)+t\cos b-\sin b & -\cos(b-t)+t\sin b+\cos b & 0\\ a\cos(b-t)-at\sin b-a\cos b & a\sin(b-t)+at\cos b-a\sin b & -1 \end{array} \right|\]
-\[= \left| \begin{array}{cc} \sin(b-t)+t\cos b-\sin b & -\cos(b-t)+t\sin b+\cos b\\ -\cos(b-t)+\cos b-t\sin b & -\sin(b-t)+\sin b+t\cos b \end{array} \right|.\]
+\[= \left| \begin{array}{cc} \sin(b-t)+t\cos b-\sin b & -\cos(b-t)+t\sin b+\cos b\\ -\cos(b-t)+\cos b-t\sin b & -\sin(b-t)+\sin b+t\cos b \end{array} \right|\text{\Sic{K-99}}.\]
 只须对一条特殊的极值曲线考察这个行列式；例如令 \(b=0\)，得到
 \[-\Delta=t^2-2(1-\cos t)=4\left\{\left(\frac{t}{2}\right)^2-\sin^2\frac{t}{2}\right\},\]
 只要 \(t\) 不为零，这就是正量。但须注意，\(t=0\)、\(t=2\pi\) 的值对应于极值曲线的奇点；因此，要推出极值发生，第一，必须依照公式 (37) 后所附的说明验证该公式，这可借助公式 (43)、(44) 很容易做到；第二，必须限于不延伸到点 \(t=2\pi\) 的弧。于是，对两个相继尖点之间的一段摆线弧，上述计算根据一般理论表明：相对于所有与它有共同端点和端切线、并且其切线和曲率半径与该摆线弧相差充分小的曲线，它确实给出面积 \(J\) 的一个极小值。
@@ -3944,7 +3944,7 @@
 或者
 \[\left. \sum_{\mathfrak{a}}\overline{\varphi}_{\mathfrak{a}\mathfrak{c}}\sum_{\mathfrak{g}} c_{\mathfrak{f}\mathfrak{g}}\mu_{\mathfrak{a}\mathfrak{g}} \right|^{t_1} = \left.\sum_{\mathfrak{a}}\nu_{\mathfrak{a}\mathfrak{f}}\overline{\varphi}_{\mathfrak{a}\mathfrak{c}}\right|^{t_1}=0.\]
 由于 \(\mathfrak{f}\) 和 \(\mathfrak{g}\) 表示同一个数列，把 \(\mu\) 换成 \(\nu\) 时，方程 (24) 仍然成立。为求完整，我们还置
-\[\nu_{\mathfrak{a}\mathfrak{c}}=\mu_{\mathfrak{a}\mathfrak{c}},\quad \nu_{\mathfrak{a}\mathfrak{d}}=\mu_{\mathfrak{a}\mathfrak{d}}; \qquad \left( \begin{gathered} \mathfrak{c}=s+1,\ldots r\\ \mathfrak{d}=r+1,\ldots n \end{gathered} \right);\]
+\[\nu_{\mathfrak{a}\mathfrak{c}}=\mu_{\mathfrak{a}\mathfrak{c}},\quad \nu_{\mathfrak{a}\mathfrak{d}}=\mu_{\mathfrak{a}\mathfrak{d}}\text{\Sic{K-100}}; \qquad \left( \begin{gathered} \mathfrak{c}=s+1,\ldots r\\ \mathfrak{d}=r+1,\ldots n \end{gathered} \right);\]
 于是 \((r+1)^2\) 个量 \(\nu_{\mathfrak{a}\mathfrak{e}}\) 线性地由 \(\mu_{\mathfrak{a}\mathfrak{e}}\) 借助系数阵
 \[\begin{array}{cccccc} c_{00}&c_{01}&\cdots&c_{0s}&0&0\ \cdots\\ c_{10}&c_{11}&\cdots&c_{1s}&0&0\ \cdots\\ \vdots&\vdots&&\vdots&\vdots&\vdots\\ c_{s0}&c_{s1}&\cdots&c_{ss}&0&0\ \cdots\\ 0&0&\cdots&0&1&0\ \cdots\\ 0&0&\cdots&0&0&1\ \cdots\\ \multicolumn{6}{c}{\cdots\quad\cdots\quad\cdots\quad\cdots\quad\cdots} \end{array}\]
 \NFolio{K}{239}表出，该系数阵的行列式的值为
@@ -4019,7 +4019,7 @@
 而 \(y_0\) 不出现在其余方程中；这时，方程 (34) 中的第一个简单地成为
 \[\frac{d\lambda_0}{dt}=0.\]
 因此，置
-\[\frac{\lambda_1}{\lambda_0}=l_1,\qquad \frac{\lambda_2}{\lambda_0}=l_2,\qquad\ldots\ \frac{\lambda_r}{\lambda_0}=l_r,\]
+\[\frac{\lambda_1}{\lambda_0}=l_1,\qquad \frac{\lambda_2}{\lambda_0}=l_2,\qquad\ldots\ \frac{\lambda_r}{\lambda_0}=l_r\text{\Sic{K-101}},\]
 便可从公式
 \[\delta\int(\psi+l_1\varphi_1+l_2\varphi_2+\cdots+l_r\varphi_r)\,dt=0\]
 得到本问题的微分方程。若 \(\lambda_0=0\)，则在诸量 \(y_1,y_2,\ldots y_n\) 的区域内有一个流形；对于这个流形，在其余量的值已给定时，量
@@ -4643,7 +4643,7 @@
 \textbf{问题十五（第64节）。} 若变分 \(\mathfrak{C}\)，表达式 \(J\) 和 \(K\) 的末项也随之改变。
 
 \NFolio{K}{280}首先得到
-\[3(\bar U\,dv-\bar V\,du) =\delta x(z\,dy-y\,dz) +\delta x^0(z^0\,dy^0-y^0\,dz^0)+\cdots;\]
+\[3(\bar U\,dv-\bar V\,du) =\delta x(z\,dy-y\,dz)\text{\Sic{K-102}} +\delta x^0(z^0\,dy^0-y^0\,dz^0)+\cdots;\]
 现在，沿曲线 \(\mathfrak{C}\) 有
 \[x=x^0,\quad \delta x=\delta x^0,\quad y=y^0,\ldots; \tag{16}\]
 但是，在壁面与自由曲面上，差 \(\Delta K\) 中出现的简单积分的积分方向彼此相反，因为它每次都必须按正向绕着方向 \(n\) 行进。因此必须令
@@ -4719,7 +4719,7 @@
 \NFolio{K}{284}\[\frac{\partial x}{\partial r}=l,\quad \frac{\partial y}{\partial r}=m,\quad \frac{\partial z}{\partial r}=n,\quad \frac{\partial x}{\partial s}=\lambda,\quad \frac{\partial y}{\partial s}=\mu,\quad \frac{\partial z}{\partial s}=\nu,\]
 于是有
 \[l=au_r+\alpha v_r,\qquad \lambda=au_s+\alpha v_s,\]
-以及两个类似方程，不过后二者不含 \(a\) 和 \(\alpha\)；而根据为函数 \(\Phi\) 引入的假设 (1)，有恒等式
+以及两个\Sic{K-103}类似方程，不过后二者不含 \(a\) 和 \(\alpha\)；而根据为函数 \(\Phi\) 引入的假设 (1)，有恒等式
 \[\Phi(x,y,z,a,b,c,\alpha,\beta,\gamma) =\Phi(x,y,z,l,m,n,\lambda,\mu,\nu) \frac{\partial(r,s)}{\partial(u,v)}\]
 或简写为
 \[\Phi=\Phi^0\cdot\rho.\]
@@ -4909,7 +4909,7 @@
 \[\Phi_0w+\sigma_u+\tau_v=\gamma w,\]
 则这个方程成立；换言之，若 \(w\) 是方程
 \[(\Phi_0-\gamma)w -\frac{\partial}{\partial u}(\Phi_{11}w_u+\Phi_{12}w_v) -\frac{\partial}{\partial v}(\Phi_{21}w_u+\Phi_{22}w_v)=0 \tag{35}\]
-的一个积分，而 \(\sigma,\tau\) 由前面的方程定义，它也成立。因此，若能找到方程 (35) 的一个积分，使它在整个曲面 \(\mathfrak{S}\) 上不消失、并与其一阶导数一同连续，那么在按上述方式确定函数 \(\alpha,\beta\) 时，型 \(\theta(h,k,l)\) 成为正定的，上面定义的极值所需的布鲁纳奇条件也就满足。
+的一个积分，而 \(\sigma,\tau\) 由前面的方程定义，它也成立。因此，若能找到方程 (35) 的一个积分，使它在整个曲面 \(\mathfrak{S}\) 上不消失、并与其一阶导数一同连续，那么在按上述方式确定函数 \(\alpha,\beta\) 时，型 \(\theta(h,k,l)\) 成为正定的\Sic{K-104}，上面定义的极值所需的布鲁纳奇条件也就满足。
 
 \NFolio{K}{296}若 \(\Phi_0\) 在整个曲面 \(\mathfrak{S}\) 上具有型 \(\psi\) 的符号，就不必作更详细的讨论；因为这时型 \(\Phi_0h^2+\psi(k,l)\) 已经定号，所以可以简单地置 \(\alpha=\beta=0\)。若量 \(\Phi_0\) 也取另一符号的值，就须注意方程 (35) 与方程 \(\Omega=0\) 的关系：置 \(\gamma=0,w=\omega\)，前者就化成后者。若方程 \(\Omega=0\) 有一个在曲面 \(\mathfrak{S}\) 上处处不为零的积分 \(w\)，便容易求得
 \[w^2\theta(h,k,l)=\psi(wk-w_uh,wl-w_vk)\text{\Sic{K-69}};\]
@@ -4953,7 +4953,7 @@
 
 关于方程 (43) 的上述推论，在适当选择参数 \(u,v\)，使
 \[\Omega=\Phi_0\omega-\frac{\partial^2\omega}{\partial u^2} -\frac{\partial^2\omega}{\partial v^2},\qquad \psi(k,l)=k^2+l^2,\]
-并且 \(\Phi_0\) 在曲面 \(\mathfrak{S}\) 上正则且为负时，可以完全严格地作出；根据第67节，极小曲面的情形正是如此。这时可以假定量 \(\Phi_0-\gamma\) 在曲面 \(\mathfrak{S}\) 上也为负，并应用施瓦茨的下述定理。在对应于曲面 \(\mathfrak{S}\) 的区域 \(\mathfrak{U}\)（第65节）中，令量\NFolio{K}{299}\(p\) 正则且为正；令 \(\varphi\) 为一个在区域 \(\mathfrak{U}\) 中连同其一阶导数连续、在该区域的边界上消失、但在其内部并非处处消失的关于 \(u\) 和 \(v\) 的函数。若置
+并且 \(\Phi_0\) 在曲面 \(\mathfrak{S}\) 上正则且为负时，可以完全严格地作出；根据第67节，极小曲面的情形正是如此。这时可以假定量 \(\Phi_0-\gamma\) 在曲面 \(\mathfrak{S}\) 上也为负，并应用施瓦茨的下述定理。在对应于曲面 \(\mathfrak{S}\) 的区域 \(\mathfrak{U}\)（第65节\Sic{K-105}）中，令量\NFolio{K}{299}\(p\) 正则且为正；令 \(\varphi\) 为一个在区域 \(\mathfrak{U}\) 中连同其一阶导数连续、在该区域的边界上消失、但在其内部并非处处消失的关于 \(u\) 和 \(v\) 的函数。若置
 \[J_0=\iint_{\mathfrak{U}}p\varphi^2\,du\,dv,\qquad J_1=\iint_{\mathfrak{U}}du\,dv(\varphi_u^2+\varphi_v^2),\]
 则商 \(J_0:J_1\) 有一个确定的有限最大值 \(c\)。若 \(c\) 是真分数，则方程
 \[\frac{\partial^2\omega}{\partial u^2} +\frac{\partial^2\omega}{\partial v^2}+p\omega=0,\]
@@ -5035,7 +5035,7 @@
 于是
 \[J=\iint f\,dx\,dy.\]
 再由第62节的方程 (5) 得到
-\[\begin{aligned} \Phi^0_{x_r}&=f-pf_p,&\qquad \Phi^0_{x_s}&=-pf_q,\\ \Phi^0_{y_r}&=-qf_p,&\qquad \Phi^0_{y_s}&=f-qf_q; \end{aligned}\]
+\[\begin{aligned} \Phi^0_{x_r}&=f-pf_p,&\qquad \Phi^0_{x_s}&=-pf_q,\\ \Phi^0_{y_r}&=-qf_p,&\qquad \Phi^0_{y_s}&=f-qf_q\text{\Sic{K-106}}; \end{aligned}\]
 采用记号
 \[p^0=-\frac{X^0}{Z^0},\qquad q^0=-\frac{Y^0}{Z^0}\]
 时，对于曲面 \(\mathfrak{T}\) 有

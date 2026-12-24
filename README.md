@@ -2,11 +2,12 @@
 
 Adolf Kneser's textbook of the calculus of variations (Braunschweig: Friedrich Vieweg und Sohn, 1900): the German text, an English translation and a Simplified Chinese translation, made by AI.
 
-**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (634 pages) · [LaTeX source](reader_german_english_chinese/source/) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253)
+**Reader in German, English and Chinese, 24 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (633 pages) · [LaTeX source](reader_german_english_chinese/source/) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253) (version of 22 December 2026)
 
-The reader holds the whole book three times: title page, preface, table of contents, list of worked problems, all 69 sections in eight parts, the bibliography, and the author's lists of errata. The contents, the page numbers of the print in the margin and the letters at the head of each page link the three texts to each other. The 24 figures are redrawn in TikZ. An appendix gives a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the 78 misprints of the print.
+The reader holds the whole book three times: title page, preface, table of contents, list of worked problems, all 69 sections in eight parts, the bibliography, and the author's lists of errata. The contents, the page numbers of the print in the margin and the letters at the head of each page link the three texts to each other. The 24 figures are redrawn in TikZ. An appendix gives a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the 106 misprints of the print.
 
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to the list. The author's own corrections are listed there and not carried into the text.
+- The running text of the English is new since 24 December 2026. The first translation was accurate, but often stiff; it is kept beside the new one, with [passages in three columns](translation/english_2026-12-24/Kneser_Before_and_After.pdf) and the [full instructions to the translator](translation/english_2026-12-24/INSTRUCTIONS.txt) ([how the new English was made](translation/english_2026-12-24/README.md)).
 - The German has been read whole against the print, and the English and the Chinese whole against the German ([record of the proofreading](proofreading/README.md)).
 
 ## How it was made
@@ -15,13 +16,15 @@ OpenAI GPT-5.6 Sol, working in Codex at reasoning effort ultra, transcribed the 
 
 Claude Opus 5.5 (Anthropic) at effort max compared §30 and seven printed pages with the scan on 27 October 2026, and single formulas again in December. On 17 December 2026 Floris Alderliefste compared printed pages 146–147, 238–239 and 272–273 with the German and the English, chiefly the formulas, the matrix tables and the Fraktur letters, and saw no errors. Claude Fable 5.2 (Anthropic) at effort max made a form of the texts for pdfLaTeX in December 2026.
 
-On 22 December 2026 three runs of Claude Opus 5.6 (Anthropic) at effort high compared the whole German with the print, and one of them transcribed printed pages 227–262 anew. Two further runs at effort high read the whole English and the whole Chinese against the German. Claude Opus 5.6 at effort max judged their findings, corrected the three texts, translated §§ 35–42 into Chinese anew, redrew the figures, compiled the glossaries, the notation guides and the list of misprints, and made the reader.
+On 22 December 2026 three runs of Claude Opus 5.6 (Anthropic) at effort high compared the whole German with the print, and one of them transcribed printed pages 227–262 anew. Two further runs at effort high read the whole first English and the whole Chinese against the German. Claude Opus 5.6 at effort max judged their findings, corrected the three texts, translated §§ 35–42 into Chinese anew, redrew the figures, compiled the glossaries, the notation guides and the list of misprints, and made the reader.
+
+On 24 December 2026 GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text into English anew. Six runs of Claude Opus 5.6 at effort high compared it with the German, and Claude Opus 5.6 at effort max entered their corrections and 28 further misprints of the print.
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/issues).
 
 ## Earlier files
 
-The three files below are the versions of October to December 2026, one for each language. **The texts of the reader supersede them**; they do not have the corrections of 22 December 2026.
+The three files below are the versions of October to December 2026, one for each language. **The texts of the reader supersede them**; they do not have the corrections of 22 December 2026 and the new English of 24 December 2026.
 
 | | PDF | LaTeX |
 | --- | --- | --- |

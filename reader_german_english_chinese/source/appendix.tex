@@ -97,12 +97,12 @@
 \noindent The Fraktur capitals are \(\mathfrak A\)~(A), \(\mathfrak B\)~(B), \(\mathfrak C\)~(C), \(\mathfrak E\)~(E), \(\mathfrak F\)~(F), \(\mathfrak G\)~(G), \(\mathfrak H\)~(H), \(\mathfrak J\)~(J), \(\mathfrak K\)~(K), \(\mathfrak L\)~(L), \(\mathfrak M\)~(M), \(\mathfrak P\)~(P), \(\mathfrak R\)~(R), \(\mathfrak S\)~(S), \(\mathfrak T\)~(T), \(\mathfrak U\)~(U). The small letters are \(\mathfrak a\)~(a), \(\mathfrak b\)~(b), \(\mathfrak c\)~(c), \(\mathfrak d\)~(d), \(\mathfrak e\)~(e), \(\mathfrak f\)~(f), \(\mathfrak g\)~(g), \(\mathfrak h\)~(h), \(\mathfrak i\)~(i), \(\mathfrak m\)~(m), \(\mathfrak n\)~(n), \(\mathfrak p\)~(p), \(\mathfrak q\)~(q), \(\mathfrak r\)~(r), \(\mathfrak x\)~(x), \(\mathfrak y\)~(y).\par
 \Subhead{Points, series and variations}
 \KSym{2}{\(0,\ 1,\ 2,\ldots\quad x_0,\ t_1,\ J_{01}\)}{Digits name points and systems of values. A letter with a digit as its index is the value at that point. An integral with two digits is taken from the first point to the second.}
-\KSym{2}{\(\left.x\right|^{0},\quad \left.x\right|_{0}^{1}\)}{The sign of substitution. The first form is \(x_0\), the second is \(x_1-x_0\). The sign applies to all terms before it, back to the nearest sign of substitution or equality.}
-\KSym{2}{\([u,v,\ldots]_k\)}{A power series in the bracketed quantities that has only terms of dimension \(k\) or higher. It converges as long as the quantities do not exceed a certain positive amount in absolute value.}
+\KSym{2}{\(\left.x\right|^{0},\quad \left.x\right|_{0}^{1}\)}{The substitution sign. The first form is \(x_0\), the second is \(x_1-x_0\). The sign applies to all terms before it, back to the nearest substitution or equality sign.}
+\KSym{2}{\([u,v,\ldots]_k\)}{A power series in the bracketed quantities that has only terms of degree \(k\) or higher (in German \emph{Dimension}). It converges as long as the quantities do not exceed a certain positive amount in absolute value.}
 \KSym{3}{\(\mathfrak B,\ \mathfrak B^0\)}{The arc that is examined, and the arc into which it is varied. The values of the parameter \(t\) assign the points of the two arcs to one another.}
 \KSym{4}{\(\Delta u,\ \delta u\)}{\(\Delta u\) is the whole increment of the quantity \(u\) when \(\mathfrak B\) is replaced by \(\mathfrak B^0\). It passes into the \emph{variation} \(\delta u\) when \(\delta x\), \(\delta y\) and their first derivatives are regarded as small and the corresponding terms are neglected.}
 \KSym{4}{\(\displaystyle x',\ y',\quad p=\frac{y'}{x'},\quad q=\frac{x'}{y'}\)}{Accents denote derivatives with respect to the parameter \(t\).}
-\KSym{7}{\(F(x,y,x',y')=x'f(x,y,p)\)}{\(F\) is the integrand for an arbitrary parameter and is homogeneous of the first dimension in \(x'\) and \(y'\). \(f\) is the integrand for \(x\) as the independent variable.}
+\KSym{7}{\(F(x,y,x',y')=x'f(x,y,p)\)}{\(F\) is the integrand for an arbitrary parameter and is homogeneous of degree one in \(x'\) and \(y'\). \(f\) is the integrand for \(x\) as the independent variable.}
 \KSym{16}{\(\delta_0y=\delta y-p\,\delta x\)}{The distance of the original and the varied curve in the direction of the \(y\)-axis. The sign \(\delta_0\) can be interchanged with the differentiation with respect to \(x\).}
 \Subhead{Extremals and fields}
 \KSym{43}{\(\mathfrak C,\ \mathfrak C_0\)}{\(\mathfrak C\) is the extremal under examination. \(\mathfrak C_0\) is a curve that the extremals of the field cut transversally. It can shrink to the point 0.}
@@ -111,7 +111,7 @@
 \KSym{51}{\(\mathfrak L\)}{A curve with which the arc of the extremal is compared.}
 \KSym{51}{\(D\)}{A second sign of differentiation. \(Dx\), \(Dy\), \(Du\) are the increments along another curve than the one to which \(d\) or the derivatives refer.}
 \KSym{52}{\(F_1\)}{The quantity defined by \(F_{x'x'}=F_1y'^2,\ F_{x'y'}=-F_1x'y',\ F_{y'y'}=F_1x'^2\). Its sign decides Legendre's condition.}
-\KSym{55}{\(\varphi(\tau)\)}{A continuous function that has a \emph{forward derivative}, now called the right-hand derivative, at every place. Wherever a curve is differentiated with respect to \(\tau\), this derivative is meant.}
+\KSym{55}{\(\varphi(\tau)\)}{A continuous function that has a right-hand derivative (in German \emph{vordere Ableitung}) at every place. Wherever a curve is differentiated with respect to \(\tau\), this derivative is meant.}
 \KSym{75}{\(\displaystyle \mathscr E\Bigl(x,y,x',y',\frac{dx}{d\tau},\frac{dy}{d\tau}\Bigr)\)}{Weierstrass's function, in this book
 \[\mathscr E=F_{x'}(x,y,x',y')\frac{dx}{d\tau}+F_{y'}(x,y,x',y')\frac{dy}{d\tau}-F\Bigl(x,y,\frac{dx}{d\tau},\frac{dy}{d\tau}\Bigr).\]
 Weierstrass's own sign is the opposite one, as \Go{ref-1}{Bolza, p.~138}, points out.}
@@ -151,38 +151,52 @@ Weierstrass's own sign is the opposite one, as \Go{ref-1}{Bolza, p.~138}, points
 \Mis{K-2}{2}{\(f(b)\,db-f(a)\,da\)}{\(\varphi(b)\,db-\varphi(a)\,da\)}{the integrand of \(J\) is \(\varphi(x)\)}
 \Mis{K-3}{5}{§ 2}{§ 1}{corrected by the author}
 \Mis{K-4}{7}{\(x'\,y'\)}{\(x',y'\)}{the comma is missing}
+\Mis{K-79}{7}{\(x'F\bigl(x,y,\pm1,\pm\frac{y'}{x'}\bigr)\)}{\(\pm x'F\bigl(x,y,\pm1,\pm\frac{y'}{x'}\bigr)\)}{the factor is \(1:\alpha=|x'|\)}
 \Mis{K-5}{13}{\(y-y'_0\)}{\(y'-y'_0\)}{corrected by the author}
 \Mis{K-6}{13}{\(\delta p\)}{\(\Delta p\)}{corrected by the author}
 \Mis{K-7}{18}{\(dx\)}{\(dt\)}{corrected by the author}
 \Mis{K-8}{18}{\(dx\)}{\(dt\)}{corrected by the author}
+\Mis{K-80}{28}{\(\frac{u}{a}+b\)}{\(-\frac{u}{a}+b\)}{the sign; the curve is a circle either way}
 \Mis{K-9}{29}{\(x=0\)}{\(x=1\)}{\(x=\cos\theta\), and \(\theta=0\) at this point}
 \Mis{K-10}{34}{(17)}{}{the number (17) stands at two formulas}
 \Mis{K-11}{34}{\(\frac{\partial}{\partial p}\bigl(\frac{yp^3}{1+p^2}\bigr)\)}{\(\frac{yp^3}{1+p^2}-p\frac{\partial}{\partial p}\bigl(\frac{yp^3}{1+p^2}\bigr)\)}{}
+\Mis{K-81}{42}{\(+\delta x\bigl(\frac{dx}{ds}\bigr)'+\cdots\)}{\(-\delta x\bigl(\frac{dx}{ds}\bigr)'-\cdots\)}{here and in the next formula for \(\varDelta J\); compare p. 19. Only the sign of \(l\) changes with it}
 \Mis{K-12}{43}{\(x'\,y'\)}{\(x',y'\)}{the comma is missing}
 \Mis{K-13}{43}{\(\xi_t\eta\)}{\(\xi_t\eta_a\)}{the index has fallen out in the print}
+\Mis{K-82}{46}{(30)}{}{the number (30) stands at two formulas}
 \Mis{K-14}{57}{}{\(\,d\tau\)}{missing after \(F(\ldots)\)}
 \Mis{K-15}{58}{Intergrand}{Integrand}{}
+\Mis{K-83}{62}{\(\sqrt{1+(u+\alpha)^2s^2}-1\)}{\(\frac{du}{d\tau}\bigl(\sqrt{1+(u+\alpha)^2s^2}-1\bigr)\)}{the positive factor is left out}
+\Mis{K-84}{63}{\((u-r)^2dv^2\)}{\(\bigl(1-\frac{u}{r}\bigr)^2dv^2\)}{\(v\) is the length of arc, p. 62; the printed form belongs to the angle of the normal}
 \Mis{K-16}{65}{\(a=0\)}{\(a=\frac{x}{\pi}\)}{corrected by the author}
 \Mis{K-17}{65}{alle positiven Werthe}{alle positiven Werthe, die grösser als \(\frac{x}{\pi}\) sind}{corrected by the author}
+\Mis{K-85}{66}{\(1\pm\cos\frac{x}{a}\)}{\(1\mp\cos\frac{x}{a}\)}{\(F_{y'}=-a\cos\frac{x}{a}\)}
 \Mis{K-18}{69}{§ 17}{§ 16}{the special form of the integrand is introduced in § 16}
 \Mis{K-19}{71}{\(x\) und \(c\)}{\(x\), \(y\) und \(c\)}{}
 \Mis{K-20}{77}{Punkte 2}{Punkte 3}{compare pp. 74--76}
 \Mis{K-21}{86}{Linie \(y\)}{Linie \(y=0\)}{}
+\Mis{K-86}{86}{eine einzige endliche Wurzel, wenn \ldots, anderenfalls keine}{stets genau zwei endliche Wurzeln, eine negative und eine positive}{the left-hand side of (65) falls from \(+\infty\) to \(-\infty\) for \(u<0\), and once more for \(u>0\)}
 \Mis{K-22}{91}{\(\frac{\partial\bar{\ }}{\partial\delta a}\)}{\(\frac{\partial\bar y}{\partial\delta a}\)}{the letter has fallen out in the print}
 \Mis{K-23}{95}{\(\eta\,F\)}{\(\eta,F\)}{the comma is missing}
 \Mis{K-24}{102}{\(\delta_1\)}{\(\delta_1,\)}{the comma is missing; corrected by the author}
 \Mis{K-25}{105}{\(\omega^2\)}{\(w^2\)}{in two formulas; corrected by the author}
+\Mis{K-87}{108}{\(F_1x'(x'^2+y'^2)=\cdots\)}{\(-F_1x'(x'^2+y'^2)=\cdots\)}{the sign of the second determinant}
 \Mis{K-26}{109}{\((\alpha,b,\alpha\,\beta)\)}{\((a,b,\alpha,\beta)\)}{}
+\Mis{K-88}{111}{Curven 02}{Curve 02}{}
+\Mis{K-89}{111}{\(\frac{\partial(X,Y,\alpha^2+\beta^2)}{\partial(t,\alpha,\beta)}\)}{\(\frac12\,\frac{\partial(X,Y,\alpha^2+\beta^2)}{\partial(t,\alpha,\beta)}\)}{compare \(2D\) on p. 110}
 \Mis{K-27}{113}{\((t,a\,c)\)}{\((t,a,c)\)}{the comma is missing}
 \Mis{K-28}{123}{\(\mathfrak{C}\)}{\(\mathfrak{B}\)}{the arc is called \(\mathfrak{B}\) on pp. 121 and 124}
 \Mis{K-29}{137}{\(K_{03}\)}{\(K_{04}\)}{}
 \Mis{K-30}{156}{\(x=y_1\)}{\(y=y_1\)}{}
+\Mis{K-90}{162}{\(x,a,b,\lambda\)}{\(x_0,a,b,\lambda\)}{}
+\Mis{K-91}{162}{nach \(b\)}{nach \(a\)}{with \(a\) and \(b\) chosen as on p. 161 the equation says \(a=y_{00}\)}
 \Mis{K-31}{163}{\(x=\varphi\)}{\(y=\varphi\)}{}
 \Mis{K-32}{168}{\(G'_y\)}{\(G'_{y'}\)}{}
 \Mis{K-33}{168}{verchwindet}{verschwindet}{}
 \Mis{K-34}{169}{\(\frac{\partial\lambda}{\partial a}\)}{\(\frac{\partial\lambda}{\partial b}\)}{corrected by the author}
 \Mis{K-35}{172}{02}{12}{}
 \Mis{K-36}{174}{\(cr\)}{\(cr^2\)}{here and in the integral that follows}
+\Mis{K-92}{175}{\(ds_+\), \(ds_-\)}{\(ds_-\), \(ds_+\)}{\(-\) belongs to 01 and \(+\) to 12, p. 172}
 \Mis{K-37}{179}{\(F_{x'}=\frac{d}{dt}\cdots\)}{\(F'_{x'}=\frac{d}{dt}\cdots\)}{}
 \Mis{K-38}{179}{\(y\)-Axe}{\(x\)-Axe}{\(\mathscr{E}\) vanishes for \(y=0\)}
 \Mis{K-39}{181}{\(\frac{da}{db}\)}{\(\frac{da}{d\lambda}\)}{}
@@ -192,15 +206,24 @@ Weierstrass's own sign is the opposite one, as \Go{ref-1}{Bolza, p.~138}, points
 \Mis{K-43}{189}{\(da_-\)}{\(\delta a_-\)}{}
 \Mis{K-44}{191}{\(\delta\tau_-\)}{\(d\tau_-\)}{}
 \Mis{K-45}{196}{\(Q_{\mathfrak{a}}(x'\tau)\)}{\(Q_{\mathfrak{a}}(y'\tau)\)}{}
+\Mis{K-93}{199}{\([\varepsilon]_2\)}{\([\varepsilon,\eta]_2\)}{}
+\Mis{K-94}{201}{\(\frac{\partial F}{\partial x''}=\frac{\partial F}{\partial x'''}=\cdots=0\)}{\(x''=x'''=\cdots=0\)}{the derivatives of \(F\) need not vanish}
 \Mis{K-46}{205}{\(x'y''-x''y'\)}{\((x'y''-x''y')^2\)}{in both quotients, compare p. 204}
 \Mis{K-47}{208}{\(\int_0\)}{\(\int_0^t\)}{}
+\Mis{K-95}{211}{\(\varphi_{\mathfrak{a}+1}\)}{\(\varphi_{\mathfrak{a}+1}\), but for \(\mathfrak{a}=1\) it is \(2\varphi_2\)}{}
+\Mis{K-96}{212}{\(\eta_a\big|^0\cdots\eta_a^{(n-1)}\big|=0\)}{\(\eta_a\big|^0=\cdots=\eta_a^{(n-1)}\big|^0=0\)}{}
 \Mis{K-48}{219}{\(\frac{dy}{dt}\)}{\(\frac{d\overline{y}}{dt}\)}{the bar is missing}
+\Mis{K-97}{220}{\(-\frac{t}{2}\)}{\(b-\frac{t}{2}\)}{but for a constant; so in the next formula \(\frac{t}{2}-b\) stands for \(\frac{t}{2}\), as the last column of the determinant shows}
+\Mis{K-98}{220}{}{\(=\)}{the sign is missing before the determinant}
+\Mis{K-99}{220}{the last determinant}{\(\frac{a}{2}\) times this determinant}{also in the next formula for \(-\varDelta\)}
 \Mis{K-78}{225}{\(y=y_0+\int^{\omega+\alpha}\)}{\(y=y_0+\int_{\alpha}^{\omega+\alpha}\)}{the lower limit is missing, compare the formula for \(x\) on p. 224}
 \Mis{K-75}{228}{\(\int f\bigl(x,y,\frac{dy}{dx},\sigma\bigr)\)}{\(\int f\bigl(x,y,\frac{dy}{dx},\sigma\bigr)\,dx\)}{}
 \Mis{K-76}{228}{\(\sigma=\int_{x_0}^{x_1}\)}{\(\sigma=\int_{x_0}^{x}\)}{\(\sigma\) is a function of \(x\), as the next formula shows}
 \Mis{K-49}{231}{\(\overline{z}_{\mathfrak{a}}-z_{\mathfrak{a}}\)}{\(\overline{z}_{\mathfrak{e}}-z_{\mathfrak{e}}\)}{}
 \Mis{K-50}{233}{\(\varepsilon_{\mathfrak{m}}\)}{\(\varepsilon_m\)}{the last value of the index}
 \Mis{K-51}{234}{\(\varepsilon_{\mathfrak{m}}\)}{\(\varepsilon_m\)}{the last value of the index}
+\Mis{K-100}{238}{\(\nu_{\mathfrak{a}\mathfrak{d}}=\mu_{\mathfrak{a}\mathfrak{d}}\)}{}{superfluous: the second index goes only up to \(r\), p. 236}
+\Mis{K-101}{243}{\(\frac{\lambda_1}{\lambda_0}=l_1,\ldots\)}{\(-\frac{\lambda_1}{\lambda_0}=l_1,\ldots\)}{\(\psi\) stands in \(\varphi_0\) with the sign \(-\)}
 \Mis{K-77}{247}{\(-\frac{\lambda'_1}{\lambda}Y_1-\frac{\lambda'_2}{\lambda}Y_2-\cdots\)}{\(+\frac{\lambda'_1}{\lambda}Y_1+\frac{\lambda'_2}{\lambda}Y_2+\cdots\)}{the terms are added to \(\eta=-\lambda\{Y+\ldots\}\); compare p. 248}
 \Mis{K-52}{258}{(58)}{(64)}{corrected by the author}
 \Mis{K-53}{258}{kommen}{komme}{corrected by the author}
@@ -213,14 +236,19 @@ Weierstrass's own sign is the opposite one, as \Go{ref-1}{Bolza, p.~138}, points
 \Mis{K-60}{275}{\(\mathfrak{S}^0\)}{\(\mathfrak{S}\)}{the integral over the free surface}
 \Mis{K-61}{275}{\(\mathfrak{S}\)}{\(\mathfrak{S}^0\)}{the integral over the wall}
 \Mis{K-62}{280}{die Wand und die freie Oberfläche}{die freie Oberfläche und die Wand}{\(\nu\) touches the free surface, \(\nu^0\) the wall}
+\Mis{K-102}{280}{\(\delta x(z\,dy-y\,dz)\)}{\(\delta x(y\,dz-z\,dy)\)}{likewise in the terms that follow; their sum is zero either way}
 \Mis{K-63}{282}{\(\Phi_{c\beta}\)}{\(\Phi_{\beta c}\)}{}
 \Mis{K-64}{284}{\(\Phi_{l\lambda}\)}{\(\Phi_{l\lambda}^0\)}{}
+\Mis{K-103}{284}{zwei}{vier}{for \(m\), \(n\), \(\mu\) and \(\nu\)}
 \Mis{K-65}{286}{(25)}{(26)}{}
 \Mis{K-66}{289}{\(\Phi_{\alpha\gamma}\)}{\(\Phi_{a\gamma}\)}{}
 \Mis{K-67}{292}{Lagrange'sche}{Lagrange'schen}{}
 \Mis{K-68}{295}{definit}{definirt}{}
+\Mis{K-104}{295}{definit positiv}{definit}{\(\theta\) has the sign of \(\psi\), which can be negative too}
 \Mis{K-69}{296}{\(w_vk\)}{\(w_vh\)}{}
+\Mis{K-105}{298}{§ 65}{§ 63}{}
 \Mis{K-70}{303}{der Winkel}{den Winkel}{}
+\Mis{K-106}{304}{\(\Phi^0_{x_r},\ldots\)}{\(\Phi_{x_r},\ldots\)}{the upper index 0 belongs to the surface \(\mathfrak{T}\), p. 301; here the values for \(\mathfrak{S}_a\) are meant}
 \Mis{K-71}{305}{\(q_0\)}{\(q^0\)}{}
 \Mis{K-72}{307}{indefinies}{indéfinies}{}
 \Mis{K-73}{310}{Cap. 8, 1}{Cap. 8, I}{}
@@ -233,12 +261,18 @@ Weierstrass's own sign is the opposite one, as \Go{ref-1}{Bolza, p.~138}, points
 
 \Subhead{The printed text}
 \noindent The German text is an AI transcription. It was read whole against a scan of the print, page by page. In pp.~227--262 the small Fraktur indices had been lost. These pages were transcribed anew and then compared with the print by a second reader. The words and the formulas of the whole text were also compared by program with a separate machine reading (OCR) of the scan. Misprints are kept and \Go{misprints}{listed}, those of the author's own lists on pp.~312 and 313 included. The 24~figures are redrawn from the print and were laid over it for comparison. The page and line breaks follow the layout of this reader. Some paragraphs that the print divides by a displayed formula are set as one paragraph.\par\smallskip
-\noindent The English and the Chinese texts are AI translations. Both were read whole against the corrected German, paragraph by paragraph, and their formulas were compared with those of the German by program. In the Chinese, §§~35--42 were translated anew, and the text up to §~42 was read a second time. The titles of works in the bibliography stay in their original language. Names of persons are transcribed in the Chinese; the \Go{zh-names}{list of persons} gives the original forms.\par\smallskip
+\noindent The Chinese text is an AI translation. It was read whole against the corrected German, paragraph by paragraph, and its formulas were compared with those of the German by program. Its §§~35--42 were translated anew, and the text up to §~42 was read a second time. The titles of works in the bibliography stay in their original language. Names of persons are transcribed in the Chinese; the \Go{zh-names}{list of persons} gives the original forms.\par\smallskip
 \noindent Not every \TeX{} system has fonts for Chinese. The file \verb|zh-glyphs.tex| therefore holds the shape of each character that is used, taken from Noto Serif CJK (Adobe and Google, SIL Open Font License 1.1), and \verb|glyphsource.sty| puts it in its place. The text in the source is ordinary Unicode. It can be searched and copied in the PDF.\par
+
+\Subhead{The English text}
+\noindent The English text is an AI translation of the whole book, and its running text is new. The first translation, made between August and October 2026, was accurate, but often stiff. On 24~December 2026 the running text was translated again from the German. The first translation is kept in the \href{https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/tree/main/translation/english_2026-12-24}{repository}, with a selection of passages that shows the German, the first English and the new one side by side. The formulas are those of the German text.\par\smallskip
+\noindent The translator worked in whole paragraphs and had the glossary. The main points of its instructions, which stand in full in the same place of the repository, were these. Every sentence is translated in full; nothing is left out and nothing is added. The formulas are copied, and a mistake of the original is translated as it stands and reported. People read such a book for the person who wrote it, so the English lets that person speak as they would today: with the same temper and the same pace, in words that people use now, neither old-fashioned nor slangy. The author's images stay. The English is exactly as formal as the author meant to sound. What the author stresses stays stressed, and a short sentence stays short. The terms follow the glossary, and negations, conditions and words such as “at most” or “only” keep their exact force.\par\smallskip
+\noindent Six readers then compared all of the new English with the German, sentence by sentence. Forty-two mistakes had been put into their copies on purpose, and they found them all. What they reported was checked and corrected. In the same reading 28~more misprints of the print were found; they are marked and listed in all three languages.\par
 
 \Subhead{Transcription, translation and editing}
 \begingroup\small
 \noindent OpenAI GPT-5.6 Sol, working in Codex at reasoning effort ultra, transcribed the German text and made the first translations into English and Chinese between August and October 2026. Anthropic Claude Opus 5.5 at effort max compared single sections with the scan and corrected them in October and December 2026, and Claude Fable 5.2 at effort max prepared a form for pdfLaTeX in December 2026.\par\smallskip
-\noindent On 22~December 2026 three readers, Claude Opus 5.6 at effort high, compared the German with the print, and one of them transcribed pp.~227--262 anew. Two further readers, Claude Opus 5.6 at effort high, compared the English and the Chinese with the German. Claude Opus 5.6 at effort max judged their findings and corrected the three texts, translated §§~35--42 into Chinese anew, drew the figures, compiled the glossary, the notation guide and the list of misprints, and set the reader.\par\smallskip
+\noindent On 22~December 2026 three readers, Claude Opus 5.6 at effort high, compared the German with the print, and one of them transcribed pp.~227--262 anew. Two further readers, Claude Opus 5.6 at effort high, compared the first English and the Chinese with the German. Claude Opus 5.6 at effort max judged their findings and corrected the three texts, translated §§~35--42 into Chinese anew, drew the figures, compiled the glossary, the notation guide and the list of misprints, and set the reader.\par\smallskip
+\noindent On 24~December 2026 OpenAI GPT-6.2 Sol at reasoning effort max translated the running text into English anew. Six readers, Claude Opus 5.6 at effort high, compared it with the German. Claude Opus 5.6 at effort max entered their corrections, fitted the headings, the glossary and the notation guide to the new text, and looked up the further misprints in the scan.\par\smallskip
 \noindent The scan is that of the copy digitized by Google, in the \href{https://archive.org/details/lehrbuchdervari00knesgoog}{Internet Archive}. Editable sources and earlier versions are in the \href{https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung}{repository of the edition}. Adolf Kneser died in 1930, and the book appeared in 1900. It is in the public domain in the European Union and in the United States. The project dedicates its rights in the transcription, translation, editing and typesetting to \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}. The font data in \verb|zh-glyphs.tex| remain under the SIL Open Font License 1.1 and are not covered by this dedication. The works cited in the glossary keep their own terms.\par\endgroup
 
