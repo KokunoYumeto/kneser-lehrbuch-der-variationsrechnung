@@ -1,0 +1,73 @@
+number	original	English	Chinese	page of the print	works in English, remarks
+1	absolutes Extremum	absolute extremum	绝对极值	120	
+2	Adjuncte	cofactor	代数余子式	165	
+3	Anziehung	attraction	引力	28	[4] Hancock, p. 19
+4	Bedingungsgleichung	equation of condition	条件方程	36	[4] Hancock, p. 206
+5	Berührung	contact	接触	209	[3] Goursat, p. 443
+6	Bogenelement	element of arc	弧元	25	[4] Hancock, p. 103
+7	Brachistochrone	brachistochrone	最速降线	37	[1] Bolza, p. 126
+8	conjugirter Punkt	conjugate point	共轭点	89	[1] Bolza, p. 60
+9	Cykloide	cycloid	摆线	38	[1] Bolza, p. 128
+10	discontinuirliche Lösung	discontinuous solution	不连续解	179	[1] Bolza, p. 36
+11	Doppelintegral	double integral	二重积分	263	[3] Goursat, p. 250
+12	Ecke	corner	角点	57	[1] Bolza, p. 8
+13	einfache Mannigfaltigkeit	one-dimensional manifold	一维流形	17	[6] Whittaker, p. 265 (manifold)
+14	Enveloppe	envelope	包络线	94	[1] Bolza, p. 166
+15	erste Variation	first variation	第一变分	142	[1] Bolza, p. 13
+16	erstes Integral	first integral	第一积分	24	[1] Bolza, p. 27
+17	Evolute	evolute	渐屈线	98	[2] Eisenhart, p. 43
+18	Evolvente	involute	渐伸线	98	[2] Eisenhart, p. 43
+19	Extremale	extremal	极值曲线	24	[1] Bolza, p. 27
+20	extremaler Brennpunkt	extremal focal point	极值焦点	89	[1] Bolza, p. 109 (focal point)
+21	Extremum	extremum	极值	9	[1] Bolza, p. 10
+22	Feld	field	场	44	[1] Bolza, p. 79
+23	Flächenelement	element of area	曲面元	33	[2] Eisenhart, p. 75
+24	Functionaldeterminante	functional determinant	函数行列式	49	[3] Goursat, p. 48
+25	geodätische Krümmung	geodesic curvature	测地曲率	127	[2] Eisenhart, p. 132
+26	geodätische Linie	geodesic	测地线	35	[2] Eisenhart, p. 133
+27	Gleichgewicht	equilibrium	平衡	142	[5] Routh, p. 45
+28	Grenzbedingung	boundary condition	边界条件	31	[1] Bolza, p. 41
+29	Hamilton’sches Princip	Hamilton’s principle	哈密顿原理	72	[6] Whittaker, p. 241
+30	hinreichende Bedingung	sufficient condition	充分条件	141	[1] Bolza, p. 65
+31	homogen	homogeneous	齐次	7	[1] Bolza, p. 119
+32	Integrabilitätsbedingung	condition of integrability	可积条件	208	[1] Bolza, p. 29 (integrability condition)
+33	Integrand	integrand	被积函数	25	[1] Bolza, p. 14
+34	Integrationsconstante	constant of integration	积分常数	25	[1] Bolza, p. 28
+35	isometrische Coordinaten	isometric coordinates	等温坐标	125	[2] Eisenhart, p. 93 (isometric parameters)
+36	isoperimetrische Aufgabe	isoperimetric problem	等周问题	117	[1] Bolza, p. 206
+37	isoperimetrische Constante	isoperimetric constant	等周常数	123	[1] Bolza, p. 209
+38	Jacobi’sche Bedingung	Jacobi’s condition	雅可比条件	114	[1] Bolza, p. 65
+39	Kettenlinie	catenary	悬链线	26	[1] Bolza, p. 28
+40	Krümmungsradius	radius of curvature	曲率半径	62	[3] Goursat, p. 434
+41	lebendige Kraft	vis viva	活力	37	[5] Routh, p. 109
+42	Legendre’sche Bedingung	Legendre’s condition	勒让德条件	60	[1] Bolza, p. 44
+43	Linienelement	line element	线元	7	[1] Bolza, p. 165
+44	Linienzug	path	连通的线	159	
+45	Minimalfläche	minimal surface	极小曲面	274	[2] Eisenhart, p. 129
+46	mittlere Krümmung	mean curvature	平均曲率	274	[2] Eisenhart, p. 123
+47	Multiplicator	multiplier	乘子	236	[6] Whittaker, p. 210
+48	Normalvariation	normal variation	法向变分	91	
+49	nothwendige Bedingung	necessary condition	必要条件	32	[1] Bolza, p. 15
+50	Osculation	osculation	密切	209	[3] Goursat, p. 443
+51	partielle Integration	integration by parts	分部积分	14	[1] Bolza, p. 20
+52	Potenzreihe	power series	幂级数	2	[3] Goursat, p. 375
+53	Princip der kleinsten Action	principle of least action	最小作用量原理	174	[6] Whittaker, p. 243
+54	Randlinie	boundary line	边界线	270	
+55	regulär	regular	正则	2	[1] Bolza, p. 21
+56	relatives Extremum	relative extremum	相对极值	118	[4] Hancock, p. 210 (relative maxima and minima)
+57	Rotationsfläche	surface of revolution	旋转曲面	25	[2] Eisenhart, p. 107
+58	Rückkehrpunkt	cusp	尖点	34	[1] Bolza, p. 59
+59	Schar	family	族	43	[3] Goursat, p. 426
+60	Schranke	barrier	界线	175	[4] Hancock, p. 244
+61	schwaches Extremum	weak extremum	弱极值	54	[1] Bolza, p. 69 (weak minimum)
+62	Schwerpunkt	center of gravity	重心	142	[5] Routh, p. 1 (centre of gravity)
+63	starkes Extremum	strong extremum	强极值	54	[1] Bolza, p. 70 (strong minimum)
+64	Trägheitsmoment	moment of inertia	转动惯量	247	[5] Routh, p. 2
+65	transversal	transversal	横截	32	[1] Bolza, p. 106
+66	Umgebung	neighborhood	邻域	30	[1] Bolza, p. 10
+67	Variation	variation	变分	1	[1] Bolza, p. 14
+68	verschwindet ausserordentlich	vanishes extraordinarily	异常地消失	78	[1] Bolza, p. 142 (extraordinary vanishing)
+69	verschwindet ordentlich	vanishes ordinarily	正常地消失	79	[1] Bolza, p. 142 (ordinary vanishing)
+70	Weierstrass’sche Construction	Weierstrass construction	魏尔斯特拉斯构造	133	[1] Bolza, p. 236 (Weierstrass’s construction)
+71	Widerstand	resistance	阻力	33	[1] Bolza, p. 73
+72	zweite Variation	second variation	第二变分	103	[1] Bolza, p. 44
