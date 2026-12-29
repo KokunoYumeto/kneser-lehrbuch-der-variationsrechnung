@@ -1,8 +1,8 @@
 # Adolf Kneser, *Lehrbuch der Variationsrechnung* (1900) — German text, English and Chinese translations
 
-Adolf Kneser's textbook of the calculus of variations (Braunschweig: Friedrich Vieweg und Sohn, 1900): the German text, an English translation and a Simplified Chinese translation, made by AI.
+Adolf Kneser's textbook of the calculus of variations (Braunschweig: Friedrich Vieweg und Sohn, 1900): the German text, an English translation and a Simplified Chinese translation, made by AI. D. H. Delphenich also translated all 69 sections of the 1900 edition. His undated *The Calculus of Variations* is online in [Part I, §§1–47](https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/kneser_-_calc_var_i.pdf) and [Part II, §§48–69 and bibliography](https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/kneser_-_calc_var_ii.pdf). We came to know this translation only after our own was made. Kneser’s corrections and his addendum (pp. 312–313), which are not in it, stand in this reader.
 
-**Reader in German, English and Chinese, 24 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (633 pages) · [LaTeX source](reader_german_english_chinese/source/) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253) (version of 22 December 2026)
+**Reader in German, English and Chinese, 29 December 2026:** [PDF](reader_german_english_chinese/Kneser_Lehrbuch_der_Variationsrechnung_German_English_Chinese_Reader.pdf) (633 pages) · [LaTeX source](reader_german_english_chinese/source/) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253) (German and English)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kneser_Calculus_of_Variations_original_and_English.epub) (EPUB, 1.1 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kneser_Calculus_of_Variations_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -24,7 +24,7 @@ On 22 December 2026 three runs of Claude Opus 5.6 (Anthropic) at effort high com
 
 On 24 December 2026 GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text into English anew. Six runs of Claude Opus 5.6 at effort high compared it with the German, and Claude Opus 5.6 at effort max entered their corrections and 28 further misprints of the print.
 
-Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/issues).
+OpenAI GPT-6.3 Astra in Codex at reasoning effort ultra compared the coverage and selected readings of Delphenich’s translation with this edition on 29 December 2026. In §26, for instance, this edition calls the *Evolvente* an involute. Delphenich calls it an evolvent. Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/issues).
 
 ## Earlier files
 
